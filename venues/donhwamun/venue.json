@@ -36,45 +36,45 @@
    "seat": false
   },
   "마루": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "객석바닥": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "객석단": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "흙벽": {
    "set": "wood_floor_light",
    "tile": 1.5,
-   "tint": "#c08a50",
+   "tint": "#ffffa6",
    "seat": false
   },
   "벽": {
    "set": "wood_floor_light",
    "tile": 1.5,
-   "tint": "#c08a50",
+   "tint": "#ffffa6",
    "seat": false
   },
   "목재": {
    "set": "wood_floor_light",
    "tile": 1.0,
-   "tint": "#b8742f",
+   "tint": "#ffffa6",
    "seat": false
   },
   "개판": {
    "set": "wood_floor_light",
    "tile": 1.5,
-   "tint": "#b8783e",
+   "tint": "#ffcc8f",
    "seat": false
   },
   "천장재": {
@@ -92,529 +92,529 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ff3c53",
+   "tint": "#ff4c53",
    "seat": true
   },
   "좌석틀": {
    "set": "wood_plywood",
    "tile": 0.6,
-   "tint": "#b98a58",
+   "tint": "#e0b277",
    "seat": true
   },
   "추가_단_열2_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_3": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_4": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_5": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_6": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_7": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_8": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_9": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_10": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_11": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_12": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_13": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열2_14": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단2_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단2_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단2_3": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단2_4": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_3": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_4": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_5": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_6": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_7": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_8": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_9": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_10": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_11": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열3_12": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단3_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단3_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열4_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열4_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열4_3": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열4_4": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열4_5": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열4_6": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열4_7": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열4_8": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열4_9": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열4_10": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단4_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단4_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열5_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열5_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열5_3": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열5_4": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열5_5": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열5_6": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열5_7": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열5_8": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단5_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단5_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열6_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열6_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열6_3": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열6_4": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열6_5": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열6_6": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열6_7": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단6_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단6_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열7_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열7_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열7_3": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열7_4": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열7_5": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열7_6": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열7_7": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단7_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단7_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열8_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열8_2": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열8_3": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열8_4": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열8_5": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_열8_6": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_계단8_1": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_단_뒤바닥": {
-   "set": "carpet_grey",
+   "set": "plaster_white",
    "tile": 1.5,
-   "tint": "#b4aea6",
+   "tint": "#ead3b8",
    "seat": false
   },
   "추가_벽_벽돌하수": {
    "set": "plaster_white",
    "tile": 1.0,
-   "tint": "#b9b2a6",
+   "tint": "#ba8a6c",
    "seat": false
   },
   "추가_벽_벽돌상수": {
    "set": "plaster_white",
    "tile": 1.0,
-   "tint": "#b9b2a6",
+   "tint": "#ba8a6c",
    "seat": false
   },
   "추가_벽_나무띠하수": {
    "set": "wood_floor_light",
    "tile": 1.5,
-   "tint": "#c08a50",
+   "tint": "#ffffa6",
    "seat": false
   },
   "추가_벽_나무띠상수": {
    "set": "wood_floor_light",
    "tile": 1.5,
-   "tint": "#c08a50",
+   "tint": "#ffffa6",
    "seat": false
   },
   "추가_벽_모따기하수": {
    "set": "wood_floor_light",
    "tile": 1.5,
-   "tint": "#c08a50",
+   "tint": "#ffffa6",
    "seat": false
   },
   "추가_벽_모따기상수": {
    "set": "wood_floor_light",
    "tile": 1.5,
-   "tint": "#c08a50",
+   "tint": "#ffffa6",
    "seat": false
   },
   "추가_창호_윗살하수": {

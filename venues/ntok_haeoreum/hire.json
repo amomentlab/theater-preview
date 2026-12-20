@@ -1,0 +1,114 @@
+{
+ "id": "ntok_haeoreum",
+ "operator": "ntok",
+ "operator_name": "국립극장(국립중앙극장)",
+ "loadin": {
+  "doors": [],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": null,
+  "truck": null,
+  "note": "반입구·엘리베이터 치수를 refs 에서 못 찾음",
+  "src": null
+ },
+ "power": {
+  "kw": null,
+  "note": "전력 3Ø4W 1600A 60Hz, C형 콘넥터. 별도 전력: 무대 좌우 3Ø4W 50A, 갤러리 4층 좌우 50A, 무대 분전반 3Ø4W 300A",
+  "src": "refs/hae_facility.hwp"
+ },
+ "flying": {
+  "ok": true,
+  "note": "장치봉 76식 각 0.6t(0.1~90m/min), 2번 장치봉 1.2t, 측면 장치봉 0.6t, 측면 트러스 0.35t(7m)/0.17t(3m), 무대 높이 39m",
+  "src": "refs/hae_facility.hwp"
+ },
+ "floor": {
+  "fix": "협의",
+  "load_kg_m2": null,
+  "surface": null,
+  "src": "N1 피난시설·방화구획 차단 금지 [가정] 고정은 무대감독 협의"
+ },
+ "fx": {
+  "fire": "협의",
+  "haze": "협의",
+  "water": null,
+  "laser": "협의",
+  "src": "N1 «화기·특수효과는 허가서 제출». 헤이즈·레이저 개별 규정은 못 찾아 특수효과 허가로 봄. 물 규정 못 찾음"
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": "N1 «모든 무대장치는 방염 처리 후 방염 서류를… 제출». 유효기간 미명시"
+ },
+ "dressing": {
+  "rooms": 10,
+  "cap": 95,
+  "note": "분장실 1~9(1·1·2·2·9·9·10·18·18명) + 다목적실 25명, 무대감독실 별도",
+  "src": "refs/makeup_space.hwp"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [
+  {
+   "k": "tech_docs",
+   "label": "무대설치계획서 제출(무대예술부)",
+   "days": 7,
+   "before": "show_start",
+   "src": "국립중앙극장 대관운영규정 별지 제7호서식 https://www.law.go.kr/LSW/flDownload.do?flSeq=155843407 (⚠️ 검색 요약으로만 확인)"
+  }
+ ],
+ "docs": [
+  {
+   "title": "hae_dwg_1",
+   "path": "refs/hae_dwg_1.zip"
+  },
+  {
+   "title": "hae_dwg_2",
+   "path": "refs/hae_dwg_2.zip"
+  },
+  {
+   "title": "hae_facility",
+   "path": "refs/hae_facility.hwp"
+  },
+  {
+   "title": "hae_fig_1",
+   "path": "refs/hae_fig_1.pdf"
+  },
+  {
+   "title": "hae_fig_2",
+   "path": "refs/hae_fig_2.pdf"
+  },
+  {
+   "title": "hae_light_figure",
+   "path": "refs/hae_light_figure.pdf"
+  },
+  {
+   "title": "hae_seat",
+   "path": "refs/hae_seat.pdf"
+  },
+  {
+   "title": "official_page",
+   "path": "refs/official_page.html"
+  },
+  {
+   "title": "국립중앙극장 〈별표 4〉 무대 안전관리 준수사항",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155843339"
+  }
+ ],
+ "caveats": [
+  "⚠️ 해오름극장은 2017~2021 개보수 후 재개관. 반입구 치수는 국립극장 무대예술부 확인 필요",
+  "⚠️ 무대설치계획서 «공연 7일 전»은 별지 서식 검색 요약으로만 봤다. 원문 확인 필요",
+  "총 전력 70kW 이상 외부 반입 장비는 전기 안전검사(N1)",
+  "피난시설·방화구획을 막는 세트·장비 설치 금지(N1), 무대에 음식물·화환 반입 금지(N1)",
+  "출입증 없으면 무대 출입 금지(N1)",
+  "잔금·위약·변경 기한은 국립극장 대관운영규정 원문을 못 읽어 비움"
+ ]
+}

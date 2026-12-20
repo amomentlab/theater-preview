@@ -1,0 +1,81 @@
+{
+ "id": "samilro",
+ "operator": "other",
+ "operator_name": "서울문화재단 (삼일로창고극장)",
+ "loadin": {
+  "doors": [],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": null,
+  "truck": null,
+  "note": "반입구·경로 자료 없음. 단면도에 객석 쪽 «Ramp down» 표기",
+  "src": "samilro_section.pdf"
+ },
+ "power": {
+  "kw": null,
+  "note": "디머 Sensor3 HSR3 4kW×72 + R.D 패널 4kW×12. 외부 장비용 공급 용량 표기 없음. UPS 5kVA(음향)",
+  "src": "samilro_equipment.pdf p2·p11"
+ },
+ "flying": {
+  "ok": true,
+  "note": "장치봉 1개(윈치, 폭 5000, 100kg, up/down)뿐. 나머지는 조명 파이프 그리드(0.9m 간격)",
+  "src": "samilro_equipment.pdf p1 «5000(W) / 100kg» · samilro_plan.pdf"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": null,
+  "surface": null,
+  "src": null
+ },
+ "fx": {
+  "fire": null,
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": null
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": null,
+  "cap": null,
+  "note": "표기 없음",
+  "src": null
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "무대·조명·음향·영상 장비 목록(2025.09.01)",
+   "path": "refs/samilro_equipment.pdf"
+  },
+  {
+   "title": "Stage System & Grid Plan(2018.05.08)",
+   "path": "refs/samilro_plan.pdf"
+  },
+  {
+   "title": "Section Plan(2018.05.08)",
+   "path": "refs/samilro_section.pdf"
+  }
+ ],
+ "caveats": [
+  "반입구·전기 용량·분장실 자료 없음",
+  "무빙라이트는 고정 운용, 위치를 바꾸면 철수 때 원상복구(장비목록 p10)",
+  "덧마루(900×1800 20개 등)는 객석으로 운용 중 — 무대용 대여는 사전협의",
+  "포그머신 Unique 2.1 1대 보유 — 연기 사용 규정은 못 찾음",
+  "화기·물·방염·작업시간·대관 기한 못 찾음"
+ ]
+}

@@ -41,6 +41,7 @@ export function danceSpot(t,i,n){ const b=((t/CYC)%DANCE_LEN+DANCE_LEN)%DANCE_LE
 /* ── 사람별 움직임 ── o.act={k:'fan',i,n} | {k:'ring',r,a}. 돌려줌: 시작 자리에서 얼마나 [dx,dz,도는 각], 속도 m/s */
 export const RING_V=.62;
 export function actAt(act,t){
+  if(act.solo) return {dx:0,dz:0,yaw:0,v:0};   // 혼자 추는 춤(캐릭터 고르기 12-18): 군무 대형 이동 없이 제자리에서 사위만
   if(act.k==='fan'){ const p=danceSpot(t,act.i,act.n), o=line(act.i,act.n), q=danceSpot(t+.05,act.i,act.n); return {dx:p[0]-o[0],dz:p[1]-o[1],yaw:p[2]-o[2],v:Math.hypot(q[0]-p[0],q[1]-p[1])/.05}; }
   if(act.k==='ring'){ const da=-t*RING_V/act.r, a=act.a+da; return {dx:(Math.cos(a)-Math.cos(act.a))*act.r,dz:(Math.sin(a)-Math.sin(act.a))*act.r,yaw:-da,v:RING_V}; }   // z 는 객석 쪽이 + 라서 각이 줄면 위에서 봐 시계 반대
   return {dx:0,dz:0,yaw:0,v:0}; }

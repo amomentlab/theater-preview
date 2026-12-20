@@ -1,0 +1,106 @@
+{
+ "id": "lg_signature",
+ "operator": "lg",
+ "operator_name": "LG아트센터 서울 (LG연암문화재단)",
+ "loadin": {
+  "doors": [
+   {
+    "name": "건물 내부 진입(반입구)",
+    "w": null,
+    "h": 3.6,
+    "d": null,
+    "src": "03.LG시그니처홀_무대기술자료.pdf p4 «건물내부 진입 높이 3.6m» (폭 표기 없음)"
+   },
+   {
+    "name": "씬독 도크도어",
+    "w": 5.8,
+    "h": 4.5,
+    "d": null,
+    "src": "03.LG시그니처홀_무대기술자료.pdf p10 «개구부 크기 : 4.5m (h) x 5.8m (w)»"
+   },
+   {
+    "name": "주무대–씬독 개구부",
+    "w": 16.0,
+    "h": 10.0,
+    "d": null,
+    "src": "03.LG시그니처홀_무대기술자료.pdf p6 «10m(h) x 16m (w)»"
+   }
+  ],
+  "step_m": 1.17,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": false,
+  "truck": "컨테이너 2대 동시 반입 가능. 옥외주차장 진입 후 우측 경사로 아래",
+  "note": "옥외주차장 → 우측 경사로 아래 반입구(1층 무대와 같은 레벨, 턱 1.17m) → 씬독 → 주무대",
+  "src": "03.LG시그니처홀_무대기술자료.pdf p4·p6·p10"
+ },
+ "power": {
+  "kw": null,
+  "note": "무대기술자료에 공급 용량 표기 없음(«전기 및 상세사항은 조명 자료 참조», 조명 자료는 refs 에 없음)",
+  "src": "03.LG시그니처홀_무대기술자료.pdf p8"
+ },
+ "flying": {
+  "ok": true,
+  "note": "플라이 배튼 81개(0.2m 간격, SWL 1,000kg), 측면 배튼 2(750kg), 씬독 배튼 13(500kg), 체인 호이스트 1,250kg(전면 21·측면 8·그리드 10), 그리드 포인트 호이스트 2(250kg). 그리드 26.6m",
+  "src": "03.LG시그니처홀_무대기술자료.pdf p6~p9"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": 765,
+  "surface": "단풍나무 플로링, 무광 흑색 도장. 주무대 트랩 16×14m(2×1m 패널 112개)",
+  "src": "03.LG시그니처홀_무대기술자료.pdf p5 «분포 하중 7.5kN/㎡» → 765kg/㎡ 환산, 집중 10kN(300×300)"
+ },
+ "fx": {
+  "fire": null,
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": null
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": null,
+  "cap": null,
+  "note": "위그룸(가발건조기), 워드롭(세탁기 3·건조기 2·탈수기 2·행거 8) 있음. 분장실 수·인원 표기 없음",
+  "src": "03.LG시그니처홀_무대기술자료.pdf p13"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "LG시그니처홀 무대기술자료(2022.06.15)",
+   "path": "refs/03.LG시그니처홀_무대기술자료.pdf"
+  },
+  {
+   "title": "LG시그니처홀 전체측면도",
+   "path": "refs/02.LG시그니처홀_전체측면도.pdf"
+  },
+  {
+   "title": "LG시그니처홀 무대측면도",
+   "path": "refs/04.LG시그니처홀_무대측면도.pdf"
+  },
+  {
+   "title": "LG시그니처홀 무대평면도",
+   "path": "refs/05.LG시그니처홀_무대평면도.pdf"
+  }
+ ],
+ "caveats": [
+  "반입 경로 문 폭(건물 진입부) 표기 없음 — 높이 3.6m만",
+  "전기 용량·조명 자료 없음",
+  "화기·연기·물·방염·작업시간·대관 기한 규정을 받은 자료에서 못 찾음",
+  "분장실 수·수용인원 없음"
+ ]
+}

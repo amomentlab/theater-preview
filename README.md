@@ -5,8 +5,6 @@
 
 **바로 써 보기: https://bsg980601-creator.github.io/theater-preview/** — 설치 없이 휴대폰·컴퓨터 브라우저에서 열린다. 만든 것은 그 브라우저에만 저장되고 어디로도 보내지 않는다.
 
-**55초 소개 영상:** [media/intro.mp4](media/intro.mp4)
-
 **써 보고 의견 주세요:** [의견 보내기(GitHub 이슈)](https://github.com/bsg980601-creator/theater-preview/issues/new) — 틀린 극장 치수, 없는 극장·악기, 막힌 곳, 바라는 기능 무엇이든.
 
 ## 쓰는 법

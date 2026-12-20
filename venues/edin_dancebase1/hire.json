@@ -1,0 +1,104 @@
+{
+ "id": "edin_dancebase1",
+ "operator": "edin_fringe",
+ "operator_name": "Assembly Festival (Dance Base 1, 에든버러 프린지)",
+ "loadin": {
+  "doors": [
+   {
+    "name": "표준 문 (모든 세트 통과 기준)",
+    "w": 1.4,
+    "h": 2.2,
+    "d": null,
+    "src": "Assembly_DB1_Technical_Specification_26C.pdf p5 «ALL SET ITEMS ARE REQUIRED TO EASILY PASS THROUGH A STANDARD DOOR: 1.4m wide x 2.2m high»"
+   }
+  ],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": true,
+  "truck": null,
+  "note": "반입·반출은 기술팀과 사전 약속. 많은 공연장이 위층이라 전부 손으로 운반, 복도 꺾임이 좁아 긴 물건 주의. 시즌 중 시작·종료는 정문으로 반입",
+  "src": "Assembly_DB1_Technical_Specification_26C.pdf p5 LOADING — Assembly 공통 규정(Dance Base 1 개별 반입 경로는 표기 없음, stairs=true 는 «many of our venues are upstairs» [가정])"
+ },
+ "power": {
+  "kw": null,
+  "note": "공급 용량 표기 없음. 반입 전기기기는 유효 PAT 인증 + 사전 승인 필요. 자체 기술장비 반입 원칙적 불허",
+  "src": "Assembly_DB1_Technical_Specification_26C.pdf p3 OVERVIEW «We do NOT allow companies to bring their own technical equipment» · p5 NOTES PAT"
+ },
+ "flying": {
+  "ok": false,
+  "note": "일반 플라잉 설비 없음. 가벼운 세트만 그리드(높이 5.0m)에 매달기 가능, 사전 승인·SWL 범위. 에어리얼은 협의",
+  "src": "Assembly_DB1_Technical_Specification_26C.pdf p1 «Grid Height 5000mm», «suspended set needs to be pre approved» · p3 SUSPENSION"
+ },
+ "floor": {
+  "fix": "금지",
+  "load_kg_m2": null,
+  "surface": "검정 타켓 댄스플로어",
+  "src": "Assembly_DB1_Technical_Specification_26C.pdf p3 «It is not permissible to screw into the venue floors and walls»"
+ },
+ "fx": {
+  "fire": "협의",
+  "haze": "허용",
+  "water": "협의",
+  "laser": "협의",
+  "src": "Assembly_DB1_Technical_Specification_26C.pdf p4 HEALTH & SAFETY: Fire·Water/Liquids·Lazers 는 위험성평가 제출 후 Assembly 승인 · p1·p2 하제(MVS/Unique 2) 기본 포함, 액체 비용 별도"
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": 1,
+  "cap": null,
+  "note": "단체당 분장실 1개 배정(대개 타 단체와 공유), 공연 40분 전~20분 후만 접근. 날개/무대에서 관객 안 보이게 분장실로 가는 길 없음. 보관공간은 최소 8단체 공유",
+  "src": "Assembly_DB1_Technical_Specification_26C.pdf p1 STAGING · p5 DRESSING ROOMS·STORAGE"
+ },
+ "workhours": {
+  "start": "09:00",
+  "end": "23:00",
+  "breaks": [
+   "13:00-14:00",
+   "18:00-19:00"
+  ],
+  "src": "Assembly_DB1_Technical_Specification_26C.pdf p4 TECHNICAL REHEARSALS «4 hour slots, 0900-1300, 1400-1800, 1900-2300. There is NO available time outside of this»"
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "Dance Base 1 Technical Specification 26C (June 2026)",
+   "path": "refs/Assembly_DB1_Technical_Specification_26C.pdf"
+  },
+  {
+   "title": "Dance Base 1 Plans Package",
+   "path": "refs/Assembly_DB1_Plans_Package.pdf"
+  },
+  {
+   "title": "도면 무대(이미지)",
+   "path": "refs/도면_무대.png"
+  },
+  {
+   "title": "도면 조명(이미지)",
+   "path": "refs/도면_조명.png"
+  },
+  {
+   "title": "사진 객석",
+   "path": "refs/사진_객석_assembly.jpg"
+  },
+  {
+   "title": "사진 평소 스튜디오1",
+   "path": "refs/사진_평소스튜디오1_dancebase.jpg"
+  }
+ ],
+ "caveats": [
+  "반입 경로 개별 정보 없음 — 1.4×2.2m 표준문 통과가 상한",
+  "크로스오버 없음(바깥 복도로 대신)",
+  "자체 기술장비 반입 불허 — 추가 장비는 Assembly 공급사 렌털(유료)",
+  "장비 확정은 «specified deadline» 까지라고만 되어 있고 일수 없음",
+  "턴어라운드 시간은 개별 통보 — 세트는 매일 해체·보관"
+ ]
+}

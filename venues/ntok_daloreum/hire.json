@@ -1,0 +1,122 @@
+{
+ "id": "ntok_daloreum",
+ "operator": "ntok",
+ "operator_name": "국립극장(국립중앙극장)",
+ "loadin": {
+  "doors": [],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": null,
+  "truck": null,
+  "note": "반입구·엘리베이터 치수를 refs 에서 못 찾음",
+  "src": null
+ },
+ "power": {
+  "kw": null,
+  "note": "전력 3Ø4W 60Hz 800A, 별도전력 3Ø4W 225A, C형 콘넥터, RD전원(C형) 30A",
+  "src": "refs/dal_machine.hwp"
+ },
+ "flying": {
+  "ok": true,
+  "note": "장치봉 32식 각 450kg(0.1~60m/min), 2번 700kg, 조명봉 350kg, 측면·후면 장치봉 200kg, 무대~트러스 14.5m",
+  "src": "refs/dal_machine.hwp"
+ },
+ "floor": {
+  "fix": "협의",
+  "load_kg_m2": null,
+  "surface": null,
+  "src": "N1 피난시설·방화구획 차단 금지 [가정] 고정은 무대감독 협의"
+ },
+ "fx": {
+  "fire": "협의",
+  "haze": "협의",
+  "water": null,
+  "laser": "협의",
+  "src": "N1 «화기·특수효과는 허가서 제출». 헤이즈·레이저 개별 규정은 못 찾아 특수효과 허가로 봄. 물 규정 못 찾음"
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": "N1 «모든 무대장치는 방염 처리 후 방염 서류를… 제출». 유효기간 미명시"
+ },
+ "dressing": {
+  "rooms": 2,
+  "cap": 32,
+  "note": "분장실 1(50㎡ 15명)·2(30㎡ 17명), 대기실 39.3㎡",
+  "src": "refs/makeup_space.hwp"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [
+  {
+   "k": "tech_docs",
+   "label": "무대설치계획서 제출(무대예술부)",
+   "days": 7,
+   "before": "show_start",
+   "src": "국립중앙극장 대관운영규정 별지 제7호서식 https://www.law.go.kr/LSW/flDownload.do?flSeq=155843407 (⚠️ 검색 요약으로만 확인)"
+  }
+ ],
+ "docs": [
+  {
+   "title": "dal_light_figure",
+   "path": "refs/dal_light_figure.pdf"
+  },
+  {
+   "title": "dal_machine",
+   "path": "refs/dal_machine.hwp"
+  },
+  {
+   "title": "dal_plane_figure",
+   "path": "refs/dal_plane_figure.dwg"
+  },
+  {
+   "title": "dal_plane_figure",
+   "path": "refs/dal_plane_figure.pdf"
+  },
+  {
+   "title": "dal_seat_1",
+   "path": "refs/dal_seat_1.pdf"
+  },
+  {
+   "title": "dal_seat_2",
+   "path": "refs/dal_seat_2.pdf"
+  },
+  {
+   "title": "dal_sectional_view",
+   "path": "refs/dal_sectional_view.dwg"
+  },
+  {
+   "title": "dal_sectional_view",
+   "path": "refs/dal_sectional_view.pdf"
+  },
+  {
+   "title": "makeup_space",
+   "path": "refs/makeup_space.hwp"
+  },
+  {
+   "title": "official_page",
+   "path": "refs/official_page.html"
+  },
+  {
+   "title": "국립중앙극장 〈별표 4〉 무대 안전관리 준수사항",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155843339"
+  }
+ ],
+ "caveats": [
+  "평면도(refs/dal_plane_figure.pdf)에 «반입구 Loading Door»·«화물 승강기» 표기는 있으나 치수 없음",
+  "⚠️ 무대설치계획서 «공연 7일 전»은 별지 서식 검색 요약으로만 봤다. 원문 확인 필요",
+  "총 전력 70kW 이상 외부 반입 장비는 전기 안전검사(N1)",
+  "피난시설·방화구획을 막는 세트·장비 설치 금지(N1), 무대에 음식물·화환 반입 금지(N1)",
+  "출입증 없으면 무대 출입 금지(N1)",
+  "잔금·위약·변경 기한은 국립극장 대관운영규정 원문을 못 읽어 비움"
+ ]
+}

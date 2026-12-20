@@ -1,0 +1,412 @@
+{
+ "id": "hongik_small",
+ "name": "홍익대 대학로아트센터 소극장 (Hongik Daehakro Art Center Black Box)",
+ "glb": "venues/hongik_small/hongik_small.glb",
+ "kind": "blackbox",
+ "seats_spec": 150,
+ "seats_built": 150,
+ "fixtures_built": 0,
+ "info": "홍익대 대학로아트센터 소극장 (Hongik Daehakro Art Center Black Box) — 조사(spec.json) 기반 자동 생성. 좌석 150석. ⚠️ 실측 아님. ⚠️ 좌석 배치는 공식 SketchUp «150 seats» 파일의 내장 썸네일(128×58px) 판독 — 열 수(10~12)·열 간격·무대단 높이(0.4 가정)는 오차 있음. 그리드 높이 H 3,700 해석",
+ "light_note": "조명: 보유 68대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 3.1,
+ "screen": [
+  0,
+  2.0,
+  -2.0
+ ],
+ "dims": {
+  "name": "홍익대 대학로아트센터 소극장 (Hongik Daehakro Art Center Black Box)",
+  "stageW": 8.0,
+  "stageD": 4.0,
+  "stageH": 0.4,
+  "apronD": 0.0,
+  "proW": 8.0,
+  "proH": 3.7,
+  "houseW": 9.0,
+  "houseD": 14.0,
+  "ceilH": 3.7
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1d1b",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1d1b",
+   "seat": false
+  },
+  "벽": {
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#777383",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3e3e48",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#353539",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#131212",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 68,
+ "fit_depth": null,
+ "grid_h": 3.7,
+ "hang_h": 4.1,
+ "assumed_keys": [],
+ "assumption_count": 4,
+ "sources": [],
+ "build_log": [
+  "좌석 생성 150석 (spec seats_total=150)",
+  "라인셋 0개 (배튼 높이 [가정] 8.6m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 68"
+ ],
+ "rig": [
+  {
+   "name": "파이프그리드 가로 1",
+   "kind": "light",
+   "z": 17.9,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 2",
+   "kind": "light",
+   "z": 16.99,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 3",
+   "kind": "light",
+   "z": 15.96,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 4",
+   "kind": "light",
+   "z": 14.93,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 5",
+   "kind": "light",
+   "z": 13.9,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 6",
+   "kind": "light",
+   "z": 12.89,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 7",
+   "kind": "light",
+   "z": 11.855,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 8",
+   "kind": "light",
+   "z": 10.825,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 9",
+   "kind": "light",
+   "z": 9.8,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 10",
+   "kind": "light",
+   "z": 8.77,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 11",
+   "kind": "light",
+   "z": 7.74,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 12",
+   "kind": "light",
+   "z": 6.715,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 13",
+   "kind": "light",
+   "z": 5.75,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 14",
+   "kind": "light",
+   "z": 4.725,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 15",
+   "kind": "light",
+   "z": 3.705,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 16",
+   "kind": "light",
+   "z": 2.68,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 17",
+   "kind": "light",
+   "z": 1.68,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 18",
+   "kind": "light",
+   "z": 0.71,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 19",
+   "kind": "light",
+   "z": -0.315,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 20",
+   "kind": "light",
+   "z": -1.325,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 21",
+   "kind": "light",
+   "z": -2.3,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 22",
+   "kind": "light",
+   "z": -3.16,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "파이프그리드 가로 23",
+   "kind": "light",
+   "z": -3.99,
+   "y": 3.7,
+   "x0": -4.1,
+   "x1": 4.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -4.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Robert Juliat 310HF Fresnel 1kW 6-46°",
+   "c": 32,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Source Four 750W 50°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 70°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 750W 25-50°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "PAR 64 (수량 빈칸)",
+   "c": null,
+   "k": "par"
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "id": "tom_1",
+ "name": "대학로 TOM 1관 (Daehakro TOM Theater 1)",
+ "glb": "venues/tom_1/tom_1.glb",
+ "kind": "proscenium",
+ "seats_spec": 335,
+ "seats_built": 335,
+ "fixtures_built": 0,
+ "info": "대학로 TOM 1관 (Daehakro TOM Theater 1) — 조사(spec.json) 기반 자동 생성. 좌석 335석. ⚠️ 실측 아님. ⚠️ 객석 단 높이는 단면도 선에서 읽은 값(±0.05m, 맨 뒤 3열 불확실). 조명기 보유 목록 없음. 호리존트 배튼 위치 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 6.17,
+ "screen": [
+  0,
+  2.2,
+  -4.0
+ ],
+ "dims": {
+  "name": "대학로 TOM 1관 (Daehakro TOM Theater 1)",
+  "stageW": 11.4,
+  "stageD": 8.0,
+  "stageH": 0.6,
+  "apronD": 0.3,
+  "proW": 11.4,
+  "proH": 6.17,
+  "houseW": 11.4,
+  "houseD": 16.75,
+  "ceilH": 8.31
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#d1703c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#d1703c",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#572c23",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#2b1c15",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#161010",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff7b88",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#b85325",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 6.17,
+ "hang_h": 6.19,
+ "assumed_keys": [],
+ "assumption_count": 1,
+ "sources": [
+  "http://www.towntom.com/index.php?mid=facilities1",
+  "http://www.towntom.com/outpages/TOM_theater1_floor.zip"
+ ],
+ "build_log": [
+  "좌석 생성 335석 (spec seats_total=335)",
+  "라인셋 10개 (배튼 높이 [가정] 7.97m)",
+  "[가정] FRONT SIDE LIGHT FRAME (#15, 좌우) 높이 없음 → 5.84m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "APRON TOP LIGHT BATTEN (#01)",
+   "kind": "light",
+   "z": 1.56,
+   "y": 6.98,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 SUSPENSION LIGHT (#03)",
+   "kind": "light",
+   "z": -0.79,
+   "y": 5.952,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 SUSPENSION LIGHT (#05)",
+   "kind": "light",
+   "z": -2.56,
+   "y": 6.031,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 SUSPENSION LIGHT (#07)",
+   "kind": "light",
+   "z": -3.95,
+   "y": 5.93,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.4 SUSPENSION LIGHT (#09)",
+   "kind": "light",
+   "z": -5.72,
+   "y": 5.977,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 CEILING LIGHT BATTEN (#11, 고정)",
+   "kind": "light",
+   "z": 4.25,
+   "y": 7.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 CEILING LIGHT BATTEN (#12, 고정)",
+   "kind": "light",
+   "z": 7.53,
+   "y": 7.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FRONT SIDE LIGHT FRAME (#15, 좌우)",
+   "kind": "boom",
+   "z": 0.3,
+   "y": 5.844,
+   "x0": -5.4,
+   "x1": 5.4,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#02 NO.1 SET BATTEN",
+   "kind": "fly",
+   "z": 0.46,
+   "y": 7.97,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#04 NO.2 SET",
+   "kind": "fly",
+   "z": -1.75,
+   "y": 7.97,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#06 NO.3 SET",
+   "kind": "fly",
+   "z": -3.19,
+   "y": 7.97,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#08 NO.4 SET",
+   "kind": "fly",
+   "z": -4.75,
+   "y": 7.97,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#10 NO.5 SET",
+   "kind": "fly",
+   "z": -6.65,
+   "y": 7.97,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "HORIZONT FIXED (사용 불가)",
+   "kind": "fly",
+   "z": -7.7,
+   "y": 7.97,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -8.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

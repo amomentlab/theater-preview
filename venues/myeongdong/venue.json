@@ -25,7 +25,7 @@
   "proW": 11.5,
   "proH": 7.0,
   "houseW": 20.6,
-  "houseD": 15.6,
+  "houseD": 19.2,
   "ceilH": 10.0
  },
  "textures": {
@@ -44,19 +44,19 @@
   "객석바닥": {
    "set": "carpet_grey",
    "tile": 1.5,
-   "tint": "#b8b8b8",
+   "tint": "#ff8746",
    "seat": false
   },
   "객석단": {
    "set": "carpet_grey",
    "tile": 1.5,
-   "tint": "#b8b8b8",
+   "tint": "#ff8746",
    "seat": false
   },
   "벽": {
-   "set": "brick_red",
+   "set": "wood_plywood",
    "tile": 1.0,
-   "tint": "#ffffff",
+   "tint": "#7e5720",
    "seat": false
   },
   "무대벽": {
@@ -68,13 +68,13 @@
   "천장재": {
    "set": "plaster_white",
    "tile": 2.0,
-   "tint": "#c9bba8",
+   "tint": "#29221a",
    "seat": false
   },
   "프로시니엄": {
-   "set": "curtain_velvet",
-   "tile": 1.5,
-   "tint": "#3a3a3a",
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2c2721",
    "seat": false
   },
   "막": {
@@ -86,13 +86,13 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ffffff",
+   "tint": "#ffe57f",
    "seat": true
   },
   "좌석틀": {
    "set": "wood_plywood",
    "tile": 0.6,
-   "tint": "#ffffff",
+   "tint": "#e47d1d",
    "seat": true
   },
   "난간": {
@@ -109,7 +109,7 @@
  "assumed_keys": [
   "ceilH"
  ],
- "assumption_count": 16,
+ "assumption_count": 17,
  "sources": [],
  "build_log": [
   "[가정] 객석 천장 높이 없음 → 10.0",

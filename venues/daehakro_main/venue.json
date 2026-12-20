@@ -42,21 +42,21 @@
    "seat": false
   },
   "객석바닥": {
-   "set": "carpet_grey",
-   "tile": 1.5,
-   "tint": "#b8b8b8",
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#b0a6a2",
    "seat": false
   },
   "객석단": {
-   "set": "carpet_grey",
-   "tile": 1.5,
-   "tint": "#b8b8b8",
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#b0a6a2",
    "seat": false
   },
   "벽": {
-   "set": "brick_red",
+   "set": "wood_plywood",
    "tile": 1.0,
-   "tint": "#ffffff",
+   "tint": "#3a1811",
    "seat": false
   },
   "무대벽": {
@@ -72,9 +72,9 @@
    "seat": false
   },
   "프로시니엄": {
-   "set": "curtain_velvet",
-   "tile": 1.5,
-   "tint": "#3a3a3a",
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#a4553e",
    "seat": false
   },
   "막": {
@@ -86,13 +86,13 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ffffff",
+   "tint": "#b02b22",
    "seat": true
   },
   "좌석틀": {
-   "set": "wood_plywood",
+   "set": "fabric_upholstery",
    "tile": 0.6,
-   "tint": "#ffffff",
+   "tint": "#b02b22",
    "seat": true
   },
   "난간": {
@@ -107,7 +107,7 @@
  "grid_h": 18.94,
  "hang_h": 13.59,
  "assumed_keys": [],
- "assumption_count": 14,
+ "assumption_count": 28,
  "sources": [],
  "build_log": [
   "피트 10.58×2.55 아래 3.18m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",

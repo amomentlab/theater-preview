@@ -1,0 +1,102 @@
+{
+ "id": "gangdong_hangang",
+ "operator": "gangdong",
+ "operator_name": "강동문화재단 (강동아트센터)",
+ "loadin": {
+  "doors": [
+   {
+    "name": "대극장 반입단(로딩 플랫폼)",
+    "w": 6.5,
+    "h": 5.0,
+    "d": null,
+    "src": "무대일반정보_한강.pdf p6 «반입단 너비 6500mm · 반입단 높이 5000mm» — 문 개구부인지 플랫폼 치수인지 표기 모호"
+   },
+   {
+    "name": "반입장(로딩독) 내부",
+    "w": 10.0,
+    "h": 4.5,
+    "d": 7.0,
+    "src": "무대일반정보_한강.pdf p6 «반입장 규모 10000 x 7000 x 4500» [가정] 순서를 W×D×H로 읽음"
+   }
+  ],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": false,
+  "truck": "5t 트럭 반입 가능, 경사로 있음. 지하주차장 211대",
+  "note": "주차장 주출입로 왼편 다목적 광장 내 반입구 → 무대 우측(SR) 측무대로 직접 반입. 반입·반출은 사전 협의, 보호장구 착용",
+  "src": "무대일반정보_한강.pdf p1·p6"
+ },
+ "power": {
+  "kw": null,
+  "note": "받은 자료에 공급 용량·분전반 표기 없음",
+  "src": null
+ },
+ "flying": {
+  "ok": true,
+  "note": "라인세트 63줄(첫 1.025m~마지막 17.7m), 장치봉 상한 23m·하한 1m, 그리드 하면 24.85m. 배튼 하중 표기 없음",
+  "src": "무대일반정보_한강.pdf p3 · 무대평면도.pdf"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": null,
+  "surface": "조립식 덧마루 트랩형(합판+철제프레임, 마감합판 240mm, 검정) — «무대바닥 소모품 개념»",
+  "src": "무대일반정보_한강.pdf p5"
+ },
+ "fx": {
+  "fire": "협의",
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": "무대일반정보_한강.pdf p10 안전사항 7 «위험물 또는 인화물 등을 사용할 시 사전에 협의… 안전검사를 실시한 후 사용»"
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": 9,
+  "cap": 62,
+  "note": "B1 대기실·락커룸 남15·여15, 메이크업룸 8, 1F 주역분장실 6실×2명. 의상수선실·세탁실(15kg×3)·장치제작실(B1) 있음",
+  "src": "무대일반정보_한강.pdf p7"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "무대일반정보 대극장 한강",
+   "path": "refs/무대일반정보_한강.pdf"
+  },
+  {
+   "title": "상부무대기계장치 평면도(KD103)",
+   "path": "refs/무대평면도.pdf"
+  },
+  {
+   "title": "무대기계장치 배치 단면도(KD102)",
+   "path": "refs/무대단면도.pdf"
+  },
+  {
+   "title": "좌석배치도 1층",
+   "path": "refs/img_theater_hangang_1F.png"
+  },
+  {
+   "title": "좌석배치도 2층",
+   "path": "refs/img_theater_hangang_2F.png"
+  }
+ ],
+ "caveats": [
+  "반입단 6.5×5.0m 가 문 크기인지 플랫폼 치수인지 확인 필요",
+  "전기 용량·배튼 하중·방염 유효기간·작업시간·대관 기한 규정을 받은 자료에서 못 찾음",
+  "마지막 라인세트: 무대일반정보 17.7m / 평면도 실측 16.4m"
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "id": "maryhall_small",
+ "name": "서강대 메리홀 소극장 (Sogang Univ. Mary Hall Black Box Theatre)",
+ "glb": "venues/maryhall_small/maryhall_small.glb",
+ "kind": "blackbox",
+ "seats_spec": 94,
+ "seats_built": 94,
+ "fixtures_built": 0,
+ "info": "서강대 메리홀 소극장 (Sogang Univ. Mary Hall Black Box Theatre) — 조사(spec.json) 기반 자동 생성. 좌석 94석. ⚠️ 실측 아님. ⚠️ 도면 «No Scale» — 치수는 도면 숫자, 위치는 치수로 교정한 판독. 좌석 폭·갤러리 폭은 가정. 상수 쪽 Side Stage(포켓)는 벽으로 단순화",
+ "light_note": "조명: 보유 106대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 6.48,
+ "screen": [
+  0,
+  1.6,
+  -4.45
+ ],
+ "dims": {
+  "name": "서강대 메리홀 소극장 (Sogang Univ. Mary Hall Black Box Theatre)",
+  "stageW": 8.4,
+  "stageD": 8.9,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 8.4,
+  "proH": 7.73,
+  "houseW": 8.4,
+  "houseD": 8.33,
+  "ceilH": 7.73
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2c2a26",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2c2a26",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#14130e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#1a1813",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#514f4a",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#2b2a27",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 106,
+ "fit_depth": null,
+ "grid_h": 7.08,
+ "hang_h": 6.5,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 12,
+ "sources": [],
+ "build_log": [
+  "좌석 생성 94석 (spec seats_total=94)",
+  "라인셋 0개 (배튼 높이 [가정] 8.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 106"
+ ],
+ "rig": [
+  {
+   "name": "Catwalk #1",
+   "kind": "light",
+   "z": -8.55,
+   "y": 6.5,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Catwalk #2",
+   "kind": "light",
+   "z": -7.05,
+   "y": 6.5,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Catwalk #3",
+   "kind": "light",
+   "z": -5.13,
+   "y": 6.5,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Catwalk #4",
+   "kind": "light",
+   "z": -1.96,
+   "y": 6.5,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Catwalk #5",
+   "kind": "light",
+   "z": 0.99,
+   "y": 6.5,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Catwalk #6",
+   "kind": "light",
+   "z": 2.93,
+   "y": 6.5,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -8.9,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ETC Source4 19°",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "ETC Source4 26°",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "ETC Source4 36°",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "ETC Source4 50°",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Fresnel 1kW (RDS)",
+   "c": 27,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel 2kW (RDS)",
+   "c": 5,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel 650W (MARUMO)",
+   "c": 7,
+   "k": "fresnel"
+  },
+  {
+   "t": "PAR 64 1kW",
+   "c": 25,
+   "k": "par"
+  },
+  {
+   "t": "Source4 PARNel 750W",
+   "c": 10,
+   "k": "par"
+  },
+  {
+   "t": "F-100 Fog",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

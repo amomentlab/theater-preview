@@ -1,0 +1,110 @@
+{
+ "id": "jeongdong_cecil",
+ "operator": "jeongdong",
+ "operator_name": "국립정동극장 (세실)",
+ "loadin": {
+  "doors": [],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": null,
+  "truck": null,
+  "note": "장비 반입은 로비를 통해서만 가능(전용 반입구 없음). 문 치수 표기 없음. 무대 상하수·리어 공간 없음",
+  "src": "cecil_techrider.pdf «장비 반입은 로비 통해서 가능함»"
+ },
+ "power": {
+  "kw": null,
+  "note": "표기 없음",
+  "src": null
+ },
+ "flying": {
+  "ok": false,
+  "note": "상부 기계 없음(업다운 가능한 기계장치 없음). 그리드 5.0m, H빔 4.6m. 유압사다리 없음, 조립식 비계 보유",
+  "src": "cecil_techrider.pdf 특이사항"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": null,
+  "surface": null,
+  "src": null
+ },
+ "fx": {
+  "fire": null,
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": null
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": "국립정동극장 방염처리 운영 안내_260612(세실 포함): 선방염=한국소방산업기술원, 후방염=관할소방서 성적서. 유효기간 표기 없음"
+ },
+ "dressing": {
+  "rooms": 1,
+  "cap": null,
+  "note": "무대 뒤 1개(내부 2층 구조). 무대 상하수 뒷벽에 분장실 문이 노출됨",
+  "src": "cecil_techrider.pdf"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [
+  {
+   "k": "flameproof",
+   "label": "방염서류 제출",
+   "days": 7,
+   "before": "show_start",
+   "src": "국립정동극장 공연수료증 및 방염처리 운영 안내_260612 «공연 시작 7일 전까지» (세실공연장 포함)"
+  },
+  {
+   "k": "safety_edu",
+   "label": "안전교육 수료증 제출(전원)",
+   "days": 0,
+   "before": "hire_start",
+   "src": "같은 안내 «공연 셋업(무대 설치) 시작 전 제출», 유효 2년"
+  }
+ ],
+ "docs": [
+  {
+   "title": "세실 테크라이더",
+   "path": "refs/cecil_techrider.pdf"
+  },
+  {
+   "title": "세실 평면도",
+   "path": "refs/cecil_plan.pdf"
+  },
+  {
+   "title": "세실 단면도",
+   "path": "refs/cecil_section.pdf"
+  },
+  {
+   "title": "세실 도면 묶음",
+   "path": "refs/cecil_drawings.zip"
+  },
+  {
+   "title": "세실 도면 DWG(2026)",
+   "path": "refs/cecil_2026.dwg"
+  },
+  {
+   "title": "좌석배치도(2023.06)",
+   "path": "refs/seatmap_202306.jpg"
+  },
+  {
+   "title": "공연수료증 및 방염처리 운영 안내(260612, 정동극장 폴더)",
+   "path": "../jeongdong/refs/국립정동극장 공연 관련 공연수료증 및 방염처리 운영 안내_260612.pdf"
+  }
+ ],
+ "caveats": [
+  "로비 경유 반입 — 로비 문·복도 치수 확인 필요",
+  "정동극장 «작업전 유의사항»(09:00~21:30 등)이 세실에도 적용되는지 확인 필요 — 넣지 않음",
+  "전기·화기·연기·물 규정 못 찾음"
+ ]
+}

@@ -6,7 +6,7 @@
  "seats_spec": 658,
  "seats_built": 658,
  "fixtures_built": 0,
- "info": "국립국악원 예악당 (National Gugak Center Yeakdang) — 조사(spec.json) 기반 자동 생성. 좌석 658석. ⚠️ 실측 아님. ⚠️ 기술자료 2018-08판·도면 2018-06판이고 좌석도만 2026-07판. 객석 평면도가 공개되지 않아 좌석 x와 객석 폭은 좌석도를 축척 환산한 값(±0.3~0.5m), 열 z·단 높이는 단면도 판독(±0.15~0.3m). 가·라 1열 자리는 [가정]. 실제 무대는 17.65m 뒤로 30m까지 뒷무대가 이어지는데 모델은 벽으로 막혀 있다. 별좌·별우는 무대 쪽으로 비스듬한 의자를 정면으로 놓았다",
+ "info": "국립국악원 예악당 (National Gugak Center Yeakdang) — 조사(spec.json) 기반 자동 생성. 좌석 658석. ⚠️ 실측 아님. ⚠️ 기술자료 2018-08판·도면 2018-06판이고 좌석도만 2026-07판. 객석 평면도가 공개되지 않아 좌석 x와 객석 폭은 좌석도를 축척 환산한 값(±0.3~0.5m), 열 z·단 높이는 단면도 판독(±0.15~0.3m). 가·라 1열 자리는 [가정]. 실제 무대는 17.65m 뒤로 30m까지 뒷무대가 이어지는데 모델은 벽으로 막혀 있다. 가·라 구역은 곧은 열에서 의자만 무대 가운데(z −15)로 틀었고, 별좌·별우는 좌석도 마름모대로 비스듬히(33~44°) 놓았다 — 각도는 사진·좌석도 판독",
  "light_note": "조명: 보유 244대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
  "floor": "^(바닥|단_)",
  "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
@@ -44,19 +44,19 @@
   "객석바닥": {
    "set": "carpet_grey",
    "tile": 1.5,
-   "tint": "#a08f7a",
+   "tint": "#ff958c",
    "seat": false
   },
   "객석단": {
    "set": "carpet_grey",
    "tile": 1.5,
-   "tint": "#a08f7a",
+   "tint": "#ff958c",
    "seat": false
   },
   "벽": {
    "set": "plaster_white",
    "tile": 2.0,
-   "tint": "#b9aa92",
+   "tint": "#aa805f",
    "seat": false
   },
   "무대벽": {
@@ -66,15 +66,15 @@
    "seat": false
   },
   "천장재": {
-   "set": "concrete_dark",
+   "set": "plaster_white",
    "tile": 2.0,
-   "tint": "#5a5048",
+   "tint": "#9c816e",
    "seat": false
   },
   "프로시니엄": {
    "set": "plaster_white",
    "tile": 2.0,
-   "tint": "#c2b294",
+   "tint": "#7c5d42",
    "seat": false
   },
   "막": {
@@ -86,13 +86,13 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ff3553",
+   "tint": "#ff5746",
    "seat": true
   },
   "좌석틀": {
    "set": "wood_plywood",
    "tile": 0.6,
-   "tint": "#ffffff",
+   "tint": "#bd5725",
    "seat": true
   },
   "난간": {
@@ -701,7 +701,7 @@
  "grid_h": 27.75,
  "hang_h": 24.0,
  "assumed_keys": [],
- "assumption_count": 75,
+ "assumption_count": 74,
  "sources": [
   "https://www.gugak.go.kr/rent/ru/nt/onLoadRUNT010300R.do?m=06 (무대기술자료, 열람 2026-12-16)",
   "https://www.gugak.go.kr/site/homepage/menu/viewMenu?menuid=001013003003 (시설안내·사진, 열람 2026-12-16)"

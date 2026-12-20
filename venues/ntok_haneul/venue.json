@@ -36,9 +36,9 @@
    "seat": false
   },
   "객석바닥": {
-   "set": "stage_floor_black",
-   "tile": 1.2,
-   "tint": "#ffffff",
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8d4e16",
    "seat": false
   },
   "객석단": {
@@ -68,13 +68,13 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ffff53",
+   "tint": "#ffffe2",
    "seat": true
   },
   "좌석틀": {
-   "set": "fabric_upholstery",
-   "tile": 0.4,
-   "tint": "#ffff57",
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#d0984f",
    "seat": true
   },
   "추가_단_객석-5_2_0": {
@@ -1835,7 +1835,7 @@
  "grid_h": 9.0,
  "hang_h": 9.0,
  "assumed_keys": [],
- "assumption_count": 37,
+ "assumption_count": 38,
  "sources": [
   "https://www.ntok.go.kr/ntok/cm/cntnts/cntntsView.do?mi=21228&cntntsId=2540 (시설안내·도면·좌석도·시설현황, 열람 2026-12-16)",
   "https://artsandculture.google.com/story/the-national-theater-of-korea-national-theater-of-korea/2wWxPMrWyaoxIw (국립극장 제공 실내 사진, 열람 2026-12-16)"

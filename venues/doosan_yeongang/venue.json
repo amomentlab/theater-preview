@@ -1,0 +1,563 @@
+{
+ "id": "doosan_yeongang",
+ "name": "두산아트센터 연강홀 (Doosan Art Center Yonkang Hall)",
+ "glb": "venues/doosan_yeongang/doosan_yeongang.glb",
+ "kind": "proscenium",
+ "seats_spec": 620,
+ "seats_built": 620,
+ "fixtures_built": 0,
+ "info": "두산아트센터 연강홀 (Doosan Art Center Yonkang Hall) — 조사(spec.json) 기반 자동 생성. 좌석 620석. ⚠️ 실측 아님. ⚠️ 1층 8~12열·2층 4~6열 좌석 수는 평면도에 없어 [가정]. 갤러리 높이 미상",
+ "light_note": "조명: 보유 456대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 무대 양옆 고정 파이프(FIXED PIPE H:7000) 4줄 — 배튼 평면도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.6,
+ "screen": [
+  0,
+  2.0,
+  -4.535
+ ],
+ "dims": {
+  "name": "두산아트센터 연강홀 (Doosan Art Center Yonkang Hall)",
+  "stageW": 20.0,
+  "stageD": 9.07,
+  "stageH": 0.4,
+  "apronD": 1.29,
+  "proW": 14.0,
+  "proH": 6.0,
+  "houseW": 24.8,
+  "houseD": 16.4,
+  "ceilH": 11.2
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#c5402f",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#c5402f",
+   "seat": false
+  },
+  "벽": {
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#6c110f",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1c110e",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#1a0505",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#5d1506",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 456,
+ "fit_depth": null,
+ "grid_h": 8.8,
+ "hang_h": 8.4,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 8,
+ "sources": [
+  "YonkangHall_26.04.09_ver.zip (두산아트센터 기술자료, https://www.doosanartcenter.com/attach/download/53868)",
+  "STAGE/YONKANG HALL GROUND PLAN.pdf · BATTEN PLAN.pdf · SECTION SIDE.pdf (2020.04.27, A3 1/100)",
+  "STAGE/YONKANG HALL STAGE EQUIPMENT.pdf",
+  "LIGHTING/YONKANG HALL LIGHTING EQUIPMENT.pdf (Ver.2025.10.21) · CIRCUIT LIST · CIRCUIT PLAN"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 620석 (spec seats_total=620)",
+  "라인셋 22개 (배튼 높이 [가정] 7.6m)",
+  "[가정] FRONT SIDE 높이 없음 → 7.88m",
+  "[가정] TORMENTOR PIPE 높이 없음 → 7.88m",
+  "조명 위치 좌표 없음, 건너뜀: GALLERY R (NO.1~12 PLUG BOX)",
+  "조명 위치 좌표 없음, 건너뜀: GALLERY L (NO.1~4 PLUG BOX)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 456"
+ ],
+ "rig": [
+  {
+   "name": "PROSCENIUM BRIDGE",
+   "kind": "light",
+   "z": 0.1,
+   "y": 7.8,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 CEILING",
+   "kind": "light",
+   "z": 4.66,
+   "y": 8.64,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 CEILING",
+   "kind": "light",
+   "z": 6.82,
+   "y": 8.43,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 CEILING",
+   "kind": "light",
+   "z": 9.42,
+   "y": 8.19,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "BALCONY",
+   "kind": "light",
+   "z": 10.2,
+   "y": 4.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FRONT SIDE",
+   "kind": "boom",
+   "z": 3.2,
+   "y": 7.88,
+   "x0": -8.7,
+   "x1": 8.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "TORMENTOR PIPE",
+   "kind": "boom",
+   "z": -0.6,
+   "y": 7.88,
+   "x0": -8.7,
+   "x1": 8.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FOOT (FT1~4)",
+   "kind": "boom",
+   "z": 0.9,
+   "y": 0.4,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1",
+   "kind": "fly",
+   "z": -0.9,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2",
+   "kind": "fly",
+   "z": -1.27,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3",
+   "kind": "fly",
+   "z": -1.64,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.4",
+   "kind": "fly",
+   "z": -1.99,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.5",
+   "kind": "fly",
+   "z": -2.36,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.6",
+   "kind": "fly",
+   "z": -2.72,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.7",
+   "kind": "fly",
+   "z": -3.08,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.8",
+   "kind": "fly",
+   "z": -3.46,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.9",
+   "kind": "fly",
+   "z": -3.79,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.10",
+   "kind": "fly",
+   "z": -4.15,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.11",
+   "kind": "fly",
+   "z": -4.52,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.12",
+   "kind": "fly",
+   "z": -4.85,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.13",
+   "kind": "fly",
+   "z": -5.23,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.14",
+   "kind": "fly",
+   "z": -5.55,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.15",
+   "kind": "fly",
+   "z": -5.91,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.16",
+   "kind": "fly",
+   "z": -6.24,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.17",
+   "kind": "fly",
+   "z": -6.6,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.18",
+   "kind": "fly",
+   "z": -6.95,
+   "y": 7.6,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.19",
+   "kind": "fly",
+   "z": -7.3,
+   "y": 7.6,
+   "x0": -7.155,
+   "x1": 7.155,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.20",
+   "kind": "fly",
+   "z": -7.65,
+   "y": 7.6,
+   "x0": -7.08,
+   "x1": 7.08,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.21",
+   "kind": "fly",
+   "z": -8.02,
+   "y": 7.6,
+   "x0": -6.925,
+   "x1": 6.925,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.22",
+   "kind": "fly",
+   "z": -8.38,
+   "y": 7.6,
+   "x0": -6.79,
+   "x1": 6.79,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.07,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.0,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 3.0,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four Zoom 15–30° 750W",
+   "c": 36,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 25–50° 750W",
+   "c": 36,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 19°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 26°",
+   "c": 48,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36°",
+   "c": 48,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 50°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "Lens Tube 5°/10° (ETC)",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Marumo FQH-1000W Fresnel",
+   "c": 30,
+   "k": "fresnel"
+  },
+  {
+   "t": "Marumo FQH-2000W Fresnel",
+   "c": 6,
+   "k": "fresnel"
+  },
+  {
+   "t": "Kupo Par64 1kW",
+   "c": 60,
+   "k": "par"
+  },
+  {
+   "t": "Par46 250W (20세트×8)",
+   "c": 160,
+   "k": "par"
+  },
+  {
+   "t": "Altman ZS-3 Zip Strip (세트)",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Ushio SUPERSOL 2009SR/e 2kW 팔로우",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "Martin Atomic 3000 DMX 스트로브",
+   "c": 2,
+   "k": ""
+  }
+ ]
+}

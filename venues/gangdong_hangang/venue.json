@@ -1,0 +1,905 @@
+{
+ "id": "gangdong_hangang",
+ "name": "강동아트센터 대극장 한강 (Gangdong Arts Center Hangang)",
+ "glb": "venues/gangdong_hangang/gangdong_hangang.glb",
+ "kind": "proscenium",
+ "seats_spec": 850,
+ "seats_built": 850,
+ "fixtures_built": 0,
+ "info": "강동아트센터 대극장 한강 (Gangdong Arts Center Hangang) — 조사(spec.json) 기반 자동 생성. 좌석 850석. ⚠️ 실측 아님. ⚠️ 1층 열당 좌석 수 [가정] — 1층 평면도 없음. 조명 장비 목록 없음",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 14.9,
+ "screen": [
+  0,
+  2.6100000000000003,
+  -8.595
+ ],
+ "dims": {
+  "name": "강동아트센터 대극장 한강 (Gangdong Arts Center Hangang)",
+  "stageW": 23.6,
+  "stageD": 17.19,
+  "stageH": 1.01,
+  "apronD": 0.43,
+  "proW": 15.0,
+  "proH": 10.0,
+  "houseW": 25.4,
+  "houseD": 24.4,
+  "ceilH": 15.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#fff769",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#fff769",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#7d301f",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#9c4316",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2b140a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#bc776e",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#dc3b1d",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 24.85,
+ "hang_h": 24.01,
+ "assumed_keys": [],
+ "assumption_count": 5,
+ "sources": [
+  "무대일반정보_한강.pdf (한국극장 표준양식 10쪽, gdfac.or.kr Down/Display/202608)",
+  "무대평면도.pdf (상부무대기계장치 평면도, KD103)",
+  "무대단면도.pdf (무대기계장치 배치 단면도, KD102)"
+ ],
+ "build_log": [
+  "피트 15.92×3.62 아래 2.4m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 850석 (spec seats_total=850)",
+  "라인셋 63개 (배튼 높이 [가정] 12.21m)",
+  "[가정] 측벽 박스 조명(좌우) 높이 없음 → 22.13m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "ELECTRIC 1 (추정)",
+   "kind": "light",
+   "z": -1.02,
+   "y": 11.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "ELECTRIC 2 (추정)",
+   "kind": "light",
+   "z": -4.37,
+   "y": 11.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "ELECTRIC 3 (추정)",
+   "kind": "light",
+   "z": -7.97,
+   "y": 11.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "ELECTRIC 4 (추정)",
+   "kind": "light",
+   "z": -11.57,
+   "y": 11.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "APRON HOIST BATTEN 1",
+   "kind": "light",
+   "z": 3.2,
+   "y": 11.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "APRON HOIST 2",
+   "kind": "light",
+   "z": 4.6,
+   "y": 11.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 천장 브릿지(캣워크)",
+   "kind": "light",
+   "z": 12.1,
+   "y": 11.7,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 천장 조명 걸이",
+   "kind": "light",
+   "z": 16.0,
+   "y": 11.9,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측벽 박스 조명(좌우)",
+   "kind": "boom",
+   "z": 3.7,
+   "y": 22.133,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "PROSCENIUM HEAD [판독]",
+   "kind": "fly",
+   "z": -0.22,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "PROSCENIUM SIDE [판독]",
+   "kind": "fly",
+   "z": -0.47,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "HOUSE CURTAIN [판독]",
+   "kind": "fly",
+   "z": -0.72,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS02",
+   "kind": "fly",
+   "z": -1.32,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS03",
+   "kind": "fly",
+   "z": -1.57,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS04",
+   "kind": "fly",
+   "z": -1.82,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS05",
+   "kind": "fly",
+   "z": -2.07,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS06",
+   "kind": "fly",
+   "z": -2.32,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS07",
+   "kind": "fly",
+   "z": -2.57,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS08",
+   "kind": "fly",
+   "z": -2.82,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS09",
+   "kind": "fly",
+   "z": -3.07,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS10",
+   "kind": "fly",
+   "z": -3.32,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS11",
+   "kind": "fly",
+   "z": -3.57,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS12",
+   "kind": "fly",
+   "z": -3.82,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS13",
+   "kind": "fly",
+   "z": -4.07,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS15",
+   "kind": "fly",
+   "z": -4.67,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS16",
+   "kind": "fly",
+   "z": -4.92,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS17",
+   "kind": "fly",
+   "z": -5.17,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS18",
+   "kind": "fly",
+   "z": -5.42,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS19",
+   "kind": "fly",
+   "z": -5.67,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS20",
+   "kind": "fly",
+   "z": -5.92,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS21",
+   "kind": "fly",
+   "z": -6.17,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS22",
+   "kind": "fly",
+   "z": -6.42,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS23",
+   "kind": "fly",
+   "z": -6.67,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS24",
+   "kind": "fly",
+   "z": -6.92,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS25",
+   "kind": "fly",
+   "z": -7.17,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS26",
+   "kind": "fly",
+   "z": -7.42,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS27",
+   "kind": "fly",
+   "z": -7.67,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS29",
+   "kind": "fly",
+   "z": -8.27,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS30",
+   "kind": "fly",
+   "z": -8.52,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS31",
+   "kind": "fly",
+   "z": -8.77,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS32",
+   "kind": "fly",
+   "z": -9.02,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS33",
+   "kind": "fly",
+   "z": -9.27,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS34",
+   "kind": "fly",
+   "z": -9.52,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS35",
+   "kind": "fly",
+   "z": -9.77,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS36",
+   "kind": "fly",
+   "z": -10.02,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS37",
+   "kind": "fly",
+   "z": -10.27,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS38",
+   "kind": "fly",
+   "z": -10.52,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS39",
+   "kind": "fly",
+   "z": -10.77,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS40",
+   "kind": "fly",
+   "z": -11.02,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS41",
+   "kind": "fly",
+   "z": -11.27,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS43",
+   "kind": "fly",
+   "z": -11.87,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS44",
+   "kind": "fly",
+   "z": -12.12,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS45",
+   "kind": "fly",
+   "z": -12.37,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS46",
+   "kind": "fly",
+   "z": -12.62,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS47",
+   "kind": "fly",
+   "z": -12.87,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS48",
+   "kind": "fly",
+   "z": -13.12,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS49",
+   "kind": "fly",
+   "z": -13.37,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS50",
+   "kind": "fly",
+   "z": -13.62,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS51",
+   "kind": "fly",
+   "z": -13.87,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS52",
+   "kind": "fly",
+   "z": -14.12,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS53",
+   "kind": "fly",
+   "z": -14.37,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS54",
+   "kind": "fly",
+   "z": -14.62,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS55",
+   "kind": "fly",
+   "z": -14.87,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS56",
+   "kind": "fly",
+   "z": -15.17,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS57",
+   "kind": "fly",
+   "z": -15.65,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS58",
+   "kind": "fly",
+   "z": -15.9,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS59",
+   "kind": "fly",
+   "z": -16.15,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "LS60",
+   "kind": "fly",
+   "z": -16.4,
+   "y": 12.21,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -17.45,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.3,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.3,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

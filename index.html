@@ -64,6 +64,7 @@
   .cueRow .rw{color:var(--acc)}
   #moveOut{font-size:12px;line-height:1.5} #moveOut ul{margin:6px 0;padding-left:18px}
   .lab{font-size:11px;color:#fff;background:rgba(0,0,0,.55);padding:1px 5px;border-radius:3px;white-space:nowrap}
+  .lab.grd{font-size:10px;padding:0 3px;background:rgba(0,0,0,.4);color:#ffe7a8;font-variant-numeric:tabular-nums}
   .lab.big{font-size:13px;font-weight:700;color:var(--acc);background:none;text-shadow:0 1px 3px #000}
   .lab.sel{background:var(--acc);color:#111}
   .lab.rig{font-size:10px;background:rgba(60,40,0,.7);color:#ffd27a}
@@ -163,6 +164,8 @@
   aside{scrollbar-gutter:stable} .step{padding:20px 18px 28px;display:flex;flex-direction:column;gap:12px} .step>h2{font-size:20px;letter-spacing:-.03em;margin:0 0 2px;color:var(--text)} .step .note{font-size:12px;margin:0;color:#a8a398} .step>h3.sub{margin:8px 0 -4px;font-size:14px}
   .step button.b{font-size:14px;padding:10px 10px;white-space:normal} .step .quick button.b,.step .rowx button{padding:7px 9px;font-size:13px} .step select,.step input[type=number],.step input[type=text]{font-size:14px;padding:8px} .step .f span{font-size:12px} .step .chk{font-size:13px}
   .step .wide{width:100%;font-weight:700} .step .next{align-self:flex-end;margin-top:6px;border-color:transparent;background:none;color:var(--acc);font-weight:700} .step .next:hover{border-color:var(--acc)}
+  #charBox .chT{font-size:12.5px;color:var(--dim);margin:12px 0 5px;font-weight:700} #charBox .chT:first-child{margin-top:2px} #charBox .add .b{text-align:left;white-space:normal;word-break:keep-all;line-height:1.3}
+  #hireBox h4{margin:14px 0 6px;font-size:14px} #hireBox h4:first-child{margin-top:2px} #hireBox .hn{font-size:12.5px;color:#b9b3a6;margin:4px 0;text-wrap:pretty} #hireBox .hs{display:block;color:#8d887c;font-size:11px;margin-top:1px} #hireBox .ht{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums} #hireBox .ht td,#hireBox .ht th{padding:4px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top} #hireBox .ht td:nth-child(3),#hireBox .ht td:nth-child(4){white-space:nowrap} #hireBox .ht tr.src td{border-bottom:1px solid var(--line);padding-top:0} #hireBox tr.bad td,#hireBox .bad{color:var(--bad)} #hireBox tr.warn td,#hireBox .warn{color:var(--acc)} #hireBox .ok{color:var(--ok)} #hireBox .hl{margin:4px 0;padding-left:18px;font-size:12.5px} #hireBox .hl li{margin:3px 0} #hireBox .huse{display:flex;flex-direction:column;gap:2px} #hireBox a{color:var(--acc)}
   .chips{display:flex;flex-wrap:wrap;gap:6px} .chips button{background:none;border:1px solid var(--line);color:#c4bfb3;border-radius:99px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer} .chips button.on{background:var(--text);color:#111;border-color:var(--text);font-weight:700}
   details.acc{border-top:1px solid var(--line);margin:0} details.acc+details.acc{margin-top:-12px} .acc>summary{cursor:pointer;list-style:none;padding:12px 0;font-size:14px;font-weight:600;color:#d8d3c7;display:flex;justify-content:space-between;letter-spacing:0} .acc>summary::-webkit-details-marker{display:none} .acc>summary::after{content:'+';color:var(--dim);font-size:17px;line-height:1} .acc[open]>summary::after{content:'–'} .acc>summary:hover{color:#fff} .accB{display:flex;flex-direction:column;gap:10px;padding:2px 0 16px} #objN{margin-right:auto;padding-left:6px;color:var(--dim)}
   #st_light #ltDark{background:var(--acc);color:#111;border-color:var(--acc)} #st_cue #cueGo{background:none;color:var(--acc);border-color:var(--acc)}
@@ -290,6 +293,7 @@
     <div class="grid2" id="tFields"></div>
     </div>
     <p class="note">기준점 0 = 프로시니엄 선의 중앙. 객석에서 보아 오른쪽이 상수, 왼쪽이 하수.</p>
+    <label class="chk"><input type="checkbox" id="gridShow"> 무대 바닥 1m 격자 (배우 위치 잡기)</label>
   </section>
   <section>
     <h2>② 배우·세트·국악기 올리기</h2>
@@ -483,8 +487,16 @@ const TYPES = {
   light: {label:'조명기',    w:0.3, d:0.3, h:0.45, color:'#1c1c1f', hidden:true},
   flat:  {label:'세트 벽',   w:2.4, d:0.1, h:3,    color:'#6e7f6a', geo:'box'},
   screen:{label:'스크린',    w:4,   d:0.05,h:2.25, color:'#f4f4f4', geo:'box', elev:1},
-  riser: {label:'덧마루',    w:1.8, d:0.9, h:0.45, color:'#9b7a52', riser:true, hidden:true}
+  riser: {label:'덧마루',    w:1.8, d:0.9, h:0.45, color:'#9b7a52', riser:true, hidden:true},
+  fog:   {label:'포그머신',  w:0.5, d:0.28,h:0.24, color:'#2a2c30', geo:'box', fog:true}
 };
+/* 포그머신 — 종류별 연기 흐름 [가정: 화면용 흉내, 실제 확산은 공조·온도에 따라 다름] · 정격 W 는 흔한 기종 대표값 [가정 ⚠️ 기종마다 다름] */
+const FOGK={
+  fog:{label:'포그 (굵은 연기, 앞으로 뿜음)', w:1500},
+  haze:{label:'헤이즈 (옅은 안개, 공간을 채움 — 빛줄기가 보임)', w:1000},
+  low:{label:'저연무 (바닥에 깔리는 연기)', w:1500},
+};
+const isFog = o => !!TYPES[o?.type]?.fog;
 // 덧마루 규격 — 현장 통칭(자 = 0.3m 로 반올림한 치수) [가정: 극장마다 실제 치수 다름 · 1자=0.303m]
 const RISER_SPECS=[['3x6','3×6자',0.9,1.8],['4x8','4×8자',1.2,2.4],['4x6','4×6자',1.2,1.8],['3x3','3×3자',0.9,0.9],['6x6','6×6자',1.8,1.8]];
 const RISER_DECK=.15;   // 판 두께 T=15cm (아르코 소극장 기술정보 260723 p6 «덧마루 T=15cm»)
@@ -504,7 +516,11 @@ const FIX = {
   mvb:{label:'무빙 빔 (아주 가는 빛)', short:'무빙 빔', angle:5, zoom:[2,14], pen:.2, cd:2200, mover:true},
   follow:{label:'팔로우 스팟 (사람 따라감)', short:'팔로우', angle:8, zoom:[5,16], pen:.06, cd:2600},
   cyc:{label:'호리존트 (뒷벽 물들임)', short:'호리존트', angle:100, pen:1, cd:170},
+  // 원인(연출가 12-20 «프로젝터 스크린도 행잉해서 실제로 프로젝터 빛까지»): 영상은 조명처럼 빛이라 조명기 한 종류로 둔다 — 16:9 그림을 빛으로 비춘다 [가정: 밝기·화각은 흔한 단초점~표준 렌즈 값]
+  proj:{label:'프로젝터 (영상 비추기)', short:'프로젝터', angle:30, zoom:[12,60], pen:.03, cd:260, proj:true},
 };
+const isProj = o => o?.type==='light' && o.fix==='proj';
+const PROJ_KO={ink:'먹 산수',sea:'밤바다',fire:'불길',dawn:'새벽 하늘',title:'제목 글자'};
 const angOf = o => { const f=FIX[o.fix]||FIX.ers26; return f.zoom? Math.max(f.zoom[0],Math.min(f.zoom[1], +o.zoom||f.angle)) : f.angle; };
 const isMover = o => o?.type==='light' && !!FIX[o.fix]?.mover;
 const headDrop = o => isMover(o)? .42 : o.fix==='follow'? 0 : .25;   // 걸이 파이프에서 빛 나오는 머리까지
@@ -521,6 +537,8 @@ const HANG={
   panel:{label:'걸린 세트 판', color:'#6e7f6a', note:'배튼에 매단 판(나무·폼보드 등)'},
   house:{label:'주막 (무대 앞 큰 막)', color:'#7c1620', note:'공연 시작 전에 무대를 가리는 막. 양옆으로 열린다'},
   prop:{label:'매단 소품 (등·달)', color:'#f0d890', note:'줄로 매단 둥근 소품'},
+  screen:{label:'프로젝터 스크린', color:'#e4e3df', note:'영상을 받는 흰 막 — 앞에서 비추기(프론트)·뒤에서 비추기(리어). 크기는 16:9'},
+  truss:{label:'구조물 (트러스·파이프 틀)', color:'#a7aab0', note:'배튼에 연결한 틀. 아래 세트를 위에서 잡아주거나 조명·소품을 단다 — 고정 그리드 극장에서도 연결은 협의로 가능'},
 };
 for(const [k,v] of Object.entries(HANG)) TYPES['h_'+k]={label:v.label, w:2, d:.03, h:2, color:v.color, hang:k, hidden:true};
 const isHang = o => !!TYPES[o.type]?.hang;
@@ -544,7 +562,7 @@ async function loadVenueIndex(){
     const ids = await (await fetch('venues/index.json',{cache:'no-store'})).json();
     for(const d of ids){
       const v = await (await fetch(`venues/${d}/venue.json`,{cache:'no-store'})).json();
-      v.floor = new RegExp(v.floor); v.seat = new RegExp(v.seat); VENUES[v.id] = v;
+      v.floor = new RegExp(v.floor); v.seat = new RegExp(v.seat); v.dir = d; VENUES[v.id] = v;   /* 폴더 이름 ≠ id 인 극장(cgv_daehakro_6 ↔ cgv6) — 검증 12-18 H1 */
     }
   }catch(e){ console.warn('극장 목록을 못 읽음 (file:// 로 열었으면 정상):', e.message); }
   fillVenueSel();
@@ -562,7 +580,7 @@ function load(){
   return structuredClone(DEFAULT);
 }
 function merge(j){ const d = structuredClone(DEFAULT);
-  return {show:j.show||{}, rider:j.rider||null, setBox:j.setBox, takes:Array.isArray(j.takes)?j.takes:[], script:j.script||'', promOff:!!j.promOff, setZ:j.setZ, litMap:!!j.litMap, demo:j.demo||false, base:j.base||'', venue:j.venue||'param', store:j.store||{}, fit:j.fit||{}, theater:{...d.theater,...j.theater}, plan:{...d.plan,...j.plan}, lt:{...d.lt,...(j.lt&&j.lt.house==null?{house:j.lt.work??100}:{}),...j.lt}, aud:{...d.aud,...j.aud}, cues:Array.isArray(j.cues)?j.cues:[], cueIdx:Number.isInteger(j.cueIdx)?j.cueIdx:-1, cueStore:j.cueStore||{}, moveBak:j.moveBak||null, music:j.music||null, showRoute:j.showRoute!==false, showFoot:j.showFoot, wings:{...d.wings,...j.wings}, gSeat:['chair','mat'].includes(j.gSeat)?j.gSeat:'cushion', gPlayer:j.gPlayer!==false, motion:j.motion!==false, objects:Array.isArray(j.objects)?j.objects:[]}; }
+  return {show:j.show||{}, rider:j.rider||null, setBox:j.setBox, takes:Array.isArray(j.takes)?j.takes:[], script:j.script||'', promOff:!!j.promOff, setZ:j.setZ, litMap:!!j.litMap, demo:j.demo||false, base:j.base||'', venue:j.venue||'param', store:j.store||{}, fit:j.fit||{}, theater:{...d.theater,...j.theater}, plan:{...d.plan,...j.plan}, lt:{...d.lt,...(j.lt&&j.lt.house==null?{house:j.lt.work??100}:{}),...j.lt}, aud:{...d.aud,...j.aud}, cues:Array.isArray(j.cues)?j.cues:[], cueIdx:Number.isInteger(j.cueIdx)?j.cueIdx:-1, cueStore:j.cueStore||{}, moveBak:j.moveBak||null, music:j.music||null, showRoute:j.showRoute!==false, showFoot:j.showFoot, showGrid:j.showGrid!==false, hire:j.hire||{start:'',show:'',use:{}}, wings:{...d.wings,...j.wings}, gSeat:['chair','mat'].includes(j.gSeat)?j.gSeat:'cushion', gPlayer:j.gPlayer!==false, motion:j.motion!==false, objects:Array.isArray(j.objects)?j.objects:[]}; }
 let saveT = null;
 const dayStr=()=>{ const d=new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };   // 세계 표준시로 찍혀 아침 9시 전에는 하루 일렀다
 // 원인(UX진단 2-3): 되돌리기가 없고 Delete 한 번에 지워지며 자동저장이 덮어써 복구 불가 → 오브제 배치 스냅숏 30단계
@@ -750,9 +768,16 @@ const downRay = new THREE.Raycaster(); downRay.far = 30;
 // maxY: 그 높이 아래에서 첫 바닥 (원인(검증 12-13): 2층 아래 1층에서 2층 바닥을 잡아 7m 떠오름)
 // 원인(r22): 덧마루 위에 배우를 끌어 올려도 극장 바닥 높이에 묻힘 → 덧마루 윗면도 바닥으로 셈 (시야 표본·덧마루 자신은 극장 바닥만)
 function inFoot(o,x,z){ const t=-o.rot*DEG, dx=x-o.x, dz=z-o.z, lx=dx*Math.cos(t)-dz*Math.sin(t), lz=dx*Math.sin(t)+dz*Math.cos(t); return Math.abs(lx)<=o.w/2+1e-6 && Math.abs(lz)<=o.d/2+1e-6; }
+// 원인(연출가 12-18 «덧마루는 누적되어 쌓인다 · 오브젝트 위에 오브젝트»): 덧마루가 극장 바닥에만 얹혀(skip='all') 겹쳐 쌓이지 않았고, 단·큐브 위엔 아무것도 못 올렸다
+// → 윗면이 평평한 것(덧마루·단·큐브·원기둥)을 모두 바닥으로 센다. 자기와 «자기 위에 얹힌 것»은 빼서 아래 것이 위 것을 밟고 솟지 않게 한다
+const SURF=new Set(['box','cube','cyl']);
+const isSurf = o => isRiser(o) || SURF.has(o?.type);
+function riders(o){ const out=new Set([o.id]), q=[o]; while(q.length){ const b=q.pop(), top=(b.base||0)+(+b.elev||0)+b.h;
+  for(const r of S.objects){ if(out.has(r.id)||r.base==null) continue; if(Math.abs(r.base-top)<.02 && inFoot(b,r.x,r.z)){ out.add(r.id); q.push(r); } } } return out; }
 function floorAt(x,z,maxY=20,skip=null){
   let y=floorBase(x,z,maxY); if(skip==='all') return y;
-  for(const r of S.objects){ if(!isRiser(r) || r.id===skip) continue; const top=(r.base||0)+(+r.elev||0)+r.h; if(top>maxY+.011 || top<=y) continue; if(inFoot(r,x,z)) y=top; }
+  const ex = skip&&typeof skip==='object' ? riders(skip) : new Set([skip]);
+  for(const r of S.objects){ if(!isSurf(r) || ex.has(r.id)) continue; const top=(r.base||0)+(+r.elev||0)+r.h; if(top>maxY+.011 || top<=y) continue; if(inFoot(r,x,z)) y=top; }
   return y;
 }
 function floorBase(x,z,maxY=20){
@@ -772,6 +797,26 @@ function floorBase(x,z,maxY=20){
 
 /* ───────── 실제 극장 GLB ───────── */
 const venueG = new THREE.Group(); scene.add(venueG);
+// 무대 바닥 1m 격자 — 원인(연출가 12-18 «가로·세로 1,000mm마다 라인 — 연습하는 배우가 보기 쉽게»): 실제 극장엔 격자가 없어 위치를 «몇 m»로 못 잡았다
+// 선은 0.5m마다 실제 바닥 높이를 재서 따라가고, 무대 높이와 0.3m 넘게 다른 곳(오케스트라 피트·객석)은 끊는다
+const gridG = new THREE.Group(); scene.add(gridG);
+function buildFloorGrid(){
+  gridG.traverse(o=>{ o.geometry?.dispose(); }); gridG.clear(); if(!venueOn() || S.showGrid===false) return;
+  const d=D(), st=d.stageH||0, hw=Math.floor(d.stageW/2), z0=-Math.floor(d.stageD), z1=Math.floor(d.apronD||0), step=.5, pts=[], acc=[], C=new Map();
+  const fy=(x,z)=>{ const k=x.toFixed(2)+','+z.toFixed(2); if(C.has(k)) return C.get(k); const y=floorBase(x,z,st+1.5), v=Math.abs(y-st)<.3? y+.014 : null; C.set(k,v); return v; };
+  const seg=(arr,ax,az,bx,bz)=>{ const n=Math.max(1,Math.round(Math.hypot(bx-ax,bz-az)/step));
+    for(let i=0;i<n;i++){ const xa=ax+(bx-ax)*i/n, za=az+(bz-az)*i/n, xb=ax+(bx-ax)*(i+1)/n, zb=az+(bz-az)*(i+1)/n, ya=fy(xa,za), yb=fy(xb,zb); if(ya==null||yb==null) continue; arr.push(xa,ya,za, xb,yb,zb); } };
+  for(let x=-hw;x<=hw;x++) seg(x===0?acc:pts, x,z0, x,z1);
+  for(let z=z0;z<=z1;z++) seg(z===0?acc:pts, -hw,z, hw,z);
+  const ln=(arr,c,op)=>{ const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(arr,3));
+    const l=new THREE.LineSegments(g,new THREE.LineBasicMaterial({color:c,transparent:true,opacity:op,depthWrite:false})); l.renderOrder=2; gridG.add(l); };
+  ln(pts,'#e8e2d2',.42); ln(acc,'#ffb000',.95);
+  // 눈금 숫자: 플라스터 선(0) 바로 뒤에 좌우 m(상수 +, 하수 −), 센터라인 옆에 안쪽으로 m
+  const yl=x=>(fy(x,-.3)??st+.014);
+  for(let x=-hw;x<=hw;x++){ if(fy(x,-.3)==null) continue; gridG.add(label(x===0?'0':(x>0?'상':'하')+Math.abs(x), new THREE.Vector3(x,yl(x),-.3),'lab grd')); }
+  for(let z=z0;z<=z1;z++){ if(z===0||fy(.3,z)==null) continue; gridG.add(label((z<0?'':'앞')+Math.abs(z)+'m', new THREE.Vector3(.3,fy(.3,z),z),'lab grd')); }
+  applyLabelVis();
+}
 let venueFloors = [], venueSeats = [], venueHigh = [], venueWalls = [], venueTok = 0;
 const gltfLoader = new GLTFLoader();
 const venueCache = {};
@@ -802,7 +847,7 @@ function instanceSeats(root, V){
     im.instanceMatrix.needsUpdate=true; im.computeBoundingSphere(); im.name='좌석묶음'; im.receiveShadow=true; venueG.add(im); }
 }
 function buildVenue(){
-  venueG.clear(); venueFloors=[]; venueSeats=[]; venueHigh=[]; venueWalls=[];
+  venueG.clear(); venueFloors=[]; venueSeats=[]; venueHigh=[]; venueWalls=[]; buildFloorGrid();   // 옛 극장 격자를 먼저 지운다(기본 극장은 자체 격자)
   const on = venueOn();
   theaterG.visible = !on;
   document.getElementById('paramBox').style.display = on?'none':'';
@@ -885,7 +930,7 @@ function afterVenue(){
     for(const [t,st] of P){ const b=document.createElement('button'); b.className='b'; b.textContent=t; b.title=st.name; b.onclick=()=>{ sel.value=st.i; seatCam(); flash(`${t}: ${st.name}`); }; q.appendChild(b); }
   }
   clearMap(); const mo=document.getElementById('mapOut'); if(mo) mo.textContent='';
-  buildObjects(); buildPlan(); fitOrtho(true); setMode(mode); buildAudience(); hangNote(); if(moveAfter?.v===S.venue){ const {f}=moveAfter; moveAfter=null; f(); }   // 불러오는 중에 다른 극장으로 가면 돌아올 때까지 미룬다
+  buildFloorGrid(); if(step==='check') hireRender(); buildObjects(); buildPlan(); fitOrtho(true); setMode(mode); buildAudience(); hangNote(); if(moveAfter?.v===S.venue){ const {f}=moveAfter; moveAfter=null; f(); }   // 불러오는 중에 다른 극장으로 가면 돌아올 때까지 미룬다
 }
 
 /* ───────── 도면 ───────── */
@@ -913,6 +958,40 @@ function buildPlan(fitNew=false){
 
 /* ───────── 오브제 ───────── */
 const objG = new THREE.Group(); scene.add(objG);
+/* 포그 입자 — 기계마다 고리 버퍼, 화면 밝기(워크·조명)에 따라 연기 밝기도 바뀐다 */
+const fogG=new THREE.Group(); scene.add(fogG); const FOGS=new Map();
+const fogMat=()=>new THREE.ShaderMaterial({transparent:true, depthWrite:false, uniforms:{col:{value:new THREE.Color('#e4e4e2')}, scl:{value:300}, orth:{value:0}},
+  vertexShader:'attribute float sz; attribute float al; varying float vA; uniform float scl; uniform float orth; void main(){ vec4 mv=modelViewMatrix*vec4(position,1.); vA=al; gl_PointSize = orth>0. ? sz*orth : sz*scl/max(.1,-mv.z); gl_Position=projectionMatrix*mv; }',
+  fragmentShader:'uniform vec3 col; varying float vA; void main(){ float d=length(gl_PointCoord-.5); float a=smoothstep(.5,.0,d); a*=a; if(a*vA<.002) discard; gl_FragColor=vec4(col, a*vA); }'});
+const FOG_N={fog:320, haze:200, low:380};
+function fogSys(o){ const k=FOGK[o.fk]?o.fk:'fog'; let f=FOGS.get(o.id); if(f&&f.k===k) return f; if(f){ fogG.remove(f.pts); f.pts.geometry.dispose(); }
+  const n=FOG_N[k], g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(n*3),3)); g.setAttribute('sz',new THREE.BufferAttribute(new Float32Array(n),1)); g.setAttribute('al',new THREE.BufferAttribute(new Float32Array(n),1));
+  const pts=new THREE.Points(g,fogMat()); pts.frustumCulled=false; pts.raycast=()=>{}; pts.renderOrder=5; fogG.add(pts);
+  f={k,n,pts,v:new Float32Array(n*3),age:new Float32Array(n).fill(99),life:new Float32Array(n).fill(1),s0:new Float32Array(n),acc:0,i:0}; FOGS.set(o.id,f); return f; }
+function fogLight(){ const gm=S.lt.bo?0:(S.lt.gm??100)/100, lit=S.objects.some(o=>o.type==='light'&&(+o.lv||+o.level||0)>0)?.75:0; return Math.max(.16, Math.min(1, .16+.84*Math.max((S.lt.work??100)/100, gm*lit))); }
+function stepFog(dt){
+  const ids=new Set(); for(const o of S.objects) if(isFog(o)) ids.add(o.id);
+  for(const [id,f] of FOGS) if(!ids.has(id)){ fogG.remove(f.pts); f.pts.geometry.dispose(); f.pts.material.dispose(); FOGS.delete(id); }
+  if(!ids.size) return;
+  const H=renderer.domElement.height, sc=cam.isOrthographicCamera? 0 : H/(2*Math.tan(cam.fov*Math.PI/360)), orth=cam.isOrthographicCamera? H*cam.zoom/(cam.top-cam.bottom) : 0, lf=fogLight();
+  for(const o of S.objects){ if(!isFog(o)) continue; const f=fogSys(o), P=f.pts.geometry.attributes.position.array, SZ=f.pts.geometry.attributes.sz.array, AL=f.pts.geometry.attributes.al.array, V=f.v, k=f.k;
+    const u=f.pts.material.uniforms; u.scl.value=sc; u.orth.value=orth; u.col.value.setScalar(.9*lf);
+    const out=Math.max(0,Math.min(100,o.out??70))/100, on=o.on!==false, th=-(o.rot||0)*DEG, dx=Math.sin(th), dz=Math.cos(th), y0=(o.base||0)+(+o.elev||0), ny=y0+o.h*.5;
+    const rate= on ? (k==='haze'?14:k==='low'?34:40)*out : 0; f.acc+=rate*dt;
+    while(f.acc>=1){ f.acc-=1; const i=f.i; f.i=(f.i+1)%f.n; const R=Math.random, j=(R()-.5);
+      P[i*3]=o.x+dx*o.d*.5; P[i*3+1]=ny; P[i*3+2]=o.z+dz*o.d*.5;
+      const sp = k==='fog'? 2.2*(.6+.4*R()) : k==='low'? .9*(.6+.4*R()) : .5;
+      V[i*3]=dx*sp + (-dz)*j*(k==='low'?.9:.35); V[i*3+1]= k==='haze'? .35 : k==='low'? -.05 : .12*R(); V[i*3+2]=dz*sp + dx*j*(k==='low'?.9:.35);
+      f.age[i]=0; f.life[i]= k==='haze'? 14+6*R() : k==='low'? 10+4*R() : 6+3*R(); f.s0[i]=k==='haze'? .8 : .18; }
+    const drag=Math.exp(-(k==='fog'?.75:k==='low'?.45:.3)*dt), lift=k==='fog'?.07:k==='haze'?.03:-.02, amax=k==='haze'?.05:k==='low'?.30:.24, smax=k==='haze'?4.2:k==='low'?3:2.3;
+    for(let i=0;i<f.n;i++){ const a=f.age[i]+=dt, L=f.life[i]; if(a>=L){ AL[i]=0; SZ[i]=0; continue; }
+      V[i*3]*=drag; V[i*3+2]*=drag; V[i*3+1]=V[i*3+1]*drag+lift*dt; V[i*3]+=(Math.random()-.5)*.25*dt; V[i*3+2]+=(Math.random()-.5)*.25*dt;
+      P[i*3]+=V[i*3]*dt; P[i*3+1]+=V[i*3+1]*dt; P[i*3+2]+=V[i*3+2]*dt;
+      if(k==='low') P[i*3+1]=Math.max(y0+.05, Math.min(y0+.35, P[i*3+1])); else P[i*3+1]=Math.max(y0+.05, P[i*3+1]);
+      const t=a/L; SZ[i]=f.s0[i]+(smax-f.s0[i])*Math.sqrt(t); AL[i]=amax*Math.min(1,a/.4)*(t<.55?1:Math.max(0,(1-t)/.45)); }
+    f.pts.geometry.attributes.position.needsUpdate=true; f.pts.geometry.attributes.sz.needsUpdate=true; f.pts.geometry.attributes.al.needsUpdate=true; } }
+/* 빛줄기 안개 농도 = 헤이즈 슬라이더와 켜진 기계 중 큰 값 (포그는 공중에 덜 남는다 [가정]) */
+function hazeEff(){ let v=S.lt.haze??35; for(const o of S.objects) if(isFog(o)&&o.on!==false){ const k=FOGK[o.fk]?o.fk:'fog', out=o.out??70; v=Math.max(v, k==='haze'?out*.9 : k==='fog'? out*.4 : 0); } return v; }
 // r22: 소대·덧마루·앉은 연주 상태 (initAll 보다 먼저 선언해야 함)
 let rsSpec='3x6';
 const standUp = h => ({elev:+Math.max(0,.62-h).toFixed(2), stand:true});
@@ -941,7 +1020,7 @@ function gripOf(o){ const g={}; for(const q of S.objects) if(q.with===o.id && q.
 function humanParts(o){
   const H=o.h, f=TYPES[o.type]?.person==='f', g=new THREE.Group(), parts=[];
   const M=c=>new THREE.MeshStandardMaterial({color:c, roughness:.75});
-  const skin=M('#d8ad8a'), top=M(o.color), bot=M(f?'#2b2b33':'#25262c'), hair=M('#17120f'), shoe=M('#0e0e10');
+  const mq=o.mq&&M('#cdc6b8'), skin=mq||M('#d8ad8a'), top=mq||M(o.color), bot=mq||M(f?'#2b2b33':'#25262c'), hair=mq||M('#17120f'), shoe=mq||M('#0e0e10');   // 마네킹: 온몸 한 색
   const add=(geo,m,x,y,z,sx=1,sy=1,sz=1,rz=0)=>{ const p=new THREE.Mesh(geo,m); p.position.set(x,y,z); p.scale.set(sx,sy,sz); p.rotation.z=rz; p.castShadow=true; p.receiveShadow=true; g.add(p); parts.push(p); return p; };
   const cap=(r,len)=>new THREE.CapsuleGeometry(r,len,4,12);
   const shW=(f?.215:.25)*H, hipW=(f?.20:.18)*H, legX=(f?.052:.05)*H, legR=(f?.034:.038)*H;
@@ -968,7 +1047,8 @@ function humanParts(o){
   add(new THREE.CylinderGeometry(.028*H,.032*H,.06*H,12), skin, 0, .825*H, 0);
   add(new THREE.SphereGeometry(.062*H,24,16), skin, 0, .915*H, .005*H, .92,1.12,1);
   add(new THREE.BoxGeometry(.016*H,.022*H,.022*H), skin, 0, .905*H, .066*H);                      // 코 = 얼굴 방향
-  for(const sx of [-1,1]) add(new THREE.SphereGeometry(.007*H,8,6), M('#111'), sx*.021*H, .925*H, .06*H);
+  // 마네킹은 눈 없음(치마 몸도 안 씀 — 마네킹은 모두 기본 몸)
+  if(!mq) for(const sx of [-1,1]) add(new THREE.SphereGeometry(.007*H,8,6), M('#111'), sx*.021*H, .925*H, .06*H);
   // 원인(시험 12-13): 머리카락 반구가 얼굴과 겹쳐 얼룩(z-fighting) → 뒤로 기울여 이마를 드러냄
   const hr=add(new THREE.SphereGeometry(.067*H,24,16,0,Math.PI*2,0,Math.PI*.5), hair, 0, .93*H, -.008*H, .97,1.15,1.05); hr.rotation.x=-.45;
   if(f) add(cap(.05*H,.12*H), hair, 0, .84*H, -.045*H, 1.25,1,.55);
@@ -1098,7 +1178,8 @@ function footMesh(it){
 // 같은 편성에 같은 옷이 줄줄이 서지 않게 치마 색만 돌려 쓴다. «옷 색»을 손대면 그 색
 const SKIRT_SEAT=[null,'#1f3a6e','#7a1f3d','#8a4a1f'], SKIRT_STAND=['#cbbd9e','#8e2f45','#27456f','#3f6b54'];
 function realBody(o){
-  const kd=q=>kindOf({...q, person:TYPES[q.type].person, pung:isPung(q)}), k=kd(o); if(!k) return null;   // 의자에 앉은 사람은 아직 옛 도형 [남은 일]
+  if(o.mq) return null;   // 마네킹은 옷 없는 도형 몸(12-18 캐릭터 고르기)
+  const kd=q=>kindOf({...q, person:TYPES[q.type].person, pung:isPung(q)||!!q.pungLook}), k=kd(o); if(!k) return null;   // 의자에 앉은 사람은 아직 옛 도형 [남은 일]
   const a=loadKind(k,gltfLoader,kk=>{ let n=0; for(const q of S.objects) if(isPerson(q) && meshById.has(q.id) && kd(q)===kk){ swapMesh(q); n++; } if(n) applyLabelVis(); }); if(!a.scene) return null;
   const own=o.color && o.color!==TYPES[o.type].color ? o.color : null;
   return makeBody(k,o.h, own||(k==='f_seat'?SKIRT_SEAT[o.id%4]:null), own||SKIRT_STAND[o.id%4]);
@@ -1125,7 +1206,7 @@ const actOn=o=>{ if(!o.act||o.sit||S.motion===false||mode==='plan') return false
 // 시야를 잴 때는 시작 자리·멈춘 자세로. 원인(검증 r29 흠 6): 춤추는 순간마다 가림이 달라 누를 때마다 값이 바뀜
 function freezePeople(){ const mv=S.motion; S.motion=false; for(const m of meshById.values()) m.userData.still=null; animPeople(0); objG.updateMatrixWorld(true); return ()=>{ S.motion=mv; }; }
 // 덧마루 위·아래를 지날 때 높이. 원인(검증 r29 흠 3): 시작 자리 높이 그대로라 단 밖에서 0.4m 뜨거나 단에 묻힘
-function actFloor(o,m,x,z){ const rs=S.objects.filter(isRiser); if(!rs.length) return o.base||0; const k=[o.x,o.z,S.venue].join(); if(m.userData.fk!==k){ m.userData.fk=k; m.userData.fb=floorAt(o.x,o.z,(o.base||0)+1,'all'); } let y=m.userData.fb; for(const r of rs){ const top=(r.base||0)+(+r.elev||0)+r.h; if(top>y&&top<(o.base||0)+2&&inFoot(r,x,z)) y=top; } return y; }
+function actFloor(o,m,x,z){ const rs=S.objects.filter(isSurf); if(!rs.length) return o.base||0; const k=[o.x,o.z,S.venue].join(); if(m.userData.fk!==k){ m.userData.fk=k; m.userData.fb=floorAt(o.x,o.z,(o.base||0)+1,'all'); } let y=m.userData.fb; for(const r of rs){ const top=(r.base||0)+(+r.elev||0)+r.h; if(top>y&&top<(o.base||0)+2&&inFoot(r,x,z)) y=top; } return y; }
 function moveAct(o,m,a){ if(!o.act) return; const th=o.act.rot0!=null? (o.rot-o.act.rot0)*DEG : 0, c=Math.cos(th), s=Math.sin(th), dx=a? a.dx*c-a.dz*s : 0, dz=a? a.dx*s+a.dz*c : 0;
   const up=a? actFloor(o,m,o.x+dx,o.z+dz)-(o.base||0) : 0;
   for(const q of [o,...S.objects.filter(q=>q.with===o.id&&isWear(q)&&q.held)]){ const g=meshById.get(q.id); if(!g) continue; g.position.x=q.x+dx; g.position.z=q.z+dz; g.position.y=(q.base||0)+(+q.elev||0)+up; g.rotation.y=-q.rot*DEG+(a?a.yaw:0); if(g.userData.foot) g.userData.foot.visible=!a; } }
@@ -1166,15 +1247,32 @@ function makeMesh(o){
 function placeMesh(m,o){
   if(o.type==='light') return placeFixture(m,o);
   if(isHang(o)) return placeHang(m,o);
-  o.base = +floorAt(o.x,o.z,(o.base!=null? o.base+4 : 3.5), isRiser(o)?'all':null).toFixed(3);   // 옮기면 4m 아래 가장 높은 바닥에 얹음(단 속에 묻히지 않게, 2층 슬래브는 제외)
+  o.base = +floorAt(o.x,o.z,(o.base!=null? o.base+4 : 6), o).toFixed(3);   // 원인(12-18): 쌓은 단이 3.5m 를 넘으면 새로 놓은 것이 맨 위에 못 올라감 → 6m   // 옮기면 4m 아래 가장 높은 바닥에 얹음(단 속에 묻히지 않게, 2층 슬래브는 제외)
   m.position.set(o.x, o.base+(+o.elev||0), o.z);   // 원인(검증 r2): 위층 바닥을 잡지 않게 놓은 높이 근처에서 찾음
-  m.rotation.y = -o.rot*DEG; if(isPerson(o)) syncWear(o);
+  m.rotation.y = -o.rot*DEG; if(isPerson(o)) syncWear(o); tieUpd(o);
   m.userData.lab.textContent = isPerson(o) ? `${o.name} 키 ${fmt(o.h)}m${o.sit?(o.chair?' · 의자':' · 앉음'):''}` : isGugak(o) ? o.name : `${o.name} ${fmt(o.w)}×${fmt(o.d)}×${fmt(o.h)}`;
   m.userData.parts?.forEach(p=>p.material.emissive?.set(o.id===selId?'#3a2c00':'#000'));
   m.userData.lab.className = 'lab'+(o.id===selId?' sel':'');
   m.children.forEach(c=>{ if(c.userData.edges) c.material.color.set(o.id===selId?'#ffd400':'#111'); });
 }
+function fogInsp(o){ const k=FOGK[o.fk]?o.fk:'fog';
+  return `<div class="f" style="margin-top:6px"><span>종류</span><select id="fogK">${Object.entries(FOGK).map(([q,v])=>`<option value="${q}" ${q===k?'selected':''}>${v.label}</option>`).join('')}</select></div>
+  <div class="f"><span>뿜는 양 <b id="fogOV">${o.out??70}%</b></span><input type="range" id="fogO" min="0" max="100" step="5" value="${o.out??70}"></div>
+  <label class="chk"><input type="checkbox" id="fogOn" ${o.on!==false?'checked':''}> 켜기 (장면에 저장된다)</label>
+  <p class="note">앞(객석 쪽 0°)으로 뿜는다. 회전으로 방향을 바꾼다. 화재감지기가 울릴 수 있어 극장과 사전 협의 — «점검 › 대관 준비»에 자동으로 들어간다. 정격 ≈ ${FOGK[k].w}W [가정]</p>`; }
+function fogBind(B,o){ const g=id=>B.querySelector('#'+id);
+  g('fogK').onchange=e=>{ o.fk=e.target.value; applyGM(); scheduleSave(); renderInspector(); };
+  g('fogO').oninput=e=>{ o.out=+e.target.value; g('fogOV').textContent=o.out+'%'; applyGM(); scheduleSave(); };
+  g('fogOn').onchange=e=>{ o.on=e.target.checked; applyGM(); scheduleSave(); }; }
+/* 배튼에 묶은 세트 — 위 끝에서 가장 가까운 걸이까지 줄 */
+const tieG=new THREE.Group(); scene.add(tieG);
+function tieUpd(o){ const old=tieG.getObjectByName('t'+o.id); if(old){ tieG.remove(old); old.geometry.dispose(); }
+  if(!o.tie) return; const R=rigList().filter(r=>r.kind!=='boom'); const top=(o.base||0)+(+o.elev||0)+o.h;
+  const r=R.length? R.reduce((a,q)=>Math.abs(q.z-o.z)<Math.abs(a.z-o.z)?q:a) : null, y=r? (isFlyRig(r)? Math.max(top+.3, Math.min(r.y, top+3)) : r.y) : hangY();
+  const x=r? Math.max(r.x0, Math.min(r.x1, o.x)) : o.x, z=r? r.z : o.z, g=new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(o.x,top,o.z), new THREE.Vector3(x,y,z)]);
+  const l=new THREE.Line(g, new THREE.LineDashedMaterial({color:'#ffcf5a', dashSize:.12, gapSize:.08})); l.computeLineDistances(); l.name='t'+o.id; l.raycast=()=>{}; tieG.add(l); }
 function buildObjects(){
+  tieG.children.slice().forEach(c=>{ tieG.remove(c); c.geometry.dispose(); });
   dropLabels(objG);
   objG.traverse(o=>{ if(o.geometry) o.geometry.dispose(); if(o.isSkinnedMesh) o.skeleton.dispose(); });
   objG.clear(); meshById.clear(); clearSpots(); fitAssets(); adoptWear();
@@ -1281,6 +1379,20 @@ function goboTex(k){
   else if(k==='moon'){ g.fillStyle=W; g.beginPath(); g.arc(256,256,170,0,7); g.fill(); g.fillStyle='rgba(0,0,0,.28)'; for(const [x,y,r] of [[210,210,48],[310,290,60],[230,330,30],[320,190,26]]){ g.beginPath(); g.arc(x,y,r,0,7); g.fill(); } }
   g.restore(); const t=new THREE.CanvasTexture(c); t.colorSpace=THREE.SRGBColorSpace; t.generateMipmaps=false; t.minFilter=THREE.LinearFilter; return goboC[k]=t;
 }
+// 프로젝터 그림 — 정사각 캔버스 안 원(빛 원뿔)에 들어가는 16:9 칸만 밝고 나머지는 검정(= 빛 없음). 원인: SpotLight.map 은 그림 밖을 그냥 비춰서, 그림이 원뿔을 다 덮게 하고 칸 밖을 검게 둔다
+const projC={};
+function projTex(k){
+  if(projC[k]) return projC[k]; const N=1024, c=document.createElement('canvas'); c.width=c.height=N; const g=c.getContext('2d'); let sd=11; const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
+  g.fillStyle='#000'; g.fillRect(0,0,N,N); const W=Math.round(N*.86), H=Math.round(W*9/16), X=(N-W)/2, Y=(N-H)/2; g.save(); g.beginPath(); g.rect(X,Y,W,H); g.clip();
+  const sky=(a,b)=>{ const q=g.createLinearGradient(0,Y,0,Y+H); q.addColorStop(0,a); q.addColorStop(1,b); g.fillStyle=q; g.fillRect(X,Y,W,H); };
+  const ridge=(y0,amp,col,seed)=>{ sd=seed; g.fillStyle=col; g.beginPath(); g.moveTo(X,Y+H); for(let x=0;x<=W;x+=8) g.lineTo(X+x, Y+y0*H-amp*H*(.55*Math.abs(Math.sin(x/W*3.1+seed))+.3*Math.sin(x/W*9+seed*2)+.15*rnd())); g.lineTo(X+W,Y+H); g.fill(); };
+  if(k==='ink'){ sky('#d9d2bf','#efe9d8'); g.fillStyle='rgba(180,40,30,.85)'; g.beginPath(); g.arc(X+W*.76,Y+H*.24,H*.09,0,7); g.fill(); ridge(.62,.42,'rgba(70,70,68,.55)',3); ridge(.78,.33,'rgba(40,40,40,.75)',7); ridge(.95,.22,'rgba(15,15,15,.92)',13); }
+  else if(k==='sea'){ sky('#06122e','#1c3f78'); g.fillStyle='#f4f0d8'; g.beginPath(); g.arc(X+W*.3,Y+H*.27,H*.08,0,7); g.fill(); g.strokeStyle='rgba(190,215,255,.55)'; for(let y=.55;y<1;y+=.035){ g.lineWidth=2+y*6; g.beginPath(); for(let x=0;x<=W;x+=10) g.lineTo(X+x,Y+y*H+5*Math.sin(x/37+y*40)); g.stroke(); } }
+  else if(k==='fire'){ sky('#160300','#7a1800'); for(let n=0;n<70;n++){ const x=X+rnd()*W, h=H*(.25+rnd()*.6), w=20+rnd()*60, q=g.createLinearGradient(0,Y+H,0,Y+H-h); q.addColorStop(0,'rgba(255,210,80,.9)'); q.addColorStop(.5,'rgba(255,90,10,.55)'); q.addColorStop(1,'rgba(120,10,0,0)'); g.fillStyle=q; g.beginPath(); g.moveTo(x-w,Y+H); g.quadraticCurveTo(x-w*.2,Y+H-h*.6,x,Y+H-h); g.quadraticCurveTo(x+w*.2,Y+H-h*.6,x+w,Y+H); g.fill(); } }
+  else if(k==='dawn'){ sky('#28305e','#f2a56b'); ridge(.86,.2,'#1b1a2a',5); g.fillStyle='rgba(255,255,255,.8)'; for(let n=0;n<40;n++){ g.beginPath(); g.arc(X+rnd()*W,Y+rnd()*H*.4,1.5+rnd()*2,0,7); g.fill(); } }
+  else { sky('#101010','#262626'); g.fillStyle='#f2efe6'; g.font=`700 ${Math.round(H*.2)}px 'Apple SD Gothic Neo',sans-serif`; g.textAlign='center'; g.textBaseline='middle'; g.fillText(S.show?.name||'공연 제목',X+W/2,Y+H/2); }
+  g.restore(); const t=new THREE.CanvasTexture(c); t.colorSpace=THREE.SRGBColorSpace; t.generateMipmaps=false; t.minFilter=THREE.LinearFilter; return projC[k]=t;
+}
 // 빛줄기: 원뿔 겉면을 정면일수록 진하게(가장자리가 풀림), 멀수록 옅게, 안개 결이 천천히 흐르게
 const beamU={time:{value:0}};
 function beamMat(){ return new THREE.ShaderMaterial({transparent:true, depthWrite:false, side:THREE.DoubleSide, blending:THREE.AdditiveBlending,
@@ -1306,6 +1418,7 @@ function fixtureParts(m,o,body){   // m 은 잡는 상자(안 보임), +z 가 �
   } else if(o.fix==='follow'){ add(cyl(.11,.12,.5),body,0,0,-.05); add(cyl(.085,.085,.35),body,0,0,.33); add(cyl(.10,.10,.03),fxM.fin,0,0,.5); for(let i=0;i<4;i++) add(cyl(.125,.125,.012),fxM.fin,0,0,-.22+.05*i); lz=.516; lr=.078;
     if(o.y-floorAt(o.x,o.z-.8,9)<2.2) for(const a of [0,2.094,4.189]){ const l=add(new THREE.CylinderGeometry(.014,.018,1.5,8),fxM.metal,.24*Math.cos(a),-.82,.24*Math.sin(a),0,0,0,up); l.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),new THREE.Vector3(-.34*Math.cos(a),1,-.34*Math.sin(a)).normalize()); } add(new THREE.CylinderGeometry(.02,.02,.3,10),fxM.metal,0,-.18,0,0,0,0,up);
   } else if(o.fix==='cyc'){ add(box(.40,.28,.16),body,0,0,.05); add(box(.36,.24,.012),fxM.clamp,0,0,.128); lz=.137; lr=.1; }
+  else if(o.fix==='proj'){ add(box(.46,.17,.42),fxM.clamp,0,0,0); add(cyl(.06,.07,.08),fxM.fin,-.1,0,.24); for(let i=0;i<5;i++) add(box(.004,.12,.2),fxM.fin,.231,0,-.1+i*.05); add(box(.3,.05,.05),fxM.metal,0,.135,0); add(box(.03,.12,.03),fxM.metal,0,.2,0); lr=.05; lz=.281; m.userData.lensX=-.1; }
   else {
     if(o.fix==='par'){ add(cyl(.105,.105,.34),body,0,0,.03); add(cyl(.075,.105,.06),body,0,0,-.17); add(cyl(.112,.112,.012),fxM.fin,0,0,.195); lr=.095; lz=.203; }
     else if(o.fix==='fresnel'){ add(cyl(.12,.12,.24),body,0,0,.02); add(cyl(.09,.12,.05),body,0,0,-.125); for(const [x,y,rx,ry] of [[0,.15,-.5,0],[0,-.15,.5,0],[.15,0,0,.5],[-.15,0,0,-.5]]) add(x?box(.004,.19,.13):box(.19,.004,.13),fxM.fin,x,y,.21,rx,ry,0); lr=.105; lz=.146; }
@@ -1314,7 +1427,7 @@ function fixtureParts(m,o,body){   // m 은 잡는 상자(안 보임), +z 가 �
     const y=add(new THREE.TorusGeometry(.17,.012,6,20,Math.PI),fxM.metal); y.scale.y=1.25; add(box(.05,.07,.05),fxM.clamp,0,.235,0);
   }
   m.add(up,yk); m.userData.up=up; m.userData.yk=yk;
-  const lens=add(new THREE.CircleGeometry(lr,24), new THREE.MeshBasicMaterial({color:'#222'}),0,0,lz); m.userData.lens=lens; m.userData.lz=lz;
+  const lens=add(new THREE.CircleGeometry(lr,24), new THREE.MeshBasicMaterial({color:'#222'}),m.userData.lensX||0,0,lz); m.userData.lens=lens; m.userData.lz=lz;
 }
 function makeFixture(o){
   const m=new THREE.Mesh(geomFor(o), mat('#1c1c1f')); m.userData.id=o.id; m.material.visible=false;
@@ -1322,7 +1435,8 @@ function makeFixture(o){
   const beam=new THREE.Mesh(new THREE.ConeGeometry(1,1,48,12,true).translate(0,-.5,0).rotateX(-Math.PI/2), beamMat()); beam.raycast=()=>{}; beam.renderOrder=5; m.add(beam); m.userData.beam=beam;
   if(spotById.size<MAX_SPOTS){ const sp=new THREE.SpotLight(o.col, 0, 0, .3, .2, 2);
     sp.castShadow = o.fix!=='cyc' && [...spotById.values()].filter(q=>q.castShadow).length < MAX_SHADOW; sp.shadow.mapSize.set(1024,1024); sp.shadow.bias=-0.0004; sp.shadow.camera.near=.3;
-    if(o.gobo && GOBO_KO[o.gobo] && [...spotById.values()].filter(q=>q.map).length<MAX_GOBO) sp.map=goboTex(o.gobo);
+    if(o.fix==='proj' && [...spotById.values()].filter(q=>q.map).length<MAX_GOBO+1) sp.map=projTex(o.pimg||'ink');   // 프로젝터는 무늬 3대 한도와 따로 1대 더
+    else if(o.gobo && GOBO_KO[o.gobo] && [...spotById.values()].filter(q=>q.map).length<MAX_GOBO) sp.map=goboTex(o.gobo);
     spotG.add(sp, sp.target); spotById.set(o.id, sp); }
   const el=document.createElement('div'); el.className='lab'; const lb=new CSS2DObject(el); lb.position.set(0,.35,0); lb.userData.isLabel=true; m.userData.up.add(lb); m.userData.lab=el;
   placeFixture(m,o); return m;
@@ -1357,8 +1471,8 @@ function pointFixture(m,o,t=performance.now()/1000){
   if(prev && o.move==='follow' && m.userData.live){ prev.lerp(tgt,.12); tgt.copy(prev); } m.userData.aim=tgt;
   m.lookAt(tgt); _q.copy(m.quaternion).invert(); m.userData.up.quaternion.copy(_q); m.userData.yk.quaternion.copy(_q).multiply(_qp.setFromAxisAngle(_Y, Math.atan2(tgt.x-m.position.x,tgt.z-m.position.z)));
   const L=m.position.distanceTo(tgt), b=m.userData.beam, R=L*Math.tan(Math.min(ang,120)/2*DEG), col=b.material.uniforms.col.value;
-  const haze=(S.lt.haze??35)/35; b.scale.set(R,R,L); b.position.z=m.userData.lz*.5; col.set(o.col); b.material.uniforms.soft.value=1.2+f.pen*1.6;
-  b.material.uniforms.k.value=Math.min(.6,(.02+.05*lv)*haze*Math.min(3,Math.pow(30/ang,.55))); b.visible=S.lt.beam && lv>0 && haze>0 && o.fix!=='cyc';   // 원인(시험 12-13): 빛줄기가 진하면 무대를 덮어 바닥 빛이 안 보임
+  const haze=hazeEff()/35; if(o.fix==='proj') b.scale.set(R*.86,R*.49,L); else b.scale.set(R,R,L); b.position.z=m.userData.lz*.5; col.set(o.col); b.material.uniforms.soft.value=1.2+f.pen*1.6;
+  b.material.uniforms.k.value=Math.min(.6,(.02+.05*lv)*haze*Math.min(3,Math.pow(30/ang,.55)))*(o.fix==='proj'?.3:1);   /* 원인(12-20 시험): 프로젝터 빛줄기가 객석 정면에선 흰 기둥처럼 영상을 덮음 → 0.3 */ b.visible=S.lt.beam && lv>0 && haze>0 && o.fix!=='cyc';   // 원인(시험 12-13): 빛줄기가 진하면 무대를 덮어 바닥 빛이 안 보임
   m.userData.lens.material.color.set(lv>0? o.col : '#222');
   const sp=spotById.get(o.id);
   if(sp){ sp.position.copy(m.position); sp.target.position.copy(tgt); sp.target.updateMatrixWorld(); sp.angle=Math.min(ang/2,89)*DEG; sp.penumbra=f.pen; sp.color.set(o.col);
@@ -1374,6 +1488,7 @@ function fixtureInspector(o,F){
     <div class="f"><span>밝기 <b id="lvV"></b></span><input type="range" min="0" max="100" step="5" data-k="level"></div>
     ${FIX[o.fix]?.zoom?`<div class="f"><span>줌 (빛 폭) <b id="zmV"></b></span><input type="range" min="${FIX[o.fix].zoom[0]}" max="${FIX[o.fix].zoom[1]}" step="1" data-k="zoom"></div>`:''}
     ${/^(mvp|mvb|ers|follow)/.test(o.fix)?`<div class="grid2"><div class="f"><span>무늬(고보)</span><select id="gbSel">${Object.entries(GOBO_KO).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></div><div class="f"><span>무늬 돌리기</span><select id="grSel"><option value="0">멈춤</option><option value="0.25">천천히</option><option value="1">빠르게</option></select></div></div>`:''}
+    ${o.fix==='proj'?`<div class="f"><span>비출 영상</span><select id="pjSel">${Object.entries(PROJ_KO).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></div>`:''}
     ${isMover(o)||o.fix==='follow'?`<div class="f"><span>움직임</span><select id="moSel">${Object.entries(MOVE_KO).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></div>${o.move==='follow'?`<div class="f"><span>따라갈 사람</span><select id="foSel">${S.objects.filter(isPerson).map(p=>`<option value="${p.id}">${escH(p.name)}</option>`).join('')}</select></div>`:o.move?`<div class="grid2">${F('spd','한 바퀴 (초)')}${F('amp','움직이는 폭 (m)')}</div>`:''}`:''}
     <div class="grid2">${F('x','걸이 위 좌우 x')}${F('y','걸이 높이 y (m)')}${F('ax','포커스 x (+상수)')}${F('az','포커스 z (−무대안쪽)')}${F('col','빛 색','','color')}
     <div class="f" style="grid-column:1/3"><span>컬러 필터</span><div class="quick" id="gelQ">${GELS.map(([n,c])=>`<button class="b" data-c="${c}" style="border-left:12px solid ${c}">${n}</button>`).join('')}</div></div>
@@ -1386,7 +1501,7 @@ function wireFixtureInspector(o,B){
   const zv=document.getElementById('zmV'); if(zv) zv.textContent=Math.round(angOf(o))+'°'; const zi=document.querySelector('#inspBody input[data-k=zoom]'); if(zi && document.activeElement!==zi) zi.value=angOf(o);
   const pick=(id,k,num,again)=>{ const e=document.getElementById(id); if(!e) return; e.value=String(o[k]??(num?0:'')); e.onchange=()=>{ record(); o[k]=num?+e.value:e.value; if(k==='move'){ o.spd??=6; o.amp??=1.5; if(o.move==='follow' && !objById(+o.foll)) o.foll=whoFollow()?.id; } if(k==='gobo'||k==='move') S.lt.hold=false; buildObjects(); select(o.id); scheduleSave();
     if(k==='gobo' && o.gobo && S.objects.filter(q=>q.type==='light'&&q.gobo&&GOBO_KO[q.gobo]).length>MAX_GOBO) flash(`무늬 조명은 한 번에 ${MAX_GOBO}대까지 그린다 — 먼저 건 ${MAX_GOBO}대만 무늬가 보인다`); }; };
-  pick('gbSel','gobo'); pick('grSel','grot',true); pick('moSel','move'); pick('foSel','foll',true);
+  pick('gbSel','gobo'); pick('pjSel','pimg'); pick('grSel','grot',true); pick('moSel','move'); pick('foSel','foll',true);
   document.getElementById('aimB').onclick=()=>{ cancelPlace(); aimFor=o.id; calibEl.style.display='block'; calibEl.textContent='무대에서 빛을 떨어뜨릴 곳을 클릭 (Esc 취소)'; };
   document.querySelectorAll('#gelQ button').forEach(b=>b.onclick=()=>{ o.col=b.dataset.c; const ci=document.querySelector('#inspBody input[data-k=col]'); if(ci) ci.value=o.col; refreshObj(o); scheduleSave(); });
   document.getElementById('aimSel').onchange=e=>{ const p=objById(+e.target.value); if(!p) return; o.ax=p.x; o.az=p.z; buildObjects(); select(o.id); scheduleSave(); };
@@ -1444,6 +1559,7 @@ document.getElementById('wingJudge').onclick=()=>{ S.wings.judge=!S.wings.judge;
 document.getElementById('gSeat').onchange=e=>{ S.gSeat=e.target.value; scheduleSave(); };
 document.getElementById('gMotion').onchange=e=>{ S.motion=e.target.checked; scheduleSave(); };
 document.getElementById('gPlayer').onchange=e=>{ S.gPlayer=e.target.checked; scheduleSave(); };
+document.getElementById('gridShow').onchange=e=>{ S.showGrid=e.target.checked; buildFloorGrid(); scheduleSave(); };
 document.getElementById('gFoot').onchange=e=>{ S.showFoot=e.target.checked; buildObjects(); scheduleSave(); };
 function syncLt(){ ['rig','fly','beam'].forEach(k=>document.getElementById('lt_'+k).checked=!!S.lt[k]); document.getElementById('lt_work').value=S.lt.work; if(S.lt.house==null) S.lt.house=S.lt.work; if(S.lt.haze==null) S.lt.haze=35; document.getElementById('lt_house').value=S.lt.house; document.getElementById('lt_haze').value=S.lt.haze; document.getElementById('lt_hazeV').textContent=Math.round(S.lt.haze)+'%'; if(S.lt.gm==null) S.lt.gm=100; document.getElementById('lt_gm').value=S.lt.gm; document.getElementById('lt_gmV').textContent=Math.round(S.lt.gm)+'%'; applyWork(); }
 ['rig','fly','beam'].forEach(k=>{ document.getElementById('lt_'+k).onchange=e=>{ S.lt[k]=e.target.checked; if(k==='beam') buildObjects(); else { buildRig(); buildObjects(); } scheduleSave(); }; });
@@ -1613,9 +1729,11 @@ function renderInspector(numbersOnly=false){
     <div class="add" style="margin-top:10px"><button class="b" id="dupB">복제</button><button class="b danger" id="delB">삭제</button></div>` : `<div class="f" style="margin-bottom:6px"><span>이름</span><input type="text" data-k="name"></div>
     <div class="grid2">${F('w','폭 (m)')}${F('d','깊이 (m)')}${F('h','높이 (m)')}${F('elev','바닥에서 띄움 (m)')}
     ${F('x','좌우 x (+상수)')}${F('z','앞뒤 z (−무대안쪽)')}${F('rot','회전 (°)',15)}${isGugak(o)?'':F('color','색','', 'color')}</div>
-    ${isGugak(o)?gugakInfo(o):''}
+    ${isGugak(o)?gugakInfo(o):''}${isFog(o)?fogInsp(o):''}${!isGugak(o)&&!isFog(o)?`<label class="chk" style="margin-top:6px"><input type="checkbox" id="tieChk" ${o.tie?'checked':''}> 위쪽을 배튼에 연결 (넘어지지 않게 묶기)</label>`:''}
     <div class="clr"></div>
     <div class="add" style="margin-top:10px"><button class="b" id="dupB">복제</button><button class="b danger" id="delB">삭제</button></div>`;
+  if(isFog(o)) fogBind(B,o);
+  { const tc=B.querySelector('#tieChk'); if(tc) tc.onchange=()=>{ record(); o.tie=tc.checked; refreshObj(o); scheduleSave(); if(step==='check') hireRender(); }; }
   B.querySelectorAll('input[data-k],select[data-k]').forEach(i=>{
     i.value=o[i.dataset.k];
     i.addEventListener('input',()=>{
@@ -1800,7 +1918,7 @@ function armPlace(type){
   calibEl.style.display='block'; calibEl.textContent = d.hang ? (rigHitMeshes.length? `위에서 본 평면 — 걸 배튼(파란 = 막·세트용, 주황 = 조명용)을 클릭해 «${d.label}»을 건다 (Esc 취소)` : `이 극장은 배튼 자료가 없다 → 무대를 찍으면 그 위 천장 높이에 «${d.label}»을 매단다 (가정 · Esc 취소)`) : type==='light' ? (rigHitMeshes.length? '위에서 본 평면 — 조명 걸이(주황 선)를 클릭해 조명기를 건다 · 건 뒤 «3D(2)»·«공연처럼 보기»로 빛 확인 (Shift+클릭 = 계속 걸기 · Esc 취소)' : '이 극장은 걸이 좌표 자료가 없다 → 바닥을 찍으면 그 위 천장 높이에 매단다 (Esc 취소)') : `놓을 자리를 클릭 — ${d.label} (Shift+클릭 = 계속 놓기 · Esc 취소)`;
 }
 function cancelPlace(){
-  placing=null; if(ghost){ scene.remove(ghost); ghost.geometry.dispose(); ghost=null; }
+  placing=null; placingChar=null; document.querySelectorAll('#charBox button.arm').forEach(b=>b.classList.remove('arm')); if(ghost){ scene.remove(ghost); ghost.geometry.dispose(); ghost=null; }
   addBtns.querySelectorAll('button[data-t]').forEach(b=>b.classList.remove('arm')); document.querySelectorAll('#hangBtns button,#rsBtns button').forEach(b=>b.classList.remove('arm'));
   if(showAllRig){ showAllRig=false; buildRig(); }
   if(placingEns){ placingEns=null; buildGugakUI(); } else document.querySelectorAll('#gBtns button').forEach(b=>b.classList.remove('arm'));
@@ -1819,9 +1937,44 @@ function surfaceHit(){
   }
   return null;
 }
-function placeAt(h, keep){
+/* ── 캐릭터 고르기 (연출가 12-18 «정답이 정해져 있다 → 마네킹·전통의상·앉은 연주·의자 연주·서서 연주·무용… 남녀로 나누지 말고 세분화») ──
+   몸 모델은 있는 5종(바지저고리·치마저고리·홍주의 앉음·치마 앉음·풍물 복색)과 도형 몸(마네킹·의자)을 섞어 쓴다. p=몸 모델 성별(화면에 안 나눔) · g=같이 놓는 악기(연주자 자동) · item=몸에 붙일 소품 */
+const CHARS=[
+  ['마네킹 — 크기·자리만 볼 때',[
+    {l:'마네킹 · 서기',p:'man',mq:1},{l:'마네킹 · 바닥에 앉기',p:'man',mq:1,sit:1},{l:'마네킹 · 의자에 앉기',p:'man',mq:1,sit:1,chair:1},{l:'마네킹 · 작은 키(1.5m)',p:'man',mq:1,h:1.5}]],
+  ['전통 공연 의상',[
+    {l:'바지저고리 · 서기',p:'man'},{l:'치마저고리 · 서기',p:'woman'},{l:'풍물 복색 · 서기',p:'woman',pungLook:1},
+    {l:'홍주의 · 바닥에 앉기',p:'man',sit:1},{l:'치마저고리 · 바닥에 앉기',p:'woman',sit:1}]],
+  ['바닥에 앉아 연주 (방석)',[
+    {l:'가야금',g:'gayageum_sanjo',seat:'cushion'},{l:'거문고',g:'geomungo',seat:'cushion'},{l:'아쟁',g:'ajaeng_sanjo',seat:'cushion'},{l:'장구',g:'janggu',seat:'cushion'},
+    {l:'소리북 (고수)',g:'sori_buk',seat:'cushion'},{l:'대금',g:'daegeum',seat:'cushion'},{l:'해금',g:'haegeum',seat:'cushion'},{l:'피리',g:'piri',seat:'cushion'}]],
+  ['의자에 앉아 연주',[
+    {l:'가야금',g:'gayageum_sanjo',seat:'chair'},{l:'거문고',g:'geomungo',seat:'chair'},{l:'장구',g:'janggu',seat:'chair'},{l:'대금',g:'daegeum',seat:'chair'},{l:'해금',g:'haegeum',seat:'chair'},{l:'생황',g:'saenghwang',seat:'chair'}]],
+  ['서서 연주',[
+    {l:'꽹과리',g:'kkwaenggwari',pungLook:1},{l:'메는 장구',g:'janggu_carry',pungLook:1},{l:'풍물북',g:'pungmul_buk',pungLook:1},{l:'드는 징',g:'jing_carry',pungLook:1},
+    {l:'소고 + 채상모',g:'sogo',item:'sangmo_chae',pungLook:1},{l:'태평소',g:'taepyeongso'},{l:'나발',g:'nabal'}]],
+  ['소리·무용·연희',[
+    {l:'소리꾼 (부채)',p:'woman',item:'buchae'},{l:'부채춤 무용수',p:'woman',color:'#8c1d40',act:{k:'fan',i:0,n:1,solo:true}},
+    {l:'탈춤 · 양반',p:'man',item:'tal_yangban'},{l:'탈춤 · 목중',p:'man',item:'tal_mokjung'},{l:'탈춤 · 말뚝이',p:'man',item:'tal_malttugi'},
+    {l:'버나 돌리기',p:'man',item:'beona'},{l:'사회·배우 (핸드 마이크)',p:'man',item:'mic_hand'}]]
+];
+let placingChar=null;
+function charArm(c,btn){ if(placingChar===c){ cancelPlace(); return; } const t=c.g?'g_'+c.g:c.p; if(!TYPES[t]){ flash(`«${c.l}» 모델을 아직 못 읽었다`); return; }
+  // 같은 몸(man) 캐릭터끼리 바꿀 때 armPlace 가 «다시 누름=취소»로 읽던 것 막음 → 먼저 취소하고 다시 고른다
+  cancelPlace(); armPlace(t); placingChar=c; document.querySelectorAll('#charBox button').forEach(b=>b.classList.toggle('arm',b===btn)); calibEl.textContent=`놓을 자리를 클릭 — ${c.l} (Shift+클릭 = 계속 놓기 · Esc 취소)`; }
+function charApply(c,id0){
+  const P=S.objects.filter(o=>o.id>=id0 && isPerson(o));
+  for(const o of P){ if(c.mq) o.mq=true; if(c.pungLook) o.pungLook=true; if(c.color) o.color=c.color; if(c.h){ const r=c.h/o.h; o.h=c.h; o.w=+(o.w*r).toFixed(2); o.d=+(o.d*r).toFixed(2); }
+    if(!c.g){ o.sit=!!c.sit; o.chair=!!c.chair; o.name=c.l.replace(/ · .*/,''); if(c.act) o.act={...c.act, rot0:o.rot}; } }
+  if(c.item && P[0]){ const p=P[0], pl=placing; placing='g_'+c.item; if(TYPES[placing]) placeAt0({x:p.x,z:p.z,y:p.base??0}, true); placing=pl; }
+  buildObjects(); if(P[0]) select(P[0].id); }
+function placeAt(h, keep){ const c=placingChar, g0=S.gSeat, p0=S.gPlayer, id0=nextId();
+  if(c?.g){ S.gPlayer=true; if(c.seat) S.gSeat=c.seat; }
+  try{ placeAt0(h, keep); } finally { S.gSeat=g0; S.gPlayer=p0; }
+  if(c){ charApply(c,id0); if(keep && placing) placingChar=c; } }
+function placeAt0(h, keep){
   const d=TYPES[placing], x=snapV(h.x), z=snapV(h.z);
-  const onR = h.onObj && isRiser(objById(h.id)) && !d.riser;
+  const onR = h.onObj && isSurf(objById(h.id));   // 원인(12-18 쌓기): 단·큐브·덧마루 위는 elev 로 띄우지 않고 그 윗면을 바닥으로 얹는다(아래 것이 옮겨지면 같이 내려앉게)
   const elev = onR ? 0 : h.onObj ? Math.max(0, +(h.y - floorAt(x,z,h.y-0.01, d.riser?'all':null)).toFixed(3)) : (d.elev||0);
   const o={id:nextId(), type:placing, name:d.label, w:d.w, d:d.d, h:d.h, x, z, rot:0, elev, color:d.color, base:+(h.onObj&&!onR? h.y-elev : h.y).toFixed(3)};
   if(d.riser){ Object.assign(o, riserNew()); snapRiser(o); }
@@ -2043,6 +2196,16 @@ function trimMax(o){ const r=rigList().find(q=>q.name===o.rig); return Math.max(
 const hangTex = {};
 function hangGeom(o){
   const k=TYPES[o.type].hang;
+  if(k==='truss'){ /* 30cm 박스 트러스: 위·아래 현 4개 + 지그재그 사재 [가정: 흔한 규격 290~300mm] */
+    const W=o.w, H=o.h, Dp=Math.max(.1,o.d), r=.024, gs=[];
+    const bar=(a,b,rr)=>{ const v=new THREE.Vector3().subVectors(b,a), L=v.length(), g=new THREE.CylinderGeometry(rr,rr,L,6); g.translate(0,L/2,0); const q=new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0,1,0), v.normalize()); g.applyQuaternion(q); g.translate(a.x,a.y,a.z); gs.push(g); };
+    const C=[[0,-Dp/2],[0,Dp/2],[H,-Dp/2],[H,Dp/2]], V=(x,y,z)=>new THREE.Vector3(x,y,z);
+    for(const [y,z] of C) bar(V(-W/2,y,z),V(W/2,y,z),r);
+    const n=Math.max(1,Math.round(W/H));
+    for(let i=0;i<n;i++){ const x0=-W/2+W*i/n, x1=-W/2+W*(i+1)/n, up=i%2===0;
+      for(const z of [-Dp/2,Dp/2]) bar(V(x0,up?0:H,z),V(x1,up?H:0,z),r*.55);
+      for(const y of [0,H]) bar(V(x0,y,up?-Dp/2:Dp/2),V(x1,y,up?Dp/2:-Dp/2),r*.55); }
+    const g=mergeGeometries(gs); gs.forEach(q=>q.dispose()); return g; }
   if(k==='prop') return new THREE.SphereGeometry(o.w/2, 24, 16).translate(0, o.w/2, 0);
   if(k==='house'){   // 주름 잡힌 두 장, open% 만큼 양옆으로 몰린다(다 열어도 15% 폭이 남음 [가정])
     const gs=[]; for(const sd of [-1,1]){ const W2=o.w/2, k2=1-.85*Math.max(0,Math.min(100,+o.open||0))/100, n=96, g=new THREE.PlaneGeometry(1,o.h,n,1), p=g.attributes.position;
@@ -2056,6 +2219,7 @@ function hangGeom(o){
 function makeHang(o){
   const k=TYPES[o.type].hang;
   const mt=new THREE.MeshStandardMaterial({color:o.img?'#ffffff':o.color, roughness:.95, side:THREE.DoubleSide, transparent:k==='scrim', opacity:k==='scrim'?(+o.op||.35):1, depthWrite:k!=='scrim'});
+  if(k==='screen'){ mt.envMapIntensity=.06; mt.roughness=1; }   // 원인(12-20 시험): 반사 환경광(RoomEnvironment)만으로 꺼진 스크린이 흰색으로 떠 영상 대비가 사라짐 → 스크린은 환경광을 6%만 받는다(실제 스크린도 어두운 객석에선 회색)
   if(o.img){ const t=hangTex[o.id]?.src===o.img ? hangTex[o.id].t : (hangTex[o.id]={src:o.img, t:texLoader.load(o.img)}).t; t.colorSpace=THREE.SRGBColorSpace; mt.map=t; }
   if(k==='house' && !o.img) mt.color.multiplyScalar(.34);   // 원인(검증 r24 과제 4): 환한 워크 라이트에서 자주색 막이 산호색으로 뜸 → 벨벳처럼 빛을 덜 되쏘게 [화면 보정]
   const m=new THREE.Mesh(hangGeom(o), mt); m.castShadow=true; m.receiveShadow=true; m.userData.id=o.id;
@@ -2082,7 +2246,7 @@ function placeHang(m,o){
   const top = TYPES[o.type].hang==='prop' ? o.w : o.h;
   const pipeY = fly ? top+.03 : (r ? r.y : hangY()) - (st+o.trim);   // 오르내리는 배튼: 막 바로 위 / 고정 파이프·천장: 제자리
   const L = r ? (r.x1-r.x0)+.6 : hangSpan(o)+.4;
-  const p=m.userData.pipe; p.scale.set(1, L, 1); p.position.set(r? (r.x0+r.x1)/2-o.x : 0, pipeY, 0);
+  const p=m.userData.pipe; p.scale.set(L, 1, 1);   /* 원인(12-20 시험): 파이프 모양을 눕혀 둔(rotateZ) 뒤라 y 로 늘리면 굵기가 늘어 1m 네모판이 됨 → 길이는 x 로 늘린다 */ p.position.set(r? (r.x0+r.x1)/2-o.x : 0, pipeY, 0);
   const rl=Math.max(0, pipeY-top); const xs = TYPES[o.type].hang==='legs' ? [-(+o.gap||0)/2-o.w/2, (+o.gap||0)/2+o.w/2] : TYPES[o.type].hang==='prop' ? [0,0] : [-o.w*.45, o.w*.45];
   m.userData.ropes.forEach((rp,i)=>{ rp.visible=rl>.02; rp.scale.set(1, Math.max(rl,.001), 1); rp.position.set(xs[i], top, 0); });
   m.userData.labObj.position.set(0, top+.25, 0);
@@ -2106,7 +2270,7 @@ function hangSight(o, trim){
   return {visible: bottom < worst.lim, lim:worst.lim, seat:worst.seat, by:worst.by, bottom};
 }
 // 무게 [가정]: 막 천(울 서지·샤막) 0.45kg/㎡ + 파이프·추 없음 · 세트 판(합판 12mm) 7kg/㎡ · 매단 소품 3kg · 현수막 0.3kg/㎡
-function hangKg(o){ const k=TYPES[o.type].hang, A=(k==='legs'?2:1)*o.w*o.h; return k==='prop'?3 : k==='panel'? A*7 : k==='banner'? A*.3 : A*.45; }
+function hangKg(o){ const k=TYPES[o.type].hang, A=(k==='legs'?2:1)*o.w*o.h; return k==='truss'? o.w*6 : k==='prop'?3 : k==='panel'? A*7 : k==='banner'? A*.3 : A*.45; }
 function hangClr(o){
   const st=D().stageH||0, r=rigList().find(q=>q.name===o.rig), fly=isFlyRig(r), tm=trimMax(o);
   const now=hangSight(o, +o.trim||0), out=hangSight(o, tm);
@@ -2158,6 +2322,8 @@ function placeHangAt(h, keep){
   else if(k==='banner'){ w=Math.min(4, L); hh=1; trim=Math.min(3.5, ph-1.5); }
   else if(k==='panel'){ w=Math.min(2.4, L); hh=2.4; trim=1; dd=.1; }
   else if(k==='prop'){ w=.8; hh=.8; trim=Math.min(3, ph-1); dd=.8; }
+  else if(k==='truss'){ w=Math.min(6, L); hh=.3; dd=.3; trim=Math.max(0, room-.3-.6); }
+  else if(k==='screen'){ w=+Math.min(6, L, pw*.7).toFixed(2); hh=+(w*9/16).toFixed(2); trim=+Math.max(0, Math.min(2.2, ph-hh)).toFixed(2); }
   hh=+Math.max(.3, Math.min(hh, room)).toFixed(2);
   const centered=['drop','scrim','border','legs','house'].includes(k);
   const x = centered ? (r? (r.x0+r.x1)/2 : 0) : snapV(h.x);
@@ -2357,6 +2523,7 @@ const hangT=v=>v&&typeof v==='object'? v.t : v;
 let cueSeq=0;
 function snapCue(name){
   const c={id:cueSeq=Math.max(Date.now(),cueSeq+1), name, fade:3, hold:!!S.lt.hold, haze:S.lt.haze??35, work:S.lt.work, house:S.lt.house??S.lt.work, gm:S.lt.bo?0:(S.lt.gm??100), lt:{}, hang:{}, pos:{}, path:{}, stay:5};
+  for(const o of S.objects) if(isFog(o)) (c.fog??={})[o.id]={on:o.on!==false, out:o.out??70};
   for(const o of S.objects){ if(o.type==='light') c.lt[o.id]=ltSnap(o); else if(isHang(o)) c.hang[o.id]=o.type==='h_house'?{t:+o.trim||0,o:+o.open||0}:+o.trim||0; else { c.pos[o.id]={x:o.x, z:o.z, rot:o.rot}; if(isPerson(o)) (c.act??={})[o.id]=o.act?jc(o.act):null; } }
   return c;
 }
@@ -2375,6 +2542,7 @@ function stepTween(now){
   if(!tween) return; if(run&&tween.at!=null) now=tween.t0+(run.t-tween.at)*1000; walkNow.clear(); const {c,from}=tween, k = tween.dur>0 ? Math.min(1,(now-tween.t0)/tween.dur) : 1, L=(a,b)=>a+(b-a)*k;
   const ch=c.house??c.work; if(c.work!=null && (c.work!==from.work||ch!==from.house)){ S.lt.work=L(from.work,c.work); S.lt.house=L(from.house,ch); applyWork(); }   // 옛 큐는 객석등 값이 없어 워크 라이트와 같이 움직인다
   if(c.gm!=null){ S.lt.bo=false; S.lt.gm=L(from.gm,c.gm); } if(c.haze!=null) S.lt.haze=L(from.haze,c.haze);
+  if(c.fog) for(const o of S.objects){ const f=c.fog[o.id]; if(f){ o.on=f.on; o.out=f.out; } }
   for(const o of S.objects){ const m=meshById.get(o.id);
     if(o.type==='light'){ const a=from.lt[o.id], b=c.lt[o.id]; if(!a||!b) continue; for(const q of LTN) if(b[q]!=null) o[q]=L(a[q],b[q]); o.col='#'+ca.set(a.col).lerp(cb.set(b.col),k).getHexString(); }
     else if(isHang(o)){ const a=from.hang[o.id], b=c.hang[o.id]; if(a==null||b==null) continue; o.trim=L(hangT(a),hangT(b)); if(b.o!=null) o.open=L(a.o??0,b.o); }
@@ -3081,6 +3249,92 @@ const STEPS=[['venue','극장','어느 극장에 올릴까'],['stage','무대','
 let step='venue', sub='people';
 function el31(t,c,h){ const e=document.createElement(t); if(c) e.className=c; if(h!=null) e.innerHTML=h; return e; }
 function fold(title,kids,id){ const d=el31('details','acc',`<summary>${title}</summary>`), b=el31('div','accB'); kids.filter(Boolean).forEach(k=>b.append(k)); d.append(b); if(id) d.id=id; if(FLAT) d.open=true; else d.name='acc'; return d; }
+/* ───────── 대관 준비 (연출가 12-18 «극장을 섭외하는 예술가에게 진짜 필요한 기능») ─────────
+   근거: scratchpad/need/필요조사.md — 손해가 큰 것은 돈·기한(잔금·위약·변경 마감)과 «세트를 만들기 전에» 알아야 할 반입구·방염·화기·고정·하중.
+   극장별 값은 venues/<id>/hire.json(공식 PDF·누리집에서 옮김, 없으면 null). 값이 없으면 «극장에 물을 것»으로 돌린다 — 남의 극장 규칙을 끌어다 쓰지 않는다. */
+const HIRE={};
+async function hireLoad(id){ if(id in HIRE) return HIRE[id]; HIRE[id]=null; const dir=VENUES[id]?.dir||id; try{ const r=await fetch(`venues/${dir}/hire.json`,{cache:'no-store'}); if(r.ok) HIRE[id]=await r.json(); }catch(e){}
+  // 배포본엔 refs/ 원본이 없다(권리) → 실제로 열리는 파일만 링크로 남긴다
+  const h=HIRE[id]; if(h?.docs) h.docs=(await Promise.all(h.docs.map(async d=>{ if(d.url) return d; try{ const q=await fetch(`venues/${dir}/${encodeURI(d.path)}`,{method:'HEAD'}); return q.ok?{...d,href:`venues/${dir}/${d.path}`}:null; }catch(e){ return null; } }))).filter(Boolean);
+  return HIRE[id]; }
+const DL_KO={deposit:'계약금',balance:'잔금',change:'일정·내용 변경 마감',cancel_full:'이후 취소하면 대관료 전액 위약',staff_plan:'스태프 운용계획서',seat_change:'객석 변경 공문',tech_meeting:'기술협의(스태프 회의)',tech_docs:'기술협의 자료 제출',safety_edu:'안전교육 수료증',entry_list:'출입자 명단',flameproof:'방염 서류'};
+// 조명기 소비전력 [가정: 흔한 기종 정격 — ERS 750W·프레넬/PAR 1kW·LED 워시 300W·무빙 400~700W·팔로우 1.2kW]
+const FIX_W={proj:800,ers26:750,ers36:750,ers19:750,ers50:750,fresnel:1000,par:1000,wash:300,mvp:700,mvw:600,mvb:400,follow:1200,cyc:1000};
+// 우리 공연이 쓰는 것 — 근거 문장은 필요조사.md 표1 (#번호)
+const USE=[
+  ['fire','촛불·불꽃·화기','fire','화기는 반드시 사전 협의, 리허설 포함 모든 공연에 소방관 입회(아르코 A1) · 발화물질 반입 원칙 불허·대체효과 원칙(예술의전당 S1) (#15)'],
+  ['haze','연기·헤이즈·포그','haze','화재감지기가 울릴 수 있다 — 극장마다 허용이 다르다(프린지 SP «depends on the venue») (#15)'],
+  ['laser','레이저·스트로브','laser','레이저는 사용계획서 제출(S1) · 반입 전 승인(GB) (#15)'],
+  ['water','물·쌀·가루·술','water','물은 하부기계 오작동으로 제한, 먼지 나는 품목 제한(A1) · 청소가 철수 시간을 넘긴다(SP) (#16)'],
+  ['fix','바닥·벽에 못·타카·테이프로 고정','fix','시설 변경·작화 금지(A1) · 세트는 «자립»이 원칙(SP) — 고정이 필요하면 설계 전에 협의 (#17)'],
+  ['video','영상(프로젝터)','video','«해마다 예상대로 안 되는» 대표 항목(SP) · 아르코는 프로젝터 설치·운용 인력을 단체가 댄다(A1) (#21)'],
+  ['ext','가져가는 전기 장비(LED 패널·영상·음향)','power','총 70kW 이상 외부 반입 장비는 전기 안전검사(국립극장 N1) · 고용량 장비는 전력계획서(S1) (#19)']
+];
+// 방염·반입 대상 = 세트(단·큐브·벽·스크린·덧마루·걸린 막) + 병풍·깔개. 사람·조명·악기·몸에 붙인 소품은 뺀다
+const isSetPiece = o => !isPerson(o) && o.type!=='light' && !isFog(o) && (!isGugak(o) || GUGAK.items[TYPES[o.type].gugak]?.category==='병풍·깔개');
+function hireAuto(){ const st=D().stageH||0, set=S.objects.filter(isSetPiece);
+  const tall=S.objects.filter(o=>isSurf(o) && (o.base||0)+(+o.elev||0)+o.h-st>=1.5);
+  return {fog:S.objects.filter(isFog), tie:S.objects.filter(o=>o.tie&&!isHang(o)), truss:S.objects.filter(o=>TYPES[o.type]?.hang==='truss'), hang:S.objects.filter(isHang), risers:S.objects.filter(isRiser), tall, set, lights:S.objects.filter(o=>o.type==='light')}; }
+const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+// 반입: 부재의 가장 얇은 두 변이 문 W·H 안에 들어가면 통과(긴 변은 문을 지나 밀어 넣는다). 문 깊이 d(통로·승강기)가 있으면 긴 변도 비교 [가정: 기울여 넣기는 안 셈 — 보수적]
+function doorFits(o,dr){ const [a,b,c]=[o.w,o.d,o.h].map(Number).sort((x,y)=>x-y), W=Math.min(dr.w,dr.h), H=Math.max(dr.w,dr.h); return a<=W+1e-6 && b<=H+1e-6 && (dr.d==null || c<=dr.d+1e-6); }
+async function hireRender(){ const box=$$('hireBox'); if(!box) return; S.hire??={start:'',show:'',use:{}};
+  const on=venueOn(), id=S.venue, h=on? await hireLoad(id) : null; if(id!==S.venue) return;
+  const A=hireAuto(), U=S.hire.use, today=new Date(); today.setHours(0,0,0,0);
+  /* 무대에 포그머신을 놓으면 «연기» 항목을 자동으로 켠다 — 협의 누락 방지 */
+  if(A.fog.length) U.haze=true;
+  const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const src=t=>t?`<small class="hs">${esc(t)}</small>`:'';
+  const ask=[]; let H='';
+  // 1 기한
+  H+=`<h4>① 기한 — 놓치면 돈을 잃는다</h4><div class="ci"><label><span>대관 시작일 (반입·셋업 첫날)</span><input type="date" id="hzStart" value="${esc(S.hire.start)}"></label><label><span>첫 공연일</span><input type="date" id="hzShow" value="${esc(S.hire.show)}"></label></div>`;
+  const dls=h?.deadlines||[];
+  if(!dls.length) { H+=`<p class="hn">이 극장의 대관 기한 규칙 자료가 없다 → 계약 전에 «계약금·잔금 기한, 취소 위약 시점, 변경 마감, 기술협의 날짜»를 극장에 묻는다.</p>`; ask.push('계약금·잔금 기한과 취소 위약 시점','일정·내용 변경 마감일','기술협의(스태프 회의) 날짜와 제출 자료'); }
+  else { const base={hire_start:S.hire.start,show_start:S.hire.show||S.hire.start}; const rows=dls.map(d=>{ const b=base[d.before]||''; let dt=null; if(b&&d.days!=null){ dt=new Date(b+'T00:00'); dt.setDate(dt.getDate()-d.days); } return {d,dt}; }).sort((p,q)=>(p.dt?.getTime()??1e15)-(q.dt?.getTime()??1e15));
+    H+=`<table class="ht">${rows.map(({d,dt})=>{ const n=dt? Math.round((dt-today)/864e5) : null, cls=n==null?'':n<0?'bad':n<=14?'warn':'';
+      const unc=/검색|⚠️|\[가정\]/.test(d.src||''); return `<tr class="${cls}"><td>${unc?'⚠️ ':''}${esc(d.label||DL_KO[d.k]||d.k)}${unc?' <small>(출처 확인 필요)</small>':''}</td><td>${d.before==='show_start'?'첫 공연':'대관 시작'} ${d.days}일 전</td><td>${dt?ymd(dt):'날짜 넣으면 계산'}</td><td>${n==null?'':n<0?`${-n}일 지남`:`D-${n}`}</td></tr><tr class="src"><td colspan="4">${src(d.src)}</td></tr>`; }).join('')}</table>`;
+    if(!S.hire.start) H+=`<p class="hn">대관 시작일을 넣으면 마감 날짜와 남은 날을 계산한다.</p>`; }
+  // 2 우리 공연이 쓰는 것
+  H+=`<h4>② 우리 공연이 쓰는 것 — 세트 만들기 전에 협의</h4><div class="huse">`;
+  for(const [k,l,fk,why] of USE){ const v=(fk==='fix'? h?.floor?.fix : h?.fx?.[fk]) ?? (fk==='power'? (h?.power?.kw!=null?`${h.power.kw}kW`:null) : null);
+    H+=`<label class="chk"><input type="checkbox" data-u="${k}" ${U[k]?'checked':''}> ${l}${U[k]&&v?` <b class="${/금지/.test(v)?'bad':/협의/.test(v)?'warn':''}">이 극장: ${esc(v)}</b>`:''}</label>`;
+    if(U[k]){ H+=`<p class="hn">${v?'':'이 극장 규정 자료 없음 → 극장에 묻는다. '}<small class="hs">다른 극장 사례: ${esc(why)}</small></p>`; if(!v) ask.push(`${l} 사용 가능 여부·조건`); } }
+  H+=`</div>`;
+  // 3 장면에서 자동으로 찾은 것
+  const st=[];
+  /* 원인(연출가 12-18): «플라잉 없음»을 ⛔로 막았는데, 고정 그리드·파이프에도 매달기·구조물 연결은 되고 수동 도르래·체인호이스트로 부분 플라잉도 한다 → 경고로 낮추고 가능한 방법을 적는다 */
+  if(A.hang.length){ const fl=h?.flying, fix=fl?.ok===false, kg=A.hang.reduce((a,o)=>a+hangKg(o),0);
+    st.push(['warn', `매다는 것 ${A.hang.length}개 (≈${Math.round(kg)}kg [가정]) — ${fix?'오르내리는 장치봉은 없다. 그리드·고정 파이프에 매달기·구조물 연결은 가능(하중·방법 사전 협의). 공연 중 올리고 내려야 하면 수동 도르래·체인호이스트 반입을 협의 — ':''}${esc(fl?.note||'플라잉 가능 여부·배튼 하중을 확인')}`, fl?.src]);
+    if(!fl) ask.push('플라잉(배튼) 사용 가능 여부와 하중'); else if(fix) ask.push('고정 그리드에 매달기·구조물 연결 허용 하중과 방법, 수동 도르래·체인호이스트 반입 가능 여부'); }
+  if(A.truss.length||A.tie.length) st.push(['warn', `배튼에 연결한 구조물 ${A.truss.length}개 · 위쪽을 배튼에 묶은 세트 ${A.tie.length}개${A.tie.length?` (${A.tie.slice(0,3).map(o=>esc(o.name)).join(', ')})`:''} — 연결 위치·무게·연결 방법(클램프·와이어·체인)을 도면으로 미리 낸다. 고하중 장치는 «제작 단계에서» 협의`, 'S1 제21조 · G1 · 정동극장 테크라이더(상부 셋업 리스트 사전 제출)']);
+  if(A.fog.length){ const v=h?.fx?.haze; st.push([/금지/.test(v||'')?'bad':'warn', `포그머신 ${A.fog.length}대 (${A.fog.map(o=>(FOGK[o.fk]||FOGK.fog).label.split(' (')[0]).join(', ')}) — ${v?`이 극장: ${esc(v)} · `:'이 극장 규정 자료 없음 · '}화재감지기 차단 여부·사용 시간·담당자를 협의`, 'SP «depends on the venue» · A1']); }
+  const abroad=h?.operator==='edin_fringe';
+  if(A.tall.length) st.push(['warn',`무대에서 1.5m 넘게 올라가는 단·세트 ${A.tall.length}개 (${A.tall.slice(0,3).map(o=>esc(o.name)).join(', ')}) — ${abroad?'높은 단의 난간·하중 기준을 극장에 확인 (국내 사례: 예술의전당은 1.5m 이상 난간 의무)':'1.5m 이상 장치는 안전 난간 의무(예술의전당 규약 제25조) · 고하중 장치는 «제작 단계에서» 협의(표준대관계약서)'}`, abroad?'국내 사례 S1 제25조':'S1 · G1']);
+  if(A.risers.length){ st.push(['',`덧마루 ${A.risers.length}장 — 극장 보유 수량·높이 받침 종류 확인${riserStock()?` (자료: ${esc(riserStock())})`:''}`, null]); if(!riserStock()) ask.push(`덧마루 ${A.risers.length}장 보유 여부`); }
+  if(A.lights.length||A.fog.length){ const w=(A.lights.reduce((s,o)=>s+(FIX_W[o.fix]||750),0)+A.fog.reduce((s,o)=>s+(FOGK[o.fk]||FOGK.fog).w,0))/1000, lim=h?.power?.kw; st.push([lim&&w>lim?'bad':'',`조명기 ${A.lights.length}대${A.fog.length?` + 포그머신 ${A.fog.length}대`:''} ≈ ${w.toFixed(1)}kW [가정: 기종별 정격 합] ${lim?`· 이 극장 공급 ${lim}kW`:''} · 외부 반입 장비가 70kW를 넘으면 전기 안전검사(N1)`, h?.power?.src]); }
+  if(A.set.length){ const y=h?.flameproof?.valid_years; st.push(['warn',`방염 처리할 세트·막 ${A.set.length}개 — ${abroad?'방염 처리 증빙 — 테크 때 불꽃 시험을 할 수 있다(프린지 SP)':`방염 시험성적서 ${y?`(${y}년 이내)`:'(유효기간 극장마다 2~3년)'} 반입 전 제출 · 없으면 반입 거부`} (#14)`, h?.flameproof?.src||(abroad?'SP':'A2 · S1 제27조 · N1')]); }
+  if(st.length) H+=`<h4>③ 무대에 올린 것에서 찾은 것</h4><ul class="hl">${st.map(([c,t,s])=>`<li class="${c}">${t}${src(s)}</li>`).join('')}</ul>`;
+  // 4 반입
+  H+=`<h4>④ 반입 — 만든 세트가 문을 지나가나</h4>`;
+  const doors=(h?.loadin?.doors||[]).filter(d=>d.w&&d.h), big=Object.values([...A.set].filter(o=>!isHang(o)).reduce((m,o)=>{ const k=[o.type,o.w,o.d,o.h].join(); (m[k]??={...o,name:o.name.replace(/ \d+$/,''),n:0}).n++; return m; },{})).sort((p,q)=>Math.max(q.w,q.d,q.h)-Math.max(p.w,p.d,p.h));
+  if(!big.length) H+=`<p class="hn">무대에 올린 세트가 없다.</p>`;
+  else if(!doors.length){ const o=big[0]; H+=`<p class="hn">이 극장 반입구 치수 자료가 없다 → 가장 큰 부재 «${esc(o.name)}» ${fmt(o.w)}×${fmt(o.d)}×${fmt(o.h)}m 가 들어가는지 극장에 묻는다.</p>`; ask.push(`반입 경로의 문·승강기 크기 (가장 큰 부재 ${fmt(o.w)}×${fmt(o.d)}×${fmt(o.h)}m)`); }
+  else { H+=`<table class="ht"><tr><th>부재</th>${doors.map(d=>`<th>${esc(d.name)}<br><small>${fmt(d.w)}×${fmt(d.h)}${d.d?`×${fmt(d.d)}`:''}m</small></th>`).join('')}</tr>${big.slice(0,8).map(o=>`<tr><td>${esc(o.name)}${o.n>1?` ×${o.n}`:''} <small>${fmt(o.w)}×${fmt(o.d)}×${fmt(o.h)}</small></td>${doors.map(d=>doorFits(o,d)?'<td class="ok">✅</td>':'<td class="bad">⛔ 안 들어감</td>').join('')}</tr>`).join('')}</table>`;
+    const bad=big.filter(o=>!doors.every(d=>doorFits(o,d))); if(bad.length) H+=`<p class="hn bad">⛔ ${bad.reduce((s,o)=>s+o.n,0)}개는 문을 못 지난다 → 나눠 만들거나(분해 조립) 크기를 줄인다. 기울여 넣기는 안 셌다(보수적).</p>`;
+    const L=h.loadin; H+=`<p class="hn">${[L.step_m?`반입구 단차 ${fmt(L.step_m)}m`:'',L.stairs?'계단 있음':'',L.elevator?.w?`승강기 ${fmt(L.elevator.w)}×${fmt(L.elevator.d)}×${fmt(L.elevator.h)}m${L.elevator.kg?` ${L.elevator.kg}kg`:''}`:'',esc(L.note||'')].filter(Boolean).join(' · ')}</p>${src(L.src)}`; }
+  // 5 극장 기본 정보 · 공식 자료
+  const info=[h?.dressing&&(h.dressing.rooms||h.dressing.note)?`분장실 ${h.dressing.rooms??''}${h.dressing.cap?` (${h.dressing.cap}명)`:''} ${esc(h.dressing.note||'')}`:'', h?.workhours?.start?`작업 가능 ${h.workhours.start}~${h.workhours.end}${h.workhours.breaks?.length?` · 휴게 ${h.workhours.breaks.join(', ')} (작업 불가)`:''}`:'', h?.floor?.fix?`바닥 고정: ${esc(h.floor.fix)}${h.floor.surface?` · ${esc(h.floor.surface)}`:''}`:''].filter(Boolean);
+  if(info.length) H+=`<h4>⑤ 이 극장</h4><ul class="hl">${info.map(t=>`<li>${t}</li>`).join('')}</ul>`;
+  if(h?.docs?.length) H+=`<h4>공식 자료 (극장이 낸 원문)</h4><ul class="hl">${h.docs.filter((d,i,a)=>a.findIndex(q=>q.title===d.title)===i).map(d=>`<li><a href="${esc(d.url||d.href)}" target="_blank" rel="noopener">${esc(d.title)}</a></li>`).join('')}</ul>`;
+  if(h?.caveats?.length) H+=`<p class="hn">⚠️ ${h.caveats.map(esc).join(' · ')}</p>`;
+  // 6 극장에 물을 것
+  if(ask.length) H+=`<h4>극장에 물어볼 것 (${ask.length})</h4><ol class="hl">${[...new Set(ask)].map(t=>`<li>${esc(t)}</li>`).join('')}</ol><button class="b" id="hzCopy">물어볼 것 복사</button>`;
+  if(!on) H=`<p class="hn">«직접 입력» 극장은 대관 자료가 없다. 실제 극장을 고르면 그 극장 기준으로 본다.</p>`+H;
+  box.innerHTML=H; box.dataset.ask=[...new Set(ask)].map((t,i)=>`${i+1}. ${t}`).join('\n');
+  box.querySelectorAll('input[data-u]').forEach(e=>e.onchange=()=>{ S.hire.use[e.dataset.u]=e.checked; scheduleSave(); hireRender(); });
+  [['hzStart','start'],['hzShow','show']].forEach(([i,k])=>{ const e=$$(i); if(e) e.onchange=()=>{ S.hire[k]=e.value; scheduleSave(); hireRender(); }; });
+  const cp=$$('hzCopy'); if(cp) cp.onclick=()=>{ navigator.clipboard?.writeText(`[${venueOn()?VENUES[S.venue].name:'극장'}] 대관 전 확인 요청\n`+box.dataset.ask).then(()=>flash('복사했다 — 메일·메시지에 붙여 넣는다'),()=>flash('복사 권한이 없다')); };
+}
 function layout31(){ const A=document.querySelector('aside'), q=s=>A.querySelector(s), sec=i=>$$(i).closest('section'), P={};
   const nav=$$('steps'); STEPS.forEach(([k,n],i)=>{ const b=el31('button','',`<i>${i+1}</i>${n}`); b.dataset.s=k; b.onclick=()=>goStep(k); nav.append(b); });
   const old=[...A.children]; STEPS.forEach(([k,n,ask],i)=>{ const p=el31('div','step'); p.id='st_'+k; p.append(el31('h2','',ask)); P[k]=p; });
@@ -3088,11 +3342,13 @@ function layout31(){ const A=document.querySelector('aside'), q=s=>A.querySelect
   // 1 극장
   const sv=sec('venueSel'), find=el31('button','b wide','조건을 넣고 맞는 극장 찾기'); find.onclick=()=>wizOpen(); const mv=$$('moveBox'); mv.className='acc'; mv.removeAttribute('style'); if(!FLAT) mv.name='acc'; mv.querySelector('summary').textContent='이 공연을 다른 극장으로 옮기기'; const mb=el31('div','accB'); [...mv.children].slice(1).forEach(c=>mb.append(c)); mv.append(mb); if(FLAT) mv.open=true;
   const pl=$$('planFile').closest('details'), au=$$('audSec'); au.querySelector('h2').remove();
-  P.venue.append(row('#venueSel'),$$('venueInfo'),find,$$('paramBox'),fold('객석에 앉아 보기',[...au.children],'fAud'),mv,fold('도면 깔기',[...pl.children].slice(1),'fPlan'),[...sv.children].find(e=>e.classList.contains('note')&&/기준점 0/.test(e.textContent)));
+  const hzGo=el31('button','b wide','이 극장 대관 준비 (기한·반입·규정)'); hzGo.onclick=()=>{ goStep('check'); const d=$$('fHire'); if(d){ d.open=true; d.scrollIntoView({block:'start'}); } };
+  P.venue.append(row('#venueSel'),$$('venueInfo'),find,hzGo,$$('paramBox'),fold('객석에 앉아 보기',[...au.children],'fAud'),mv,fold('도면 깔기',[...pl.children].slice(1),'fPlan'),[...sv.children].find(e=>e.classList.contains('note')&&/기준점 0/.test(e.textContent)),$$('gridShow').closest('label'));   // 1m 격자 켜기(12-18) — 옛 ① 칸은 지워지므로 여기로 옮긴다
   // 2 무대: 고르는 종류를 나눠 한 종류씩만
   const peo=el31('div','add'), set=el31('div','add'); [...$$('addBtns').children].forEach(b=>(TYPES[b.dataset.t].person?peo:set).append(b)); $$('addBtns').append(peo,set); $$('addBtns').className='addTwo';
   const gb=$$('gugakBox'), gopt=fold('연주자 자리·움직임',[...gb.querySelectorAll(':scope>label,:scope>.f')],'fGopt'); gb.append(gopt); gb.firstElementChild.remove(); gb.removeAttribute('style'); const rb=$$('riserBox'); rb.firstElementChild.remove(); rb.removeAttribute('style'); const wb=$$('wingBox'); wb.firstElementChild.remove(); wb.removeAttribute('style');
-  const SUB=[['people','사람',peo],['gugak','국악기·병풍·마이크',gb],['set','세트',set],['riser','덧마루',rb],['hang','막·현수막',el31('div')],['wing','옆 공간',wb]], chips=el31('div','chips'); chips.id='subs'; SUB[4][2].append($$('hangBtns'),$$('batBtn'),$$('hangNote'));
+  const cb=el31('div'); cb.id='charBox'; CHARS.forEach(([t,L])=>{ cb.append(el31('div','chT',t)); const g=el31('div','add'); L.forEach(c=>{ const b=el31('button','b',c.l); b.onclick=()=>charArm(c,b); g.append(b); }); cb.append(g); }); peo.hidden=true; cb.append(peo);
+  const SUB=[['people','캐릭터',cb],['gugak','국악기·병풍·마이크',gb],['set','세트',set],['riser','덧마루',rb],['hang','배튼에 걸기 (막·세트·소품)',el31('div')],['wing','옆 공간',wb]], chips=el31('div','chips'); chips.id='subs'; SUB[4][2].append($$('hangBtns'),$$('batBtn'),$$('hangNote'));
   SUB.forEach(([k,n])=>{ const b=el31('button','',n); b.dataset.u=k; b.onclick=()=>goSub(k); chips.append(b); }); const host=$$('addBtns'); SUB.forEach(([k,,e])=>{ const w=el31('div','sub'); w.dataset.u=k; w.append(e); host.append(w); });
   const how=el31('p','note','고른 다음 무대를 누르면 그 자리에 놓인다.'), lst=fold('올린 것 <span id="objN"></span>',[$$('objList')],'fList'); P.stage.append(chips,how,host,lst);
   // 3 조명
@@ -3103,11 +3359,12 @@ function layout31(){ const A=document.querySelector('aside'), q=s=>A.querySelect
   // 5 점검: 떠 있던 점검판을 이 단계 안으로
   const F=$$('fitSec'); F.querySelector('h2').remove(); /* 위 점검 칸과 겹치는 입력은 숨긴다. 칸 자체(F)에 입력 연결이 걸려 있어 통째로 옮긴다 */ if(!FLAT){ ['w','d','h','seats','hang'].forEach(k=>F.querySelector('[data-f='+k+']').closest('.f').hidden=true); $$('fitFill').hidden=true; }
   const docs=el31('div','docs'), m1=$$('markBtn'), m2=$$('sheetBtn2'); m1.textContent='바닥 마킹표'; m2.textContent='기술협의 자료'; m1.removeAttribute('style'); m2.removeAttribute('style'); $$('ckShare').textContent='공유 그림·링크'; $$('ckRider').textContent='테크니컬 라이더'; docs.append($$('ckShare'),$$('ckRider'),m1,m2);
+  const hb=el31('div'); hb.id='hireBox'; P.check.append(fold('대관 준비 — 세트 만들기 전에 알아둘 것',[hb],'fHire'));
   P.check.append($$('chkB'),el31('h3','sub','내보낼 자료'),docs,fold('조명기·바닥 조건과 극장 비교',[F],'fFit')); $$('chk').remove();
   old.forEach(e=>{ if(e!==F) e.remove(); }); const box=el31('div','steps'); STEPS.forEach(([k],i)=>{ const p=P[k], n=STEPS[i+1]; if(n){ const b=el31('button','b next',`다음: ${n[1]}`); b.onclick=()=>goStep(n[0]); p.append(b); } box.append(p); }); A.append(box);
   document.body.classList.toggle('flat',FLAT); goSub('people'); goStep('venue',true); }
 function goSub(k){ sub=k; document.querySelectorAll('#subs button').forEach(b=>b.classList.toggle('on',b.dataset.u===k)); document.querySelectorAll('.sub[data-u]').forEach(e=>e.hidden=!FLAT&&e.dataset.u!==k); if(placing||placingEns) cancelPlace(); if((k==='hang')&&mode!=='plan'&&!homeOn) setMode('plan'); gate31(); }
-function goStep(k,quiet){ const was=step; step=k; document.body.dataset.step=k; document.querySelectorAll('#steps button').forEach(b=>{ b.classList.toggle('on',b.dataset.s===k); b.setAttribute('aria-current',b.dataset.s===k?'step':'false'); }); STEPS.forEach(([s])=>$$('st_'+s).hidden=!FLAT&&s!==k); document.querySelector('aside').scrollTop=0;
+function goStep(k,quiet){ const was=step; step=k; if(k==='check') hireRender(); document.body.dataset.step=k; document.querySelectorAll('#steps button').forEach(b=>{ b.classList.toggle('on',b.dataset.s===k); b.setAttribute('aria-current',b.dataset.s===k?'step':'false'); }); STEPS.forEach(([s])=>$$('st_'+s).hidden=!FLAT&&s!==k); document.querySelector('aside').scrollTop=0;
   if(was!==k&&(placing||placingEns)) cancelPlace(); chkOn=k==='check'; gate31(); if(quiet) return; if(chkOn){ S.setBox??=true; chkRender(); } else { drawSet(); drawLit(null); } }
 // 무대 위 표시는 그 일을 하는 단계에서만: 세트 상자·빛 지도=점검, 옆 공간 칠=무대▸옆 공간(또는 평면)
 let litWas=false; const planLit=()=>!FLAT&&!homeOn&&mode==='plan'&&step!=='light'&&workK()<.85;
@@ -3280,7 +3537,7 @@ const formIcon=k=>{ const P=FORMS[k][1](k==='five'?10:7,rng(7)), X=P.map(p=>p[0]
 const MOODS={   // [이름, 보기색, 앞{색,밝기}, 뒤{색,밝기}, 벽색, 안개, 특별]
   day:['한낮','#ffe9c4',['#fff3dc',95],['#ffe2b0',60],'#bcd9ff',15], dusk:['해 질 녘','#ff8a3c',['#ffb06a',55],['#ff6a2a',90],'#ff7a45',45], moon:['달밤','#5b7cff',['#9db4ff',28],['#4f6fff',85],'#1b2f88',50], dawn:['새벽 안개','#a9c3d6',['#cfe0ee',30],['#b9d2ff',70],'#7f9bb8',95],
   gut:['굿판','#ff3b2f',['#ffc27a',75],['#ff2a1c',95],'#8a1010',60], solo:['한 사람에게','#f7f3e6',['#fff6e4',100],['#8fa5ff',18],'#05070d',55,'solo'], shade:['그림자','#1d2233',['#ffffff',0],['#dfe8ff',100],'#3a4a7a',80], memory:['옛 기억','#c9a46a',['#e8bd7c',50],['#c98d45',45],'#5a3d1c',70], fest:['잔치','#ffd400',['#fff0d0',85],['#ff4fa0',90],'#ffb000',40,'fest'] };
-function setMood(k){ const M=MOODS[k]; if(!S.objects.some(o=>o.type==='light')) autoLights(); const L=S.objects.filter(o=>o.type==='light'), P=S.objects.filter(isPerson), sel=objById(selId), star=sel&&isPerson(sel)? sel : P.length? P.reduce((a,p)=>Math.abs(p.x)+Math.abs(p.z+2.5)<Math.abs(a.x)+Math.abs(a.z+2.5)?p:a) : null; let b=0, best=null, bd=1e9;
+function setMood(k){ const M=MOODS[k]; if(!S.objects.some(o=>o.type==='light')) autoLights(); const L=S.objects.filter(o=>o.type==='light'&&o.fix!=='proj'), P=S.objects.filter(isPerson), sel=objById(selId), star=sel&&isPerson(sel)? sel : P.length? P.reduce((a,p)=>Math.abs(p.x)+Math.abs(p.z+2.5)<Math.abs(a.x)+Math.abs(a.z+2.5)?p:a) : null; let b=0, best=null, bd=1e9;
   for(const o of L){ delete o.move; delete o.foll; delete o.gobo; const back=o.z<o.az-.2, q=o.fix==='cyc'? [M[4],80] : back? M[3] : M[2]; o.col=q[0]; o.level=q[1]; if(back&&M[6]==='fest') o.col=['#ff4fa0','#ffd400','#36c5ff'][b++%3]; if(M[6]==='solo'&&star&&!back&&o.fix!=='cyc'){ const d=Math.abs(Math.atan2(o.y-(D().stageH||0)-1.5,o.z-star.z)/DEG-45)+Math.abs(o.x-star.x)*3; if(d<bd){ bd=d; best=o; } } }
   if(M[6]==='solo') for(const o of L){ if(o.z<o.az-.2||o.fix==='cyc') continue; if(o===best){ o.ax=star.x; o.az=+(star.z-.2).toFixed(2); o.level=100; } else o.level=0; }
   S.lt.work=0; S.lt.house=0; S.lt.haze=M[5]; S.lt.gm=100; S.lt.bo=false; return star; }
@@ -3442,13 +3699,13 @@ if($$('wzSteps')){
   $$('wzSum').onclick=e=>{ const b=e.target.closest('[data-p]'); if(b) gwTo(+b.dataset.p); };
   $$('wiz').addEventListener('keydown',e=>{ if(e.key==='Enter'&&e.target.matches('input')&&gwP<5){ e.preventDefault(); if(wizPick) gwTo(gwP+1); } });
 }
-function initAll(){ booted=true; resetHist(); tween=null; if(!S.wings) S.wings=structuredClone(DEFAULT.wings); if(!S.gSeat) S.gSeat='cushion'; if(S.gPlayer==null) S.gPlayer=true; document.getElementById('gPlayer').checked=S.gPlayer; document.getElementById('gMotion').checked=S.motion!==false; riserUI(); document.getElementById('wingShow').checked=S.wings.show!==false; document.getElementById('gSeat').value=S.gSeat; if(!S.aud) S.aud=structuredClone(DEFAULT.aud); if(!S.cues) S.cues=[]; syncAud(); document.getElementById('rtShow').checked=S.showRoute!==false; renderCues(); musicLoad(); buildHangUI(); document.getElementById('gFoot').checked=S.showFoot!==false; if(!S.lt) S.lt=structuredClone(DEFAULT.lt); syncLt(); venueSel.value=S.venue; fillTheater(); buildTheater(); buildPlan(); buildObjects(); setMode(mode); buildVenue();  if(!hist.length) lastSnap=JSON.stringify(S.objects); }
+function initAll(){ booted=true; resetHist(); tween=null; if(!S.wings) S.wings=structuredClone(DEFAULT.wings); if(!S.gSeat) S.gSeat='cushion'; if(S.gPlayer==null) S.gPlayer=true; document.getElementById('gPlayer').checked=S.gPlayer; document.getElementById('gMotion').checked=S.motion!==false; riserUI(); document.getElementById('wingShow').checked=S.wings.show!==false; document.getElementById('gSeat').value=S.gSeat; if(!S.aud) S.aud=structuredClone(DEFAULT.aud); if(!S.cues) S.cues=[]; syncAud(); document.getElementById('rtShow').checked=S.showRoute!==false; renderCues(); musicLoad(); buildHangUI(); document.getElementById('gFoot').checked=S.showFoot!==false; document.getElementById('gridShow').checked=S.showGrid!==false; if(!S.lt) S.lt=structuredClone(DEFAULT.lt); syncLt(); venueSel.value=S.venue; fillTheater(); buildTheater(); buildPlan(); buildObjects(); setMode(mode); buildVenue();  if(!hist.length) lastSnap=JSON.stringify(S.objects); }
 new ResizeObserver(resize).observe(view);
 wire31(); resize(); initAll(); fitOrtho(true); takesReady();
 loadGugak().then(()=>{ buildGugakUI(); if(S.objects.some(isGugak)){ buildObjects(); resetHist(); } }).then(()=>loadVenueIndex()).then(()=>{ buildVenue(); renderFit(); return start31(); });   // 국악기 타입이 먼저 있어야 저장본의 국악기가 그려짐
 const clock=new THREE.Clock();
 let declN=0;
-const frameLoop=()=>{ const dt=Math.min(.05,clock.getDelta()); if(run) runStep(); if(tween) stepTween(performance.now()); stepCurtain(performance.now()); stepLights(performance.now()); animPeople(performance.now()); if(mode==='walk') walkStep(dt); if(homeOn) homeStep(); else if(mode==='3d') pCtl.update(); renderer.render(scene,cam); labelR.render(scene,cam); if(++declN%6===0) declutter(); if(declN%3===0) promUI(); };
+const frameLoop=()=>{ const dt=Math.min(.05,clock.getDelta()); if(run) runStep(); if(tween) stepTween(performance.now()); stepCurtain(performance.now()); stepLights(performance.now()); animPeople(performance.now()); stepFog(dt); if(mode==='walk') walkStep(dt); if(homeOn) homeStep(); else if(mode==='3d') pCtl.update(); renderer.render(scene,cam); labelR.render(scene,cam); if(++declN%6===0) declutter(); if(declN%3===0) promUI(); };
 renderer.setAnimationLoop(frameLoop);
 
 /* ───────── 덧마루 (r22 · 연출가 «덧마루도 설치할 수 있게») ───────── */
@@ -3620,7 +3877,7 @@ function hangHouseLegs(){
   return {pairs:k, assumed, cut};
 }
 
-window.__tp = {gwTo, get gwP(){return gwP;}, save, takesSync, get gate(){return gate;}, scheduleSave, TK, keepWork, isDemo, takePut, saveBig, hist, FORMS, MOODS, FM, formSpots, shareSpots, formPeople, setForm, applyForm, applyMood, mixOpen, parseScript, sayLines, scriptOpen, boardOpen, takesOpen, takeNow, takeAdd, takeOpen, takeCompare, videoOpen, videoStart, videoDone, VD, quadOpen, quadSeats, withState, lineAt, ovlClose, seatBlocked, D, stageShot, snapCue, get vid(){return vid;}, homeOpen, homeClose, demoShow, wizOpen, wizGo, WZ, rankVenues, chkOpen, chkClose, chkRender, answers, setFacts, litReport, litAt, lampsOn, lightFix, shareBoard, shareLink, shareState, riderOpen, riderData, riderDoc, get viewOnly(){return viewOnly;}, get setG(){return setG;}, persp, scene, runInfo:()=>run, cueTimes, runToggle, runStop, runSeek, recStart, musicEl:()=>mus, musicLoad, moveShow, moveRestore, routeStats, walkPlan, walkNow, stepTw:stepTween, get routeG(){return routeG;}, openMark, markRows, pathStart, pathAdd, pathEnd, meshById, playSpec, animPeople, zoneEdge, venueG, spots:()=>[...spotById.values()], get rigG(){return rigG;}, applyWork, pCtl, venueFacts, fitChecks, renderFit, get VENUES(){return VENUES;}, walk, armPlace, venueReady:()=>venueOn()?venueSeats.length>0:true, get S(){return S;}, get cam(){return cam;}, get planMesh(){return planMesh;}, THREE, setMode, addObj, select, floorAt, renderer, GUGAK, undo, rebuildOne, buildObjects, placeEnsemble:(id,x,z)=>{ placingEns=id; placeEnsemble({x,z,y:floorAt(x,z,3.5)}); }, autoLights, placeInst:(k,x,z)=>{ placing=k; placeAt({x,z,y:floorAt(x,z,3.5)},false); }, autoMovers, moverLook, curtain, stepLights, stepCurtain, pointFixture, attachPlayer, angOf, gMatsReady:()=>!!gMats, sightCheck, buildAudience, seatList, get audCount(){return audCount;}, audG, goCue, cueNext, snapCue, hangSight, trimMax, pipeMaxOf, hangRigs, rigList, get tween(){return tween;}, batRows, maskFix, maskApply, seatMap, get seatVis(){return seatVis;}, blackout, applyGM, gmK, cueCall, openSheet, chanList, declutter, seatName, nearPick, mapSeatDetail, get scene(){return scene;}, get lastSheet(){return lastSheet;}, wingInfo, wingRect, wingDoors, wingCells, wingJudge, wingsRefresh, hangHouseLegs, floorLegs, wingOccluders, wingSeats, get wingRes(){return wingRes;}, snapRiser, riserCount, stockOf, attachPlayer, personTop, inFoot, segX, placeAt:(type,x,z,keep)=>{ placing=type; const y=floorAt(x,z,(D().stageH||0)+3); const hit=S.objects.filter(isRiser).find(r=>inFoot(r,x,z) && Math.abs((r.base||0)+(+r.elev||0)+r.h-y)<1e-3); placeAt({x,z,y,onObj:!!hit,id:hit?.id}, keep); placing=null; }, hangOn:(type,rigName,x)=>{ placing=type; const r=rigList().find(q=>q.name===rigName)||null; placeHangAt({x:x??0,y:0,z:r?r.z:-3,r}); placing=null; }, meshById};   // 검증용
+window.__tp = {CHARS, placeChar:(gi,ci,x,z,keep)=>{ const c=CHARS[gi][1][ci]; charArm(c,null); placeAt({x,z,y:floorAt(x,z,(D().stageH||0)+3)}, keep); if(!keep) cancelPlace(); }, gwTo, get gwP(){return gwP;}, save, takesSync, get gate(){return gate;}, scheduleSave, TK, keepWork, isDemo, takePut, saveBig, hist, FORMS, MOODS, FM, formSpots, shareSpots, formPeople, setForm, applyForm, applyMood, mixOpen, parseScript, sayLines, scriptOpen, boardOpen, takesOpen, takeNow, takeAdd, takeOpen, takeCompare, videoOpen, videoStart, videoDone, VD, quadOpen, quadSeats, withState, lineAt, ovlClose, seatBlocked, D, stageShot, snapCue, get vid(){return vid;}, homeOpen, homeClose, demoShow, wizOpen, wizGo, WZ, rankVenues, chkOpen, chkClose, chkRender, answers, setFacts, litReport, litAt, lampsOn, lightFix, shareBoard, shareLink, shareState, riderOpen, riderData, riderDoc, get viewOnly(){return viewOnly;}, get setG(){return setG;}, persp, scene, runInfo:()=>run, cueTimes, runToggle, runStop, runSeek, recStart, musicEl:()=>mus, musicLoad, moveShow, moveRestore, routeStats, walkPlan, walkNow, stepTw:stepTween, get routeG(){return routeG;}, openMark, markRows, pathStart, pathAdd, pathEnd, meshById, playSpec, animPeople, zoneEdge, venueG, spots:()=>[...spotById.values()], get rigG(){return rigG;}, applyWork, pCtl, venueFacts, fitChecks, renderFit, get VENUES(){return VENUES;}, walk, armPlace, venueReady:()=>venueOn()?venueSeats.length>0:true, get S(){return S;}, get cam(){return cam;}, get planMesh(){return planMesh;}, THREE, setMode, addObj, select, floorAt, renderer, GUGAK, undo, rebuildOne, buildObjects, placeEnsemble:(id,x,z)=>{ placingEns=id; placeEnsemble({x,z,y:floorAt(x,z,3.5)}); }, autoLights, placeInst:(k,x,z)=>{ placing=k; placeAt({x,z,y:floorAt(x,z,3.5)},false); }, autoMovers, moverLook, curtain, stepLights, stepCurtain, pointFixture, attachPlayer, angOf, gMatsReady:()=>!!gMats, sightCheck, buildAudience, seatList, get audCount(){return audCount;}, audG, goCue, cueNext, snapCue, hangSight, trimMax, pipeMaxOf, hangRigs, rigList, get tween(){return tween;}, batRows, maskFix, maskApply, seatMap, get seatVis(){return seatVis;}, blackout, applyGM, gmK, cueCall, openSheet, chanList, declutter, seatName, nearPick, mapSeatDetail, get scene(){return scene;}, get lastSheet(){return lastSheet;}, wingInfo, wingRect, wingDoors, wingCells, wingJudge, wingsRefresh, hangHouseLegs, floorLegs, wingOccluders, wingSeats, get wingRes(){return wingRes;}, snapRiser, riserCount, stockOf, attachPlayer, personTop, inFoot, segX, placeAt:(type,x,z,keep)=>{ placing=type; const y=floorAt(x,z,(D().stageH||0)+3); const hit=S.objects.filter(isSurf).find(r=>inFoot(r,x,z) && Math.abs((r.base||0)+(+r.elev||0)+r.h-y)<1e-3); placeAt({x,z,y,onObj:!!hit,id:hit?.id}, keep); placing=null; }, hangOn:(type,rigName,x)=>{ placing=type; const r=rigList().find(q=>q.name===rigName)||null; placeHangAt({x:x??0,y:0,z:r?r.z:-3,r}); placing=null; }, meshById};   // 검증용
 </script>
 <div id="sheet"><div id="sheetBody"></div></div>
 <div id="ovl" role="dialog" aria-labelledby="ovT"><div class="hd"><h2 id="ovT"></h2><span id="ovS"></span><div id="ovA"></div><button class="b" id="ovX">닫기</button></div><div id="ovB"></div></div>

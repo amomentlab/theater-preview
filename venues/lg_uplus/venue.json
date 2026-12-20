@@ -1,0 +1,309 @@
+{
+ "id": "lg_uplus",
+ "name": "LG아트센터 서울 U+ 스테이지 (LG Arts Center Seoul U+ Stage)",
+ "glb": "venues/lg_uplus/lg_uplus.glb",
+ "kind": "blackbox",
+ "seats_spec": 365,
+ "seats_built": 365,
+ "fixtures_built": 0,
+ "info": "LG아트센터 서울 U+ 스테이지 (LG Arts Center Seoul U+ Stage) — 조사(spec.json) 기반 자동 생성. 좌석 365석. ⚠️ 실측 아님. ⚠️ y=0 을 내려간 리프트 바닥으로 잡아 무대·주층이 +1.21. 단 높이·2층 높이는 단면도 판독. 1층/2층 뒷벽 위치가 달라 2층 기준(16.5). 텐션와이어 그리드가 방 전체로 그려짐. 조명 자료 없음",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.42,
+ "screen": [
+  0,
+  2.81,
+  -4.35
+ ],
+ "dims": {
+  "name": "LG아트센터 서울 U+ 스테이지 (LG Arts Center Seoul U+ Stage)",
+  "stageW": 20.5,
+  "stageD": 8.7,
+  "stageH": 1.21,
+  "apronD": 0.0,
+  "proW": 13.1,
+  "proH": 10.71,
+  "houseW": 20.5,
+  "houseD": 16.5,
+  "ceilH": 10.71
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#898989",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#898989",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#121212",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1a1b20",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 8.81,
+ "hang_h": 9.91,
+ "assumed_keys": [],
+ "assumption_count": 14,
+ "sources": [
+  "https://www.lgart.com/Down/Venue/UplusStage/BB 전체평면도.pdf",
+  "https://www.lgart.com/Down/Venue/UplusStage/BB무대기술자료.pdf",
+  "https://www.lgart.com/Down/Venue/UplusStage/02.유플러스스테이지_전체측면도.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 365석 (spec seats_total=365)",
+  "라인셋 17개 (배튼 높이 [가정] 9.41m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "배튼 1",
+   "kind": "fly",
+   "z": -0.44,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 2",
+   "kind": "fly",
+   "z": -0.9,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 3",
+   "kind": "fly",
+   "z": -1.36,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 4",
+   "kind": "fly",
+   "z": -1.82,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 5",
+   "kind": "fly",
+   "z": -2.28,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 6",
+   "kind": "fly",
+   "z": -2.74,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 7",
+   "kind": "fly",
+   "z": -3.2,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 8",
+   "kind": "fly",
+   "z": -3.66,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 9",
+   "kind": "fly",
+   "z": -4.12,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 10",
+   "kind": "fly",
+   "z": -4.58,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 11",
+   "kind": "fly",
+   "z": -5.04,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 12",
+   "kind": "fly",
+   "z": -5.5,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 13",
+   "kind": "fly",
+   "z": -5.96,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 14",
+   "kind": "fly",
+   "z": -6.42,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 15",
+   "kind": "fly",
+   "z": -6.88,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 16",
+   "kind": "fly",
+   "z": -7.34,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "배튼 17 (파이널 블랙 드롭)",
+   "kind": "fly",
+   "z": -7.8,
+   "y": 13.12,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.7,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.7,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 3.7,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

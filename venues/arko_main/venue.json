@@ -4,9 +4,9 @@
  "glb": "venues/arko_main/arko_main.glb",
  "kind": "proscenium",
  "seats_spec": 600,
- "seats_built": 597,
+ "seats_built": 600,
  "fixtures_built": 102,
- "info": "아르코예술극장 대극장 (ARKO Arts Theater Main Hall) — 조사(spec.json) 기반 자동 생성. 좌석 597석. ⚠️ 실측 아님. ⚠️ 프로시니엄 높이 자료마다 7.5/7.8/7.88m(최신 2026판 7.8 사용) · 무대 높이 0.91~1.05m(0.93 사용) · 객석 열 위치·단차·2층은 추정",
+ "info": "아르코예술극장 대극장 (ARKO Arts Theater Main Hall) — 조사(spec.json) 기반 자동 생성. 좌석 600석. ⚠️ 실측 아님. ⚠️ 프로시니엄 높이 자료마다 7.5/7.8/7.88m(최신 2026판 7.8 사용) · 무대 높이 0.91~1.05m(0.93 사용) · 객석 열 위치·단차·2층은 추정",
  "light_note": "조명: 보유 630대 · 모델에 102대 작도 · 좌표 없는 걸이 7곳 생략 · 공식 고정 설치 약 168대 중 좌표 있는 걸이만 작도",
  "floor": "^(바닥|단_)",
  "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
@@ -24,8 +24,8 @@
   "apronD": 3.36,
   "proW": 14.65,
   "proH": 7.8,
-  "houseW": 27.0,
-  "houseD": 21.5,
+  "houseW": 35.0,
+  "houseD": 19.24,
   "ceilH": 13.0
  },
  "textures": {
@@ -44,13 +44,13 @@
   "객석바닥": {
    "set": "carpet_grey",
    "tile": 1.5,
-   "tint": "#b8b8b8",
+   "tint": "#ffffff",
    "seat": false
   },
   "객석단": {
    "set": "carpet_grey",
    "tile": 1.5,
-   "tint": "#b8b8b8",
+   "tint": "#ffffff",
    "seat": false
   },
   "벽": {
@@ -66,15 +66,15 @@
    "seat": false
   },
   "천장재": {
-   "set": "plaster_white",
+   "set": "concrete_dark",
    "tile": 2.0,
-   "tint": "#c9bba8",
+   "tint": "#181c30",
    "seat": false
   },
   "프로시니엄": {
-   "set": "curtain_velvet",
-   "tile": 1.5,
-   "tint": "#3a3a3a",
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2e39",
    "seat": false
   },
   "막": {
@@ -92,13 +92,13 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ff446e",
+   "tint": "#ff6c75",
    "seat": true
   },
   "좌석틀": {
    "set": "wood_plywood",
    "tile": 0.6,
-   "tint": "#ffffff",
+   "tint": "#ffb25b",
    "seat": true
   },
   "난간": {
@@ -250,6 +250,66 @@
    "tile": 1.0,
    "tint": "#ffffff",
    "seat": false
+  },
+  "추가_단_2층마A": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층마B": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층마C": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층마D": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층마E": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층마F": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층사A": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층사B": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층사C": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층사D": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
   }
  },
  "fixtures_spec": 630,
@@ -259,13 +319,13 @@
  "assumed_keys": [
   "stageW"
  ],
- "assumption_count": 33,
+ "assumption_count": 15,
  "sources": [],
  "build_log": [
   "[가정] 무대 폭 없음 → 23.25",
   "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
   "피트 13.85×3.35 아래 3.34m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
-  "좌석 생성 597석 (spec seats_total=600)",
+  "좌석 생성 600석 (spec seats_total=600)",
   "라인셋 40개 (배튼 높이 [가정] 9.93m)",
   "[가정] Proscenium Bridge 높이 없음 → 12.5m",
   "[가정] 1 SUS 높이 없음 → 9.93m",

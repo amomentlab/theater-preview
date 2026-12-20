@@ -86,7 +86,7 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ff1e29",
+   "tint": "#ff3e40",
    "seat": true
   },
   "좌석틀": {

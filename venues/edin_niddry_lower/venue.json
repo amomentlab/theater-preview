@@ -44,13 +44,13 @@
   "객석단": {
    "set": "carpet_grey",
    "tile": 1.5,
-   "tint": "#5a5a5a",
+   "tint": "#858a9c",
    "seat": false
   },
   "벽": {
-   "set": "concrete_dark",
-   "tile": 2.0,
-   "tint": "#4a4a4a",
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#535353",
    "seat": false
   },
   "무대벽": {
@@ -68,13 +68,13 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#35353c",
+   "tint": "#242424",
    "seat": true
   },
   "좌석틀": {
    "set": "fabric_upholstery",
-   "tile": 0.4,
-   "tint": "#35353c",
+   "tile": 0.6,
+   "tint": "#242424",
    "seat": true
   },
   "추가_바닥_카펫_하수": {
@@ -191,7 +191,7 @@
  "grid_h": 2.5,
  "hang_h": 2.52,
  "assumed_keys": [],
- "assumption_count": 25,
+ "assumption_count": 28,
  "sources": [
   "https://www.thespaceuk.com/venue-specifications/thespace-niddry-st-lower-theatre",
   "https://www.thespaceuk.com/edinburgh/thespace-on-niddry-st",

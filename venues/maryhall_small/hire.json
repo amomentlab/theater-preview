@@ -1,0 +1,93 @@
+{
+ "id": "maryhall_small",
+ "operator": "private",
+ "operator_name": "서강대학교 메리홀",
+ "loadin": {
+  "doors": [],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": null,
+  "truck": null,
+  "note": "반입구·경로 자료 없음. 평면도에 Side Stage·Storage 1·2·분장실(포켓 쪽) 표기",
+  "src": "메리홀-소극장-무대평면도.pdf"
+ },
+ "power": {
+  "kw": null,
+  "note": "디머 HSR 48 Sensor 92회로 «적정용량 3kW»(회로당), Remote Direct 10ch. 외부 장비용 공급 용량 표기 없음",
+  "src": "261005_PDF-메리홀-소극장-장비-목록.pdf p1"
+ },
+ "flying": {
+  "ok": false,
+  "note": "장치봉 자료 없음 — 캣워크 #1~#6(무대바닥~캣워크 바닥 5.9m)에 조명 고정. 매달기 하중 표기 없음",
+  "src": "261005_PDF-메리홀-소극장-간이-무대도면.pdf p2 · 조명회로도.pdf"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": null,
+  "surface": null,
+  "src": null
+ },
+ "fx": {
+  "fire": null,
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": null
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": 1,
+  "cap": null,
+  "note": "도면에 Dressing Room 1개(포켓 쪽, 댄스플로어 보관 창고 겸)",
+  "src": "메리홀-소극장-무대평면도.pdf · 261005_PDF-메리홀-소극장-장비-목록.pdf p3"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "소극장 간이 무대도면(261005)",
+   "path": "refs/261005_PDF-메리홀-소극장-간이-무대도면.pdf"
+  },
+  {
+   "title": "소극장 장비 목록(2026.11.12)",
+   "path": "refs/261005_PDF-메리홀-소극장-장비-목록.pdf"
+  },
+  {
+   "title": "소극장 조명회로도(2026.02.10)",
+   "path": "refs/261005_PDF-메리홀-소극장-조명회로도.pdf"
+  },
+  {
+   "title": "소극장 무대단면도",
+   "path": "refs/메리홀-소극장-무대단면도.pdf"
+  },
+  {
+   "title": "소극장 무대평면도",
+   "path": "refs/메리홀-소극장-무대평면도.pdf"
+  },
+  {
+   "title": "소극장 좌석배치도",
+   "path": "refs/소극장좌석배치도.xlsx"
+  }
+ ],
+ "caveats": [
+  "반입구·전기 용량·분장실 인원 자료 없음",
+  "포그머신(F-100) 1대 보유 — 연기 사용 규정은 못 찾음",
+  "무선마이크 건전지는 공연팀 준비",
+  "영사막 없음, 프로젝터 6,200ANSI 1대(3층 콘솔 옆)",
+  "화기·물·방염·작업시간·대관 기한 못 찾음"
+ ]
+}

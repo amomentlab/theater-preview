@@ -1,0 +1,123 @@
+{
+ "id": "doosan_yeongang",
+ "operator": "doosan",
+ "operator_name": "두산아트센터 (두산연강재단)",
+ "loadin": {
+  "doors": [],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": false,
+  "truck": null,
+  "note": "평면도상 무대 하수(SL) 쪽이 LOADING DOCK 으로 바로 트여 있음. 문 치수 표기 없음",
+  "src": "doosan_yeongang_plan.pdf (GROUND PLAN 2020.04.27) «LOADING DOCK» 위치만"
+ },
+ "power": {
+  "kw": null,
+  "note": "230V 단상 60Hz. 추가 전원(Legrand): 상수 업스테이지 32A×2·16A×2, 하수 업스테이지 32A×2·16A×2, 무대 우측 32A×1·16A×1 (합 240A ≈ 55kW [계산], 음향용 추가전원 표기라 전체 공급 용량 아님). 조명 디머 139모듈 278회로",
+  "src": "refs/zip/YonkangHall_26.04.09_ver/SOUND/YONKANG HALL SOUND EQUIPMENT.pdf «Additional Power» · LIGHTING EQUIPMENT.pdf"
+ },
+ "flying": {
+  "ok": true,
+  "note": "세트 배튼 22개(15m, 19~22번 13.58~14.31m), 프로시니엄 브릿지 배튼 6. 배튼 그려진 높이 8.0m, 트러스 지붕 보 하단 약 8.8m [판독]. 배튼 하중 표기 없음",
+  "src": "doosan_yeongang_section.pdf BATTEN SCHEDULE · stage_equip.pdf «Fly Batten 22ea»"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": null,
+  "surface": null,
+  "src": null
+ },
+ "fx": {
+  "fire": null,
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": null
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": 4,
+  "cap": null,
+  "note": "분장실 A(분장대 9·락커 18·샤워) · B(분장대 7·락커 12·샤워) · S(분장대 2) · 메이크업(분장대 7), 그린룸·세탁실·개인 샤워부스. 분장대 합 27 [S실이 2개면 29]",
+  "src": "doosan_yeongang_stage_equip.pdf DRESSING ROOM 표 · refs/zip/YonkangHall_26.04.09_ver/STAGE/YONKANG HALL DRESSING ROOM.pdf"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "연강홀 무대장비·객석·분장실 표",
+   "path": "refs/doosan_yeongang_stage_equip.pdf"
+  },
+  {
+   "title": "연강홀 평면도",
+   "path": "refs/doosan_yeongang_plan.pdf"
+  },
+  {
+   "title": "연강홀 단면도(배튼표)",
+   "path": "refs/doosan_yeongang_section.pdf"
+  },
+  {
+   "title": "연강홀 기술자료 묶음(26.04.09)",
+   "path": "refs/YonkangHall_26.04.09_ver.zip"
+  },
+  {
+   "title": "BATTEN PLAN",
+   "path": "refs/zip/YonkangHall_26.04.09_ver/STAGE/YONKANG HALL BATTEN PLAN.pdf"
+  },
+  {
+   "title": "DRESSING ROOM",
+   "path": "refs/zip/YonkangHall_26.04.09_ver/STAGE/YONKANG HALL DRESSING ROOM.pdf"
+  },
+  {
+   "title": "GROUND PLAN",
+   "path": "refs/zip/YonkangHall_26.04.09_ver/STAGE/YONKANG HALL GROUND PLAN.pdf"
+  },
+  {
+   "title": "SECTION SIDE",
+   "path": "refs/zip/YonkangHall_26.04.09_ver/STAGE/YONKANG HALL SECTION SIDE.pdf"
+  },
+  {
+   "title": "STAGE EQUIPMENT",
+   "path": "refs/zip/YonkangHall_26.04.09_ver/STAGE/YONKANG HALL STAGE EQUIPMENT.pdf"
+  },
+  {
+   "title": "LIGHTING CIRCUIT LIST",
+   "path": "refs/zip/YonkangHall_26.04.09_ver/LIGHTING/YONKANG HALL LIGHTING CIRCUIT LIST.pdf"
+  },
+  {
+   "title": "LIGHTING CIRCUIT PLAN",
+   "path": "refs/zip/YonkangHall_26.04.09_ver/LIGHTING/YONKANG HALL LIGHTING CIRCUIT PLAN.pdf"
+  },
+  {
+   "title": "LIGHTING EQUIPMENT",
+   "path": "refs/zip/YonkangHall_26.04.09_ver/LIGHTING/YONKANG HALL LIGHTING EQUIPMENT.pdf"
+  },
+  {
+   "title": "SOUND EQUIPMENT",
+   "path": "refs/zip/YonkangHall_26.04.09_ver/SOUND/YONKANG HALL SOUND EQUIPMENT.pdf"
+  },
+  {
+   "title": "SOUND PLAN",
+   "path": "refs/zip/YonkangHall_26.04.09_ver/SOUND/YONKANG HALL SOUND PLAN.pdf"
+  }
+ ],
+ "caveats": [
+  "반입구(LOADING DOCK) 문 치수·트럭 조건 표기 없음",
+  "전기는 음향용 추가전원만 확인, 전체 공급 kW 없음",
+  "배튼 하중·바닥 하중·화기/연기/물 규정·방염·작업시간·대관 기한을 받은 자료에서 못 찾음"
+ ]
+}

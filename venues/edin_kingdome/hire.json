@@ -1,0 +1,97 @@
+{
+ "id": "edin_kingdome",
+ "operator": "edin_fringe",
+ "operator_name": "Pleasance (KingDome, 에든버러 프린지)",
+ "loadin": {
+  "doors": [],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": "Pleasance_KingDome_Tech_Spec.pdf p1 «service elevator»·«underground load in dock and service lift» — 치수·하중 없음"
+  },
+  "stairs": true,
+  "truck": "반입 차량 높이 제한 3.6m(초과 시 길에서 하역 후 손 운반). 차량 이동은 사전 일정 필수, Pleasance 부지 주차 불가",
+  "note": "KingDome 은 1층(first floor). 정문(넓은 계단) 또는 지하 반입 도크 + 서비스 리프트로 반입. 도크 사용은 기술팀 재량",
+  "src": "Pleasance_KingDome_Tech_Spec.pdf p1 Access"
+ },
+ "power": {
+  "kw": null,
+  "note": "하우스 조명은 LED, 디밍 회로 없음. 무대 전원 16A+DMX 박스(도면). 자체 조명장비 투어 반입 불가, 세트 전기·소품은 유효 PAT 필요(£5/개 검사 가능)",
+  "src": "Pleasance_KingDome_Tech_Spec.pdf p2 · Pleasance_Edinburgh_FAQ_Technical_Guidance.pdf p3 · Ed26_King_Dome_Website_Drawing_A1.pdf «16A + DMX Stage power»"
+ },
+ "flying": {
+  "ok": false,
+  "note": "카운터웨이트·햄프 플라잉 없음. 매다는 요소는 사전 협의로 리깅 설계에 반영. 아치 트러스 그리드 높이 중앙 4.4m / 좌우 최저 2.8m",
+  "src": "Pleasance_KingDome_Tech_Spec.pdf p1 Staging·Dimensions"
+ },
+ "floor": {
+  "fix": "금지",
+  "load_kg_m2": null,
+  "surface": "검정 하드보드 무대 바닥(객석 레이크, 무대는 바닥에 평평)",
+  "src": "Pleasance_KingDome_Tech_Spec.pdf p1 «Screwing into the venue floor or walls is not permitted»"
+ },
+ "fx": {
+  "fire": "금지",
+  "haze": "협의",
+  "water": null,
+  "laser": "협의",
+  "src": "Pleasance_KingDome_Tech_Spec.pdf p3 «NO open flame allowed in any of our Dome venues», «smoke, haze, strobe, laser, pyrotechnic… must be cleared… in advance» · Pleasance_Edinburgh_FAQ_Technical_Guidance.pdf p2 «Haze is generally possible… indicate on your Technical Questionnaire»"
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": "Pleasance_KingDome_Tech_Spec.pdf p1 · Pleasance_Edinburgh_FAQ_Technical_Guidance.pdf p3: 모든 세트·소품은 자체 난연 재료 또는 UK Class 1 / Euroclass B-s1,d0 처리. 화재위험성평가(Fire Risk Assessment) 의무 제출. 유효기간 개념 없음"
+ },
+ "dressing": {
+  "rooms": 1,
+  "cap": null,
+  "note": "같은 공연장 모든 단체가 분장실 공유, 공연 40분 전~20분 후 접근. 샤워·세탁·그린룸 없음. 공유 보관공간 있음",
+  "src": "Pleasance_KingDome_Tech_Spec.pdf p1"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": "Pleasance_KingDome_Tech_Spec.pdf p1 «get in/ rehearsal time slot» 개별 배정, 공연 간 턴어라운드 평균 30분"
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "Pleasance KingDome Technical Specifications",
+   "path": "refs/Pleasance_KingDome_Tech_Spec.pdf"
+  },
+  {
+   "title": "Pleasance Edinburgh FAQ Technical Guidance",
+   "path": "refs/Pleasance_Edinburgh_FAQ_Technical_Guidance.pdf"
+  },
+  {
+   "title": "Ed26 King Dome Website Drawing A1",
+   "path": "refs/Ed26_King_Dome_Website_Drawing_A1.pdf"
+  },
+  {
+   "title": "KingDome 공연 상태 사진",
+   "path": "refs/KingDome-Showstate-1.jpg"
+  },
+  {
+   "title": "KingDome 작업등 사진 1",
+   "path": "refs/KingDome-Workers-1.jpg"
+  },
+  {
+   "title": "KingDome 작업등 사진 2",
+   "path": "refs/KingDome-Workers-2.jpg"
+  },
+  {
+   "title": "도면 미리보기",
+   "path": "refs/도면_미리보기.png"
+  }
+ ],
+ "caveats": [
+  "기술설문(TIF) 제출 마감은 날짜 고정: 5월 1일 열림~5월 31일 마감(FAQ p1) — 대관 시작일 기준 일수가 아니라 deadlines 에 넣지 않음. 6/4까지 렌털 확정 시 30%, 6/5~15 15% 할인",
+  "철수 후 세트 남기면 처분비 £500",
+  "턴어라운드 평균 30분 — 세트는 매일 해체·보관",
+  "비디오 장비 기본 제공 없음(렌털)",
+  "물·액체 사용 규정은 못 찾음(음식은 위험성평가)"
+ ]
+}

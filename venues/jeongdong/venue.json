@@ -25,7 +25,7 @@
   "proW": 14.6,
   "proH": 5.27,
   "houseW": 15.8,
-  "houseD": 14.6,
+  "houseD": 15.15,
   "ceilH": 7.5
  },
  "textures": {
@@ -44,19 +44,19 @@
   "객석바닥": {
    "set": "carpet_grey",
    "tile": 1.5,
-   "tint": "#b8b8b8",
+   "tint": "#3b2e4b",
    "seat": false
   },
   "객석단": {
    "set": "carpet_grey",
    "tile": 1.5,
-   "tint": "#b8b8b8",
+   "tint": "#3b2e4b",
    "seat": false
   },
   "벽": {
-   "set": "brick_red",
-   "tile": 1.0,
-   "tint": "#ffffff",
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#26262d",
    "seat": false
   },
   "무대벽": {
@@ -68,13 +68,13 @@
   "천장재": {
    "set": "plaster_white",
    "tile": 2.0,
-   "tint": "#c9bba8",
+   "tint": "#383d3c",
    "seat": false
   },
   "프로시니엄": {
-   "set": "curtain_velvet",
-   "tile": 1.5,
-   "tint": "#3a3a3a",
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#212a2c",
    "seat": false
   },
   "막": {
@@ -86,13 +86,13 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ffffff",
+   "tint": "#fa272d",
    "seat": true
   },
   "좌석틀": {
-   "set": "wood_plywood",
+   "set": "fabric_upholstery",
    "tile": 0.6,
-   "tint": "#ffffff",
+   "tint": "#4d1414",
    "seat": true
   },
   "난간": {

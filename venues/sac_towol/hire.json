@@ -1,0 +1,178 @@
+{
+ "id": "sac_towol",
+ "operator": "sac",
+ "operator_name": "예술의전당",
+ "loadin": {
+  "doors": [
+   {
+    "name": "토월극장 반입구",
+    "w": 4.5,
+    "h": 3.4,
+    "d": null,
+    "src": "refs/817355_Towol_Stage_Plan_2026-2.pdf"
+   }
+  ],
+  "step_m": null,
+  "elevator": {
+   "w": 2.6,
+   "h": 3.2,
+   "d": 8.4,
+   "kg": 1500,
+   "src": "refs/817355_Towol_Stage_Plan_2026-2.pdf 화물용 ELEV 내부 2.6×8.4×3.2m, 총 적재 1,500kg"
+  },
+  "stairs": null,
+  "truck": null,
+  "note": "반입구(4.5×3.4) 와 화물용 엘리베이터(내부 2.6×8.4×3.2m, 1,500kg). 우측·후무대에 사운드 도어(13.5×9 / 16×9m)",
+  "src": "refs/817355_Towol_Stage_Plan_2026-2.pdf"
+ },
+ "power": {
+  "kw": null,
+  "note": "총 공급용량 표기 없음. 디머 5kW, IP(=Remote Direct) 30A, Limit Capacity 80%",
+  "src": "refs/822922_Towol_Lightingcircuit.pdf"
+ },
+ "flying": {
+  "ok": true,
+  "note": "플라이 바 55개 각 700kg(균등분포, 1~20.5m, 최대 1.2m/s, 연속 5분 후 쿨링 10분), 전무대 싱글 포인트 호이스트 10개 각 800kg, 프로시니엄 브리지 4,000kg, 후무대 이렉팅 호이스트 10개",
+  "src": "refs/817350_towol_stage_machinery_2026-2.pdf"
+ },
+ "floor": {
+  "fix": "협의",
+  "load_kg_m2": null,
+  "surface": "주무대 리프트 4대(14×2.5m, 정하중 17.5t·동하중 8t/대), 회전무대 지름 11.46m",
+  "src": "refs/817350_towol_stage_machinery_2026-2.pdf / S1 제21조"
+ },
+ "fx": {
+  "fire": "금지",
+  "haze": null,
+  "water": null,
+  "laser": "협의",
+  "src": "S1 «발화물질은 원칙적으로 전당 내 반입을 불허», 대체효과기기 원칙 / 레이저는 사용계획서 제출. 헤이즈·물 규정은 못 찾음"
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": "S1 제27조 방염필증·시험성적서 반입 전 제출, 3년 내 재사용품은 재발급 성적서"
+ },
+ "dressing": {
+  "rooms": 14,
+  "cap": null,
+  "note": "지휘자·주연·조연·그룹 분장실 14개, 세탁실",
+  "src": "refs/official_stagedata.html (sac.or.kr operaRentalStageData)"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [
+  {
+   "k": "balance",
+   "label": "대관료 잔금 납부",
+   "days": 90,
+   "before": "hire_start",
+   "src": "S1"
+  },
+  {
+   "k": "cancel_full",
+   "label": "대관자 사정 취소 시 위약금 100% 시작(180일 이전 취소는 50%)",
+   "days": 180,
+   "before": "hire_start",
+   "src": "S1 제12조"
+  },
+  {
+   "k": "change",
+   "label": "준비·철수 대관 변경 마감(공연대관 변경은 티켓 판매 7영업일 전까지)",
+   "days": 3,
+   "before": "hire_start",
+   "src": "S1 제10조"
+  },
+  {
+   "k": "tech_docs",
+   "label": "기술협의 자료 제출(협의 7일 전)",
+   "days": 21,
+   "before": "hire_start",
+   "src": "S1 제21조 [계산] 14+7"
+  },
+  {
+   "k": "tech_meeting",
+   "label": "기술협의(스태프회의)",
+   "days": 14,
+   "before": "hire_start",
+   "src": "S1 제21조"
+  },
+  {
+   "k": "entry_list",
+   "label": "출입자 명단 제출",
+   "days": 5,
+   "before": "hire_start",
+   "src": "S1 별지 1"
+  },
+  {
+   "k": "safety_edu",
+   "label": "안전교육 수료 확인서 제출",
+   "days": 5,
+   "before": "hire_start",
+   "src": "S1 별지 1"
+  }
+ ],
+ "docs": [
+  {
+   "title": "520867_towol_stage_soundplan",
+   "path": "refs/520867_towol_stage_soundplan.pdf"
+  },
+  {
+   "title": "522386_towol_stage_soundinfra",
+   "path": "refs/522386_towol_stage_soundinfra.pdf"
+  },
+  {
+   "title": "803617_Towol_Stage_Sound_2024",
+   "path": "refs/803617_Towol_Stage_Sound_2024.pdf"
+  },
+  {
+   "title": "814591_towol_stage_equipment_2026",
+   "path": "refs/814591_towol_stage_equipment_2026.pdf"
+  },
+  {
+   "title": "814648_2. towol_stage_lighting_2026",
+   "path": "refs/814648_2. towol_stage_lighting_2026.pdf"
+  },
+  {
+   "title": "817350_towol_stage_machinery_2026-2",
+   "path": "refs/817350_towol_stage_machinery_2026-2.pdf"
+  },
+  {
+   "title": "817354_Towol_Stage_Plan_2026-2",
+   "path": "refs/817354_Towol_Stage_Plan_2026-2.zip"
+  },
+  {
+   "title": "817355_Towol_Stage_Plan_2026-2",
+   "path": "refs/817355_Towol_Stage_Plan_2026-2.pdf"
+  },
+  {
+   "title": "822922_Towol_Lightingcircuit",
+   "path": "refs/822922_Towol_Lightingcircuit.pdf"
+  },
+  {
+   "title": "official_page",
+   "path": "refs/official_page.html"
+  },
+  {
+   "title": "official_stagedata",
+   "path": "refs/official_stagedata.html"
+  },
+  {
+   "title": "오페라하우스 대관규약",
+   "url": "https://www.sac.or.kr/site/main/content/operaRentalAgreement"
+  }
+ ],
+ "caveats": [
+  "화물 엘리베이터 적재 1,500kg — 무거운 부재는 분할 반입",
+  "반입구 → 엘리베이터 → 무대 경로 순서는 도면상 추정. 도로 단차 미표기",
+  "계약금은 정기 20%·수시 30%(S1) — 기한이 대관 시작일 기준이 아니어서 deadlines 에 넣지 않음",
+  "방염: 시료 29×19cm, 3년 안의 재사용품은 재발급 성적서로 갈음(S1 제27조). 성적서 유효기간 자체는 명시 못 찾음 → valid_years null",
+  "1.5m 이상 장치에는 안전 난간 의무(S1 제25조), 고하중·건축물 이용 장치는 제작 단계에서 무대기술과 협의(S1 제21조)",
+  "LED패널 등 고용량 장비는 전력계획서 제출·분전반 사전 승인(S1 제21조)",
+  "작업 시간표를 refs 에서 못 찾음. 공연 종료는 최대 22:30 기준(S1 제3조)",
+  "S1 은 2027 규약. 2026 규약과 위약 기준일이 다르다(150→180일) — 계약 연도 규약을 확인"
+ ]
+}

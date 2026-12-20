@@ -1,0 +1,123 @@
+{
+ "id": "doosan_space111",
+ "operator": "doosan",
+ "operator_name": "두산아트센터 (두산연강재단)",
+ "loadin": {
+  "doors": [
+   {
+    "name": "반입 엘리베이터 쪽 출입구",
+    "w": 1.8,
+    "h": 2.1,
+    "d": null,
+    "src": "spec.json doors [판독] 평면도 문 기호, 높이 = 도면 «H:2100» (폭은 판독)"
+   }
+  ],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": 2.1,
+   "d": null,
+   "kg": null,
+   "src": "refs/zip/Space111_26.04.08_ver/STAGE/Space111 GROUND PLAN.pdf «LOADING · ELEV.» 옆 «(H:2100)» — 엘리베이터 내부 치수·하중 표기 없음"
+  },
+  "stairs": false,
+  "truck": null,
+  "note": "반입은 엘리베이터(LOADING ELEV.)로 객석/무대 하수 측 출입구에 닿음. 문 높이 2.1m 가 상한",
+  "src": "refs/zip/Space111_26.04.08_ver/STAGE/Space111 GROUND PLAN.pdf · DRESSING ROOM.pdf"
+ },
+ "power": {
+  "kw": null,
+  "note": "230V 단상 60Hz. 추가 전원(Legrand): 밴드룸 32A×2·16A×2, 업스테이지 우측 32A×1 (음향용 추가전원 표기, 전체 공급 용량 아님). 조명 ETC Sensor3 70모듈(140회로)+ThruPower 20(40회로)",
+  "src": "refs/zip/Space111_26.04.08_ver/SOUND & VIDEO/Space111 SOUND & VIDEO EQUIPMENT.pdf «Additional Power» · spec.json lighting"
+ },
+ "flying": {
+  "ok": false,
+  "note": "장치봉(플라이) 없음 — 고정 파이프 그리드 1m 격자, 높이 3.88~4.3m. 그리드 하중 미공개",
+  "src": "refs/zip/Space111_26.04.08_ver/LIGHING/Space111 GRID PLAN.pdf · spec.json flys"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": null,
+  "surface": "나무 마루 [사진 판독]",
+  "src": "spec.json finishes (사진)"
+ },
+ "fx": {
+  "fire": null,
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": null
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": 3,
+  "cap": null,
+  "note": "분장실 A·B·C (도면 표기만, 인원·비품 표기 없음)",
+  "src": "refs/zip/Space111_26.04.08_ver/STAGE/Space111 DRESSING ROOM.pdf"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "Space111 기술자료 묶음(26.04.08)",
+   "path": "refs/Space111_26.04.08_ver.zip"
+  },
+  {
+   "title": "DRESSING ROOM",
+   "path": "refs/zip/Space111_26.04.08_ver/STAGE/Space111 DRESSING ROOM.pdf"
+  },
+  {
+   "title": "GROUND PLAN",
+   "path": "refs/zip/Space111_26.04.08_ver/STAGE/Space111 GROUND PLAN.pdf"
+  },
+  {
+   "title": "SECTION FRONT",
+   "path": "refs/zip/Space111_26.04.08_ver/STAGE/Space111 SECTION FRONT.pdf"
+  },
+  {
+   "title": "SECTION SIDE",
+   "path": "refs/zip/Space111_26.04.08_ver/STAGE/Space111 SECTION SIDE.pdf"
+  },
+  {
+   "title": "STAGE EQUIPMENT",
+   "path": "refs/zip/Space111_26.04.08_ver/STAGE/Space111 STAGE EQUIPMENT.pdf"
+  },
+  {
+   "title": "GRID PLAN",
+   "path": "refs/zip/Space111_26.04.08_ver/LIGHING/Space111 GRID PLAN.pdf"
+  },
+  {
+   "title": "LIGHTING CIRCUIT LIST",
+   "path": "refs/zip/Space111_26.04.08_ver/LIGHING/Space111 LIGHTING CIRCUIT LIST 250612.pdf"
+  },
+  {
+   "title": "LIGHTING CIRCUIT PLAN",
+   "path": "refs/zip/Space111_26.04.08_ver/LIGHING/Space111 LIGHTING CIRCUIT PLAN.pdf"
+  },
+  {
+   "title": "LIGHTING EQUIPMENT",
+   "path": "refs/zip/Space111_26.04.08_ver/LIGHING/Space111 LIGHTING EQUIPMENT 251218.pdf"
+  },
+  {
+   "title": "SOUND & VIDEO EQUIPMENT",
+   "path": "refs/zip/Space111_26.04.08_ver/SOUND & VIDEO/Space111 SOUND & VIDEO EQUIPMENT.pdf"
+  },
+  {
+   "title": "SOUND PLAN",
+   "path": "refs/zip/Space111_26.04.08_ver/SOUND & VIDEO/Space111 SOUND PLAN.pdf"
+  }
+ ],
+ "caveats": [
+  "반입 엘리베이터 내부 치수·적재하중 확인 필요 — 높이 2.1m 외 모름",
+  "실내 기둥 2개(840×840) 가 무대/객석 경계 근처에 있음",
+  "전체 전기 용량·그리드 하중·화기/연기/물 규정·방염·작업시간·대관 기한 못 찾음"
+ ]
+}

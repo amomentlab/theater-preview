@@ -1,0 +1,105 @@
+{
+ "id": "lg_uplus",
+ "operator": "lg",
+ "operator_name": "LG아트센터 서울 (LG연암문화재단)",
+ "loadin": {
+  "doors": [
+   {
+    "name": "반입 동선 진입로 이중문",
+    "w": 3.7,
+    "h": 3.6,
+    "d": null,
+    "src": "BB무대기술자료.pdf p3 «3.6(h) x 3.7(w)»"
+   },
+   {
+    "name": "반입 복도",
+    "w": 3.9,
+    "h": 3.6,
+    "d": 23.4,
+    "src": "BB무대기술자료.pdf p3 «복도 거리 23.4m · 높이 3.6m · 폭 3.9m»"
+   },
+   {
+    "name": "스테이지 도크 개구부",
+    "w": 4.0,
+    "h": 4.0,
+    "d": null,
+    "src": "BB무대기술자료.pdf p5 «4m(h) x 4m(w)»"
+   }
+  ],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": false,
+  "truck": "컨테이너 2대 동시 반입 가능. 옥외주차장 진입 후 우측 경사로 아래",
+  "note": "옥외주차장 → 우측 경사로 아래(1층 무대와 같은 레벨) → 이중문 3.7×3.6 → 복도 23.4m → 스테이지 도크 4×4",
+  "src": "BB무대기술자료.pdf p3·p5"
+ },
+ "power": {
+  "kw": null,
+  "note": "표기 없음(«조명 자료 참조», 조명 자료는 refs 에 없음)",
+  "src": null
+ },
+ "flying": {
+  "ok": true,
+  "note": "전동 배튼 17개(0.46m 간격, 14.5m, SWL 500kg, 최고 8.7m), 텐션와이어 그리드 7.6m(250kg/㎡, 전체 550kg), 런웨이 체인 호이스트 12개(1,250kg)",
+  "src": "BB무대기술자료.pdf p5·p6"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": 765,
+  "surface": "단풍나무 플로링, 무광 흑색 페인트",
+  "src": "BB무대기술자료.pdf p4 «분포 하중 7.5kN/㎡» → 765kg/㎡ 환산"
+ },
+ "fx": {
+  "fire": null,
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": null
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": null,
+  "cap": null,
+  "note": "컴퍼니 오피스 겸 세탁실만 표기. 분장실 수 없음",
+  "src": "BB무대기술자료.pdf p10"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "U+스테이지 무대기술자료(2022.06.15)",
+   "path": "refs/BB무대기술자료.pdf"
+  },
+  {
+   "title": "U+스테이지 전체평면도",
+   "path": "refs/01.유플러스스테이지_전체평면도.pdf"
+  },
+  {
+   "title": "U+스테이지 전체평면도(BB)",
+   "path": "refs/BB 전체평면도.pdf"
+  },
+  {
+   "title": "U+스테이지 전체측면도",
+   "path": "refs/02.유플러스스테이지_전체측면도.pdf"
+  }
+ ],
+ "caveats": [
+  "전기 용량·조명 자료 없음",
+  "화기·연기·물·방염·작업시간·대관 기한 규정을 받은 자료에서 못 찾음",
+  "분장실 수·수용인원 없음"
+ ]
+}

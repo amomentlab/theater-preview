@@ -42,21 +42,21 @@
    "seat": false
   },
   "객석바닥": {
-   "set": "carpet_grey",
-   "tile": 1.5,
-   "tint": "#b8b8b8",
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ffd988",
    "seat": false
   },
   "객석단": {
-   "set": "carpet_grey",
-   "tile": 1.5,
-   "tint": "#b8b8b8",
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ffd988",
    "seat": false
   },
   "벽": {
-   "set": "brick_red",
+   "set": "wood_plywood",
    "tile": 1.0,
-   "tint": "#ffffff",
+   "tint": "#e0802f",
    "seat": false
   },
   "무대벽": {
@@ -66,15 +66,15 @@
    "seat": false
   },
   "천장재": {
-   "set": "plaster_white",
-   "tile": 2.0,
-   "tint": "#c9bba8",
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#e08b3c",
    "seat": false
   },
   "프로시니엄": {
-   "set": "curtain_velvet",
-   "tile": 1.5,
-   "tint": "#3a3a3a",
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#826e65",
    "seat": false
   },
   "막": {
@@ -86,13 +86,13 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ffffff",
+   "tint": "#a14624",
    "seat": true
   },
   "좌석틀": {
    "set": "wood_plywood",
    "tile": 0.6,
-   "tint": "#ffffff",
+   "tint": "#8d521b",
    "seat": true
   },
   "난간": {
@@ -107,7 +107,7 @@
  "grid_h": 8.85,
  "hang_h": 6.2,
  "assumed_keys": [],
- "assumption_count": 28,
+ "assumption_count": 4,
  "sources": [],
  "build_log": [
   "좌석 생성 231석 (spec seats_total=231)",

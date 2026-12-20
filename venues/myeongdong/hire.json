@@ -1,0 +1,127 @@
+{
+ "id": "myeongdong",
+ "operator": "other",
+ "operator_name": "국립극단 (명동예술극장)",
+ "loadin": {
+  "doors": [
+   {
+    "name": "반입구 문",
+    "w": 2.28,
+    "h": 2.34,
+    "d": null,
+    "src": "md_tech_20260811.pdf p28 «반입구 문 크기 2,280(width)*2,340(height)»"
+   },
+   {
+    "name": "반입 엘리베이터 문",
+    "w": 2.7,
+    "h": 2.31,
+    "d": null,
+    "src": "md_tech_20260811.pdf p28 «반입 엘리베이터 문 크기 2,700(width)*2,310(height)»"
+   }
+  ],
+  "step_m": 0.925,
+  "elevator": {
+   "w": 2.7,
+   "h": 2.31,
+   "d": null,
+   "kg": null,
+   "src": "md_tech_20260811.pdf p28 — 문 크기만, 내부 깊이·적재하중 없음"
+  },
+  "stairs": false,
+  "truck": "반입구는 주차장 안: 주차장 상한고 3.269m, 폭 4.765m — 이보다 높은 트럭은 진입 불가",
+  "note": "주차장(상한고 3.27m) → 반입구(지면에서 0.925m, 문 2.28×2.34) → 반입 엘리베이터(문 2.70×2.31) → 무대",
+  "src": "md_tech_20260811.pdf p28 장치 반입구(Loading Dock)"
+ },
+ "power": {
+  "kw": null,
+  "note": "조명 전원: 국문 «1250Kw» / 영문 «230 V 3-phase 4-wire 1,250 A» — 단위가 다름. 조명 전용(무대기계·음향과 분리). 외부 장비용 공급 용량 표기 없음",
+  "src": "md_tech_20260811.pdf p6 · md_tech_20260831_en.pdf p6"
+ },
+ "flying": {
+  "ok": true,
+  "note": "상부 42조(Fly Bar 30·Electric Bar 6 등), 봉간 0.22m, 장치 상한 16.0m·하한 1.2m, 그리드 하면 17.252m. 배튼 하중 표기 없음. 메인 리프트 ±4m",
+  "src": "md_tech_20260811.pdf p5·p28·p29"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": null,
+  "surface": "트랩테이블 시스템(무대 하부)",
+  "src": "md_tech_20260811.pdf p5"
+ },
+ "fx": {
+  "fire": null,
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": null
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": 6,
+  "cap": null,
+  "note": "1F 분장실 1~4, 2F 분장실 5~6 (국문). 개인분장실 7.77×2.23m, 단체분장실 9.28×5.78m, 의상실 4.25×3.6m, 재봉틀 2·세탁기·건조기",
+  "src": "md_tech_20260811.pdf p3·p9·p12"
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "명동예술극장 무대기술자료집(2026.08.11)",
+   "path": "refs/md_tech_20260811.pdf"
+  },
+  {
+   "title": "Myeongdong Theater Technical Specification(2026.08.31, EN)",
+   "path": "refs/md_tech_20260831_en.pdf"
+  },
+  {
+   "title": "무대 평면도(210218)",
+   "path": "refs/Stage_MD_210218.pdf"
+  },
+  {
+   "title": "무대 단면도(210218)",
+   "path": "refs/mdsection_update_210218.pdf"
+  },
+  {
+   "title": "조명기술자료 묶음(26.08)",
+   "path": "refs/md_light_2608.zip"
+  },
+  {
+   "title": "F.O.H 조명배치도 26년 8월",
+   "path": "refs/light/26 명동예술극장 조명기술자료 08.01/2. 명동예술극장 F.O.H 조명배치도 26년 8월 현재.pdf"
+  },
+  {
+   "title": "Catwalk 조명배치도 26년 8월",
+   "path": "refs/light/26 명동예술극장 조명기술자료 08.01/3. 명동예술극장 Catwalk 조명배치도 26년 8월 현재.pdf"
+  },
+  {
+   "title": "조명·DMX 회로 배치도 26년 8월",
+   "path": "refs/light/26 명동예술극장 조명기술자료 08.01/4. 명동예술극장 조명 회로, DMX 회로 배치도 26년 8월 현재.pdf"
+  },
+  {
+   "title": "객석등 배치도 26년 8월",
+   "path": "refs/light/26 명동예술극장 조명기술자료 08.01/5. 명동예술극장 객석등 배치도 26년 8월 현재.pdf"
+  },
+  {
+   "title": "공식 시설 페이지(저장본)",
+   "path": "refs/official_facilities.html"
+  },
+  {
+   "title": "공식 좌석 페이지(저장본)",
+   "path": "refs/official_seat.html"
+  }
+ ],
+ "caveats": [
+  "조명 전원: 국문 1250kW / 영문 1,250A — 확인 필요",
+  "분장실 수: 국문 2F «5~6» / 영문 2F «Dressing Room 5» — 6실로 적음",
+  "반입 트럭 높이는 주차장 상한고 3.269m 로 막힘",
+  "배튼 하중·화기·연기·물·방염·작업시간·대관 기한 못 찾음"
+ ]
+}

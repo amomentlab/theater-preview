@@ -36,15 +36,15 @@
    "seat": false
   },
   "객석바닥": {
-   "set": "stage_floor_black",
-   "tile": 1.2,
-   "tint": "#ffffff",
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#d2ae7c",
    "seat": false
   },
   "객석단": {
    "set": "carpet_grey",
    "tile": 1.5,
-   "tint": "#5a5a5a",
+   "tint": "#3a3a40",
    "seat": false
   },
   "벽": {
@@ -60,21 +60,21 @@
    "seat": false
   },
   "천장재": {
-   "set": "concrete_dark",
-   "tile": 2.0,
-   "tint": "#3a3a3a",
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#262629",
    "seat": false
   },
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ab3a60",
+   "tint": "#9b3151",
    "seat": true
   },
   "좌석틀": {
    "set": "fabric_upholstery",
-   "tile": 0.4,
-   "tint": "#ab3a60",
+   "tile": 0.6,
+   "tint": "#853548",
    "seat": true
   },
   "추가_옆방_하수_옛조정실": {

@@ -1,0 +1,137 @@
+{
+ "id": "sejong_m",
+ "operator": "sejong",
+ "operator_name": "세종문화회관",
+ "loadin": {
+  "doors": [
+   {
+    "name": "반입 E/L 외부 입구",
+    "w": 2.9,
+    "h": 2.8,
+    "d": 4.6,
+    "src": "refs/11_4. 세종문화회관 M Theater 반입구 정보(Loading Dock).pdf"
+   }
+  ],
+  "step_m": null,
+  "elevator": {
+   "w": 2.9,
+   "h": 2.8,
+   "d": 4.6,
+   "kg": 5000,
+   "src": "refs/02_1. 세종문화회관 M Theater 무대종합정보(Stage information)(2025.12).pdf p.2 반입리프트 2,900×4,600×2,800, 5ton"
+  },
+  "stairs": false,
+  "truck": "세종대로23길 15 쪽 반입. 차량 크기 미표기",
+  "note": "외부 반입 E/L(2.9×2.8×4.6m, 5t) → 무대 후면. 오케스트라 피트 반입은 E/L 앞 하차 후 중앙계단(W2.05×H2.09), 극장감독 문의",
+  "src": "refs/02_1. 세종문화회관 M Theater 무대종합정보(Stage information)(2025.12).pdf p.2 / refs/11_4. 세종문화회관 M Theater 반입구 정보(Loading Dock).pdf"
+ },
+ "power": {
+  "kw": null,
+  "note": "전력 60A 380V 3상4선 무대 좌측, FOH 50A 220V. 보조전원(Road Company Switch) 무대 좌·우 각 4개 5kW C형. [계산] 60A×380V×√3 ≈ 39.5kVA",
+  "src": "refs/02_1. 세종문화회관 M Theater 무대종합정보(Stage information)(2025.12).pdf p.7·9"
+ },
+ "flying": {
+  "ok": true,
+  "note": "장치봉 400kg(일부 500kg 단 파이프 2), 30~40m/min, 그리드 하면 20.73m, 장치봉 상한 17.2m, Apron 트러스 400kg",
+  "src": "refs/02_1. 세종문화회관 M Theater 무대종합정보(Stage information)(2025.12).pdf p.2~3"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": null,
+  "surface": "옐로우시다 목재 63mm, 검정색",
+  "src": "refs/02_1. 세종문화회관 M Theater 무대종합정보(Stage information)(2025.12).pdf p.4"
+ },
+ "fx": {
+  "fire": null,
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": null
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": 4,
+  "cap": 15,
+  "note": "101~104 후무대 1층(3·2·4·6명), 샤워·화장실",
+  "src": "refs/02_1. 세종문화회관 M Theater 무대종합정보(Stage information)(2025.12).pdf p.1 / refs/09_2. 세종문화회관 M Theater 분장실 도면(Dressing Room).pdf"
+ },
+ "workhours": {
+  "start": "09:00",
+  "end": "22:00",
+  "breaks": [
+   "12:00-13:00",
+   "17:00-18:00"
+  ],
+  "src": "refs/02_1. 세종문화회관 M Theater 무대종합정보(Stage information)(2025.12).pdf p.1"
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "01_1. 세종문화회관 M Theater 평면도 (Ground Plan)",
+   "path": "refs/01_1. 세종문화회관 M Theater 평면도 (Ground Plan).pdf"
+  },
+  {
+   "title": "02_1. 세종문화회관 M Theater 무대종합정보(Stage information)(2025.12)",
+   "path": "refs/02_1. 세종문화회관 M Theater 무대종합정보(Stage information)(2025.12).pdf"
+  },
+  {
+   "title": "02_2. 세종문화회관 M Theater 단면도(Section Side)",
+   "path": "refs/02_2. 세종문화회관 M Theater 단면도(Section Side).pdf"
+  },
+  {
+   "title": "03_1. 세종문화회관 M Theater 조명 도면 (Lighting Plan)",
+   "path": "refs/03_1. 세종문화회관 M Theater 조명 도면 (Lighting Plan).pdf"
+  },
+  {
+   "title": "04_2. 세종문화회관 M Theater 조명 채널 (Lighting Channel)",
+   "path": "refs/04_2. 세종문화회관 M Theater 조명 채널 (Lighting Channel).pdf"
+  },
+  {
+   "title": "05_세종문화회관 M Theater 스피커 배치도(Sound Plan)",
+   "path": "refs/05_세종문화회관 M Theater 스피커 배치도(Sound Plan).pdf"
+  },
+  {
+   "title": "06_세종문화회관 M Theater 프로젝터 배치도(Projection Plan)",
+   "path": "refs/06_세종문화회관 M Theater 프로젝터 배치도(Projection Plan).pdf"
+  },
+  {
+   "title": "07_5. All CAD Files",
+   "path": "refs/07_5. All CAD Files.zip"
+  },
+  {
+   "title": "09_2. 세종문화회관 M Theater 분장실 도면(Dressing Room)",
+   "path": "refs/09_2. 세종문화회관 M Theater 분장실 도면(Dressing Room).pdf"
+  },
+  {
+   "title": "10_3. 세종문화회관 M Theater 좌석배치도(Seat Plan)",
+   "path": "refs/10_3. 세종문화회관 M Theater 좌석배치도(Seat Plan).pdf"
+  },
+  {
+   "title": "11_4. 세종문화회관 M Theater 반입구 정보(Loading Dock)",
+   "path": "refs/11_4. 세종문화회관 M Theater 반입구 정보(Loading Dock).pdf"
+  },
+  {
+   "title": "12_5. 세종문화회관 M Theater 부속시설도면(VIP Room)",
+   "path": "refs/12_5. 세종문화회관 M Theater 부속시설도면(VIP Room).pdf"
+  },
+  {
+   "title": "official_seat",
+   "path": "refs/official_seat.html"
+  },
+  {
+   "title": "official_space",
+   "path": "refs/official_space.html"
+  },
+  {
+   "title": "official_tech",
+   "path": "refs/official_tech.html"
+  }
+ ],
+ "caveats": [
+  "세종문화회관 대관 규정(잔금·변경·위약·방염 유효기간·화기)을 refs 에서 못 찾음 → deadlines·fx 비움. 세종문화회관 대관 안내 확인 필요",
+  "반입 E/L 높이 2.8m — 그보다 높은 부재는 분할"
+ ]
+}

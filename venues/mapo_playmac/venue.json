@@ -1,0 +1,214 @@
+{
+ "id": "mapo_playmac",
+ "name": "마포아트센터 플레이맥 (Mapo Arts Center PlayMac)",
+ "glb": "venues/mapo_playmac/mapo_playmac.glb",
+ "kind": "blackbox",
+ "seats_spec": 201,
+ "seats_built": 197,
+ "fixtures_built": 0,
+ "info": "마포아트센터 플레이맥 (Mapo Arts Center PlayMac) — 조사(spec.json) 기반 자동 생성. 좌석 197석. ⚠️ 실측 아님. ⚠️ 공식 201석 vs 도면 197(휠체어 3 포함, −2.0%). 그리드 높이 자료 충돌(4.6 vs 4.3, 측면도 5.22−0.6=4.62 채택). 마감색은 사진 판독",
+ "light_note": "조명: 보유 42대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 5.22,
+ "screen": [
+  0,
+  2.2,
+  -2.505
+ ],
+ "dims": {
+  "name": "마포아트센터 플레이맥 (Mapo Arts Center PlayMac)",
+  "stageW": 10.0,
+  "stageD": 5.01,
+  "stageH": 0.6,
+  "apronD": 0.0,
+  "proW": 10.0,
+  "proH": 6.14,
+  "houseW": 10.0,
+  "houseD": 14.18,
+  "ceilH": 6.14
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#d25868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#d25868",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#b78863",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#131518",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e45f42",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#6e3b29",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 42,
+ "fit_depth": null,
+ "grid_h": 5.22,
+ "hang_h": 5.22,
+ "assumed_keys": [],
+ "assumption_count": 4,
+ "sources": [
+  "https://www.mfac.or.kr/rental/rental_info.jsp",
+  "https://www.mfac.or.kr/common/bulletin_info_download.jsp?path2=mainImg&sf=file_info_2_20230203143056.pdf&cf=종합도면.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 197석 (spec seats_total=201)",
+  "라인셋 0개 (배튼 높이 [가정] 8.8m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 42"
+ ],
+ "rig": [
+  {
+   "name": "No1 fly duct",
+   "kind": "light",
+   "z": -0.02,
+   "y": 5.22,
+   "x0": -3.5,
+   "x1": 3.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No2 fly duct",
+   "kind": "light",
+   "z": -1.8,
+   "y": 5.22,
+   "x0": -3.5,
+   "x1": 3.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No3 fly duct",
+   "kind": "light",
+   "z": -3.35,
+   "y": 5.22,
+   "x0": -3.5,
+   "x1": 3.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "ceiling.1",
+   "kind": "light",
+   "z": 1.89,
+   "y": 5.22,
+   "x0": -4.6,
+   "x1": 4.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "ceiling.2",
+   "kind": "light",
+   "z": 3.39,
+   "y": 5.22,
+   "x0": -4.6,
+   "x1": 4.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -5.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four HPL 750W 25-50°",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four PARNel HPL 750W",
+   "c": 15,
+   "k": "par"
+  },
+  {
+   "t": "PAR64 CP62",
+   "c": 10,
+   "k": "par"
+  },
+  {
+   "t": "PAR46 28V (set)",
+   "c": 1,
+   "k": "par"
+  },
+  {
+   "t": "Rush PAR2 120W LED (제조사 표기 없음)",
+   "c": 4,
+   "k": "par"
+  },
+  {
+   "t": "SPARX 7 (JB) LED 무빙",
+   "c": 4,
+   "k": "par"
+  },
+  {
+   "t": "ETC ION 1000 콘솔",
+   "c": 1,
+   "k": ""
+  },
+  {
+   "t": "ETC Sensor+ HD25 디머",
+   "c": 66,
+   "k": ""
+  }
+ ]
+}

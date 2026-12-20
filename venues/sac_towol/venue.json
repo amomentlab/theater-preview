@@ -72,9 +72,9 @@
    "seat": false
   },
   "프로시니엄": {
-   "set": "curtain_velvet",
-   "tile": 1.5,
-   "tint": "#3a3a3a",
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#131312",
    "seat": false
   },
   "막": {
@@ -86,13 +86,13 @@
   "좌석천": {
    "set": "fabric_upholstery",
    "tile": 0.4,
-   "tint": "#ff8872",
+   "tint": "#ffac79",
    "seat": true
   },
   "좌석틀": {
    "set": "wood_plywood",
    "tile": 0.6,
-   "tint": "#ffffff",
+   "tint": "#be610d",
    "seat": true
   },
   "난간": {

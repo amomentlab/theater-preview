@@ -1,0 +1,100 @@
+{
+ "id": "sejong_grand",
+ "operator": "sejong",
+ "operator_name": "세종문화회관",
+ "loadin": {
+  "doors": [
+   {
+    "name": "반입문(이중 셔터)",
+    "w": 3.0,
+    "h": 5.0,
+    "d": null,
+    "src": "refs/sejong_grand_stageinfo.pdf p.2"
+   },
+   {
+    "name": "반입장→무대 최소 통로",
+    "w": 3.0,
+    "h": 5.0,
+    "d": null,
+    "src": "refs/sejong_grand_stageinfo.pdf p.2"
+   }
+  ],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": false,
+  "truck": "40피트 컨테이너·10톤 이상 트럭 가능. 새문안로길 우측 청사와 세종 사잇길 우측 셔터문. 물막이 둔덕 있음",
+  "note": "외부 → 반입문(무대 좌측 SL) → 반입장(W5.17×H7.26) → 무대. 대차 9대(덧마루 활용)",
+  "src": "refs/sejong_grand_stageinfo.pdf p.2"
+ },
+ "power": {
+  "kw": 120,
+  "note": "보조전원 공급시설(Road Company Switch) 후무대 1개 120kW·터미널 연결·무대까지 40m. 전력 125A 380V 3상4선 무대 상·하수 각 1, FOH 30A 220V UPS",
+  "src": "refs/sejong_grand_stageinfo.pdf p.11·14"
+ },
+ "flying": {
+  "ok": true,
+  "note": "장치봉 고정 400~500kg / 전환 300~400kg(일부 전환불가·세트 사용불가), 조명브리지 600~800kg, 그리드 하면 39.1m, 장치봉 상한 32.0m",
+  "src": "refs/sejong_grand_stageinfo.pdf p.3~6"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": null,
+  "surface": "옐로우시다(캐나다산) 목재 68mm(35+15+3+15), 나무색. 회전무대 17m 분포하중 6,000kg, 승강무대 2,000kg",
+  "src": "refs/sejong_grand_stageinfo.pdf p.6·8"
+ },
+ "fx": {
+  "fire": null,
+  "haze": null,
+  "water": null,
+  "laser": null,
+  "src": null
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": 15,
+  "cap": 107,
+  "note": "101~104 무대 우측 1인실, 105~110 후무대 B1(4·14명), 111~115 객석 지하(9·16명). 별도 출연자 대기실 8명",
+  "src": "refs/sejong_grand_stageinfo.pdf p.2 [계산] 정원 합"
+ },
+ "workhours": {
+  "start": "09:00",
+  "end": "22:00",
+  "breaks": [
+   "12:00-13:00",
+   "17:00-18:00"
+  ],
+  "src": "refs/sejong_grand_stageinfo.pdf p.1"
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "official_seat",
+   "path": "refs/official_seat.html"
+  },
+  {
+   "title": "sejong_grand_plan",
+   "path": "refs/sejong_grand_plan.pdf"
+  },
+  {
+   "title": "sejong_grand_section",
+   "path": "refs/sejong_grand_section.pdf"
+  },
+  {
+   "title": "sejong_grand_stageinfo",
+   "path": "refs/sejong_grand_stageinfo.pdf"
+  }
+ ],
+ "caveats": [
+  "세종문화회관 대관 규정(잔금·변경·위약·방염 유효기간·화기)을 refs 에서 못 찾음 → deadlines·fx 비움. 세종문화회관 대관 안내 확인 필요",
+  "반입단 높이·단차 미표기(«-»)"
+ ]
+}

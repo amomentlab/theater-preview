@@ -1,0 +1,120 @@
+{
+ "id": "donhwamun",
+ "operator": "other",
+ "operator_name": "서울돈화문국악당 (서울남산국악당과 공동 운영, sgtt.kr)",
+ "loadin": {
+  "doors": [],
+  "step_m": null,
+  "elevator": {
+   "w": null,
+   "h": null,
+   "d": null,
+   "kg": null,
+   "src": null
+  },
+  "stairs": null,
+  "truck": null,
+  "note": "반입구·경로 자료 없음. 한옥 건물, 무대 옆문 높이 2.3m 는 [가정](조사.md)",
+  "src": "조사.md «무대 옆문 높이 2.3m [가정]»"
+ },
+ "power": {
+  "kw": null,
+  "note": "디머 ADB MIKAPACK 30 12CH/3kW ×3. 외부 장비용 공급 용량 표기 없음",
+  "src": "무대기술자료_unzip/서울돈화문국악당_무대장비 리스트 20261027.pdf p2"
+ },
+ "flying": {
+  "ok": false,
+  "note": "조명 배튼(Apron·Ceiling·Suspension·Upper Horizontal)만 회로도에 있음. 장치봉 하중·오르내림 범위는 공식 자료에 없음. 걸이 높이 약 4.7m [판독 ±0.4]",
+  "src": "무대기술자료_unzip/서울돈화문국악당_공연장조명회로도 20260507.pdf · 조사.md"
+ },
+ "floor": {
+  "fix": null,
+  "load_kg_m2": null,
+  "surface": null,
+  "src": null
+ },
+ "fx": {
+  "fire": null,
+  "haze": "협의",
+  "water": null,
+  "laser": null,
+  "src": "돈화문_부대설비내역서 «포그머신+포그액 1일 10,000원» 대여 품목 · 장비목록 HAZER Z-350 1대 — 사용 규정 자체는 못 찾음"
+ },
+ "flameproof": {
+  "valid_years": null,
+  "src": null
+ },
+ "dressing": {
+  "rooms": null,
+  "cap": null,
+  "note": "표기 없음",
+  "src": null
+ },
+ "workhours": {
+  "start": null,
+  "end": null,
+  "breaks": [],
+  "src": null
+ },
+ "deadlines": [],
+ "docs": [
+  {
+   "title": "무대·조명·음향 장비 리스트(2026-08-27)",
+   "path": "refs/무대기술자료_unzip/서울돈화문국악당_무대장비 리스트 20261027.pdf"
+  },
+  {
+   "title": "공연장 조명회로도(2026-05-07)",
+   "path": "refs/무대기술자료_unzip/서울돈화문국악당_공연장조명회로도 20260507.pdf"
+  },
+  {
+   "title": "평면도",
+   "path": "refs/무대기술자료_unzip/서울돈화문국악당_평면도.pdf"
+  },
+  {
+   "title": "무대기술자료 묶음",
+   "path": "refs/돈화문_무대기술자료.zip"
+  },
+  {
+   "title": "부대설비 사용 신청서(서식 제6호, 사용료)",
+   "path": "refs/돈화문_부대설비내역서.hwp"
+  },
+  {
+   "title": "부대설비 사용 신청서(텍스트)",
+   "path": "refs/돈화문_부대설비내역서.txt"
+  },
+  {
+   "title": "좌석배치도",
+   "path": "refs/돈화문_좌석배치도.xlsx"
+  },
+  {
+   "title": "공식 페이지(저장본)",
+   "path": "refs/official_page.html"
+  },
+  {
+   "title": "공식 이미지 1",
+   "path": "refs/jpg_686573a55f175.jpg"
+  },
+  {
+   "title": "공식 이미지 2",
+   "path": "refs/jpg_686573ab4efdc.jpg"
+  },
+  {
+   "title": "공식 이미지 3",
+   "path": "refs/jpg_690b0b2d2d2d6.jpg"
+  },
+  {
+   "title": "공식 이미지 4",
+   "path": "refs/jpg_690b19f0d0752.jpg"
+  },
+  {
+   "title": "공식 이미지 5",
+   "path": "refs/jpg_690b1a05718f2.jpg"
+  }
+ ],
+ "caveats": [
+  "반입구·분장실·전기 용량·단면도 자료 없음",
+  "덧마루 보유 없음(장비목록)",
+  "부대설비 유료: 프로젝터 6500안시 80,000원/일, 무빙 40,000원/대·일, 무선마이크 20,000원/CH·일 (VAT포함)",
+  "화기·물·방염·작업시간·대관 기한 못 찾음"
+ ]
+}
