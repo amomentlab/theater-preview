@@ -1,0 +1,396 @@
+{
+ "id": "bucheon_ojeong",
+ "name": "부천 오정아트홀 (Ojeong Art Hall)",
+ "glb": "venues/bucheon_ojeong/bucheon_ojeong.glb",
+ "region": "경기 부천시",
+ "kind": "proscenium",
+ "seats_spec": 404,
+ "seats_built": 398,
+ "fixtures_built": 0,
+ "info": "부천 오정아트홀 (Ojeong Art Hall) — 조사(spec.json) 기반 자동 생성. 좌석 398석. ⚠️ 실측 아님. ⚠️ 도면은 2002 신축 설계판(2015 객석 개보수 전). 좌석배치도가 없어 1층 열당 좌석·통로는 가정, 프로시니엄 높이는 «86000» 오타 추정. 마감색 가정",
+ "light_note": "조명: 보유 136대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.8,
+ "screen": [
+  0,
+  2.35,
+  -5.0
+ ],
+ "dims": {
+  "name": "부천 오정아트홀 (Ojeong Art Hall)",
+  "stageW": 18.4,
+  "stageD": 10.0,
+  "stageH": 0.75,
+  "apronD": 0.9,
+  "proW": 14.0,
+  "proH": 8.6,
+  "houseW": 18.6,
+  "houseD": 16.6,
+  "ceilH": 10.4
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3230",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#d8cfbd",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "레그막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 136,
+ "fit_depth": null,
+ "grid_h": 11.35,
+ "hang_h": 11.25,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 11,
+ "sources": [
+  "극장기술정보_오정아트홀_2026.5.12.pdf (2026.5.12)",
+  "2. 오정아트홀 평면도.pdf (무대장치 천정평면 배치도 E-105, 2002.12, 1/100, 벡터 — 격자 6,000 으로 축척 20.17px/m@150dpi)",
+  "3. 오정아트홀 단면도.pdf (무대장치 단면 배치도 E-103, 1/100, 같은 축척)"
+ ],
+ "build_log": [
+  "좌석 생성 398석 (spec seats_total=404)",
+  "라인셋 15개 (배튼 높이 [가정] 10.55m)",
+  "[가정] 3 NO.1 BORDER LIGHT 높이 없음 → 10.55m",
+  "[가정] 4 NO.1 SUS 높이 없음 → 10.55m",
+  "[가정] 6 NO.2 BORDER LIGHT 높이 없음 → 10.55m",
+  "[가정] 7 NO.2 SUS 높이 없음 → 10.55m",
+  "[가정] 10 NO.3 SUS 높이 없음 → 10.55m",
+  "[가정] 11 UPPER LIGHT 높이 없음 → 10.55m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 136"
+ ],
+ "rig": [
+  {
+   "name": "3 NO.1 BORDER LIGHT",
+   "kind": "light",
+   "z": -1.79,
+   "y": 10.55,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "4 NO.1 SUS",
+   "kind": "light",
+   "z": -2.24,
+   "y": 10.55,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "6 NO.2 BORDER LIGHT",
+   "kind": "light",
+   "z": -3.7,
+   "y": 10.55,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "7 NO.2 SUS",
+   "kind": "light",
+   "z": -4.12,
+   "y": 10.55,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "10 NO.3 SUS",
+   "kind": "light",
+   "z": -6.04,
+   "y": 10.55,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "11 UPPER LIGHT",
+   "kind": "light",
+   "z": -6.59,
+   "y": 10.55,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "16 CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": 6.0,
+   "y": 12.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1 PLACARD BATTEN",
+   "kind": "fly",
+   "z": -0.82,
+   "y": 10.55,
+   "x0": -7.4,
+   "x1": 7.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "2 CONTOUR CURTAIN",
+   "kind": "fly",
+   "z": -1.29,
+   "y": 10.55,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "5 NO.1 SIDE CURTAIN",
+   "kind": "fly",
+   "z": -2.89,
+   "y": 10.55,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "8 SET BATTEN",
+   "kind": "fly",
+   "z": -4.61,
+   "y": 10.55,
+   "x0": -7.4,
+   "x1": 7.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "9 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -4.96,
+   "y": 10.55,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "12 NO.2 SIDE CURTAIN",
+   "kind": "fly",
+   "z": -7.03,
+   "y": 10.55,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "13 FLAG BATTEN",
+   "kind": "fly",
+   "z": -7.49,
+   "y": 10.55,
+   "x0": -7.4,
+   "x1": 7.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "14 HEAD CURTAIN",
+   "kind": "fly",
+   "z": -7.99,
+   "y": 10.55,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "15 SCREEN COVER CURTAIN",
+   "kind": "fly",
+   "z": -8.25,
+   "y": 10.55,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 2.2,
+   "src": "(18.4 − 14.0) ÷ 2 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 2.2,
+   "src": "(18.4 − 14.0) ÷ 2 [계산]",
+   "assumed": false
+  },
+  "legs": {
+   "w": 2.5,
+   "h": 10.5,
+   "pairs": 2,
+   "src": "2. 오정아트홀 평면도.pdf (무대장치 천정평면 배치도 E-105, 2002.12, 1/100, 벡터 — 격자 6,000 으로 축척 20.17px/m@150dpi) 표 5·12 «SIDE CURTAIN 2,500W×10,500H 2 SET» (기술정보 p3 은 5,000×9,000 4)",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "덧마루 300×1800 20 · 900×1800 30, 받침통 300×450 70, 댄스플로어 6롤 — 극장기술정보_오정아트홀_2026.5.12.pdf p3",
+  "stock_legs": "머리막 14,000×400 2 · 다리막 500×9,000·8,000×9,000 (자주색 벨벳) — 극장기술정보_오정아트홀_2026.5.12.pdf p2"
+ },
+ "lights": [
+  {
+   "t": "Mayabao SI-AURA1940 LED Moving Wash",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "Fresnel Spotlight 1000W",
+   "c": 30,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Source Four ERS 750W",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom ERS 15~30°",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "PAR 64 1000W",
+   "c": 30,
+   "k": "par"
+  },
+  {
+   "t": "Upper Horizont Light CYC 300W",
+   "c": 48,
+   "k": "cyc"
+  },
+  {
+   "t": "San-ei XS-2000 Follow Spotlight",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Botex SP-1500 Strobe",
+   "c": 1,
+   "k": ""
+  },
+  {
+   "t": "unique2 haze (Fog Machine)",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

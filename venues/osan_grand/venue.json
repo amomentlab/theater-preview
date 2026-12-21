@@ -1,0 +1,581 @@
+{
+ "id": "osan_grand",
+ "name": "오산문화예술회관 대공연장 (Osan Culture & Arts Center Grand Hall)",
+ "glb": "venues/osan_grand/osan_grand.glb",
+ "region": "경기 오산시",
+ "kind": "proscenium",
+ "seats_spec": 800,
+ "seats_built": 800,
+ "fixtures_built": 0,
+ "info": "오산문화예술회관 대공연장 (Osan Culture & Arts Center Grand Hall) — 조사(spec.json) 기반 자동 생성. 좌석 800석. ⚠️ 실측 아님. ⚠️ ⚠️ 공식 좌석 수가 없어(외부 출처 800) 좌석 대조 불가, 열당 좌석은 가정. 객석 평면 없음. 조명 목록 없음. 마감색 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 14.4,
+ "screen": [
+  0,
+  2.6,
+  -8.9
+ ],
+ "dims": {
+  "name": "오산문화예술회관 대공연장 (Osan Culture & Arts Center Grand Hall)",
+  "stageW": 29.4,
+  "stageD": 17.8,
+  "stageH": 1.0,
+  "apronD": 4.5,
+  "proW": 18.0,
+  "proH": 9.0,
+  "houseW": 30.0,
+  "houseD": 22.9,
+  "ceilH": 15.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3f38",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2c2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 23.79,
+ "hang_h": 22.5,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 15,
+ "sources": [
+  "bigstage_plane.pdf (대공연장 평면도 2017.10.31, A3 1/120, 래스터 — «29400» 으로 축척 33.3px/m@110dpi)",
+  "bicstage_aspect.pdf (대공연장 단면도 2017.10.31, A3 1/200, 래스터 — «18250» 으로 축척 21.6px/m@110dpi)",
+  "rent0101.jpg (평면 축소판)",
+  "rent0102.jpg (단면 축소판)"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 800석 (spec seats_total=800)",
+  "라인셋 39개 (배튼 높이 [가정] 11.2m)",
+  "[가정] 38 APRON TOP LIGHT BATTEN 높이 없음 → 11.2m",
+  "[가정] 6 SUSPENSION LIGHT BATTEN no.1 높이 없음 → 11.2m",
+  "[가정] 12 SUSPENSION LIGHT BATTEN no.2 높이 없음 → 11.2m",
+  "[가정] 21 SUSPENSION LIGHT BATTEN no.3 높이 없음 → 11.2m",
+  "[가정] 29 SUSPENSION LIGHT BATTEN no.4 높이 없음 → 11.2m",
+  "[가정] 32 UPPER HORIZONT LIGHT BATTEN 높이 없음 → 11.2m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "38 APRON TOP LIGHT BATTEN",
+   "kind": "light",
+   "z": 0.96,
+   "y": 11.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "6 SUSPENSION LIGHT BATTEN no.1",
+   "kind": "light",
+   "z": -2.13,
+   "y": 11.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "12 SUSPENSION LIGHT BATTEN no.2",
+   "kind": "light",
+   "z": -5.52,
+   "y": 11.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "21 SUSPENSION LIGHT BATTEN no.3",
+   "kind": "light",
+   "z": -9.45,
+   "y": 11.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "29 SUSPENSION LIGHT BATTEN no.4",
+   "kind": "light",
+   "z": -13.08,
+   "y": 11.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "32 UPPER HORIZONT LIGHT BATTEN",
+   "kind": "light",
+   "z": -14.64,
+   "y": 11.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1 SAFETY CURTAIN",
+   "kind": "fly",
+   "z": -0.18,
+   "y": 11.2,
+   "x0": -9.35,
+   "x1": 9.35,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "2 MAIN CURTAIN",
+   "kind": "fly",
+   "z": -0.54,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "3 NO.1 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -0.9,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "4 NO.2 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -1.26,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "5 HEAD CURTAIN no.1",
+   "kind": "fly",
+   "z": -1.65,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "7 U.S.R.B no.1",
+   "kind": "fly",
+   "z": -2.97,
+   "y": 11.2,
+   "x0": -7.4,
+   "x1": 7.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "8 NO.3 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -3.45,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "9 DRAW CURTAIN no.1",
+   "kind": "fly",
+   "z": -3.99,
+   "y": 11.2,
+   "x0": -12.0,
+   "x1": 12.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "10 NO.4 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -4.47,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "11 HEAD CURTAIN no.2",
+   "kind": "fly",
+   "z": -4.98,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "13 NO.5 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.97,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "14 NO.6 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -6.33,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "15 NO.7 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -6.69,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "16 U.S.R.B no.2",
+   "kind": "fly",
+   "z": -7.23,
+   "y": 11.2,
+   "x0": -7.4,
+   "x1": 7.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "17 DRAW CURTAIN no.2",
+   "kind": "fly",
+   "z": -7.92,
+   "y": 11.2,
+   "x0": -12.0,
+   "x1": 12.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "18 FRONT SCREEN",
+   "kind": "fly",
+   "z": -8.31,
+   "y": 11.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "19 NO.8 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -8.67,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "20 HEAD CURTAIN no.3",
+   "kind": "fly",
+   "z": -9.03,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "22 NO.9 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -9.93,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "23 NO.10 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -10.29,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "24 NO.11 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -10.65,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "25 NO.12 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -10.98,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "26 U.S.R.B no.3",
+   "kind": "fly",
+   "z": -11.49,
+   "y": 11.2,
+   "x0": -7.4,
+   "x1": 7.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "27 DRAW CURTAIN no.3",
+   "kind": "fly",
+   "z": -12.09,
+   "y": 11.2,
+   "x0": -12.0,
+   "x1": 12.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "28 NO.13 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -12.57,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "30 FRONT SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -13.92,
+   "y": 11.2,
+   "x0": -7.75,
+   "x1": 7.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "31 NO.14 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -14.28,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "33 NO.15 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -14.94,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "34 NO.16 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -15.21,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "35 NO.17 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -15.51,
+   "y": 11.2,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "36 HORIZONT CURTAIN(BLACK)",
+   "kind": "fly",
+   "z": -15.84,
+   "y": 11.2,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "37 HORIZONT CURTAIN(WHITE)",
+   "kind": "fly",
+   "z": -16.2,
+   "y": 11.2,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -16.2,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 5.7,
+   "src": "bigstage_plane.pdf (대공연장 평면도 2017.10.31, A3 1/120, 래스터 — «29400» 으로 축척 33.3px/m@110dpi) «5700»",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.7,
+   "src": "bigstage_plane.pdf (대공연장 평면도 2017.10.31, A3 1/120, 래스터 — «29400» 으로 축척 33.3px/m@110dpi) «5700»",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

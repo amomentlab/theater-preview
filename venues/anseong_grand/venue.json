@@ -1,0 +1,714 @@
+{
+ "id": "anseong_grand",
+ "name": "안성맞춤아트홀 대공연장 (Anseong Machum Art Hall Grand Theater)",
+ "glb": "venues/anseong_grand/anseong_grand.glb",
+ "region": "경기 안성시",
+ "kind": "proscenium",
+ "seats_spec": 945,
+ "seats_built": 935,
+ "fixtures_built": 0,
+ "info": "안성맞춤아트홀 대공연장 (Anseong Machum Art Hall Grand Theater) — 조사(spec.json) 기반 자동 생성. 좌석 935석. ⚠️ 실측 아님. ⚠️ 평면도 글자가 벡터라 치수 숫자를 직접 못 읽고 축척으로 쟀다. 무대 높이·2층 블록 폭·열 높이는 가정·근사. 배튼 49줄은 종류 구별 못 함. 조명 장비 목록 없음. 피트석 46·장애인석 10 제외",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명 장비 목록 자료 없음 → 걸이만 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.4,
+ "screen": [
+  0,
+  2.6,
+  -10.75
+ ],
+ "dims": {
+  "name": "안성맞춤아트홀 대공연장 (Anseong Machum Art Hall Grand Theater)",
+  "stageW": 48.5,
+  "stageD": 21.5,
+  "stageH": 1.0,
+  "apronD": 1.67,
+  "proW": 16.0,
+  "proH": 10.0,
+  "houseW": 29.5,
+  "houseD": 28.33,
+  "ceilH": 13.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3c34",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#26221f",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 24.0,
+ "hang_h": 23.0,
+ "assumed_keys": [],
+ "assumption_count": 13,
+ "sources": [
+  "안성맞춤아트홀무대기술자료(대극장).pdf",
+  "대공연장평면도.pdf",
+  "대공연장단면도.pdf",
+  "대공연장_좌석배치도.xlsx",
+  "음향반사판평면도.pdf (안 읽음)"
+ ],
+ "build_log": [
+  "피트 16.24×3.33 아래 2.9m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 935석 (spec seats_total=945)",
+  "라인셋 49개 (배튼 높이 [가정] 12.2m)",
+  "[가정] SUS 조명봉(추정) 1 높이 없음 → 12.2m",
+  "[가정] SUS 조명봉(추정) 2 높이 없음 → 12.2m",
+  "[가정] SUS 조명봉(추정) 3 높이 없음 → 12.2m",
+  "[가정] APRON LIGHT BATTEN 높이 없음 → 12.2m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "SUS 조명봉(추정) 1",
+   "kind": "light",
+   "z": -2.5,
+   "y": 12.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUS 조명봉(추정) 2",
+   "kind": "light",
+   "z": -6.16,
+   "y": 12.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUS 조명봉(추정) 3",
+   "kind": "light",
+   "z": -9.84,
+   "y": 12.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "APRON LIGHT BATTEN",
+   "kind": "light",
+   "z": 0.8,
+   "y": 12.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "배튼 1",
+   "kind": "fly",
+   "z": -0.97,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 2",
+   "kind": "fly",
+   "z": -1.22,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 3",
+   "kind": "fly",
+   "z": -1.59,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 4",
+   "kind": "fly",
+   "z": -2.18,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 6",
+   "kind": "fly",
+   "z": -2.88,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 7",
+   "kind": "fly",
+   "z": -3.13,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 8",
+   "kind": "fly",
+   "z": -3.49,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 9",
+   "kind": "fly",
+   "z": -3.74,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 10",
+   "kind": "fly",
+   "z": -4.74,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 11",
+   "kind": "fly",
+   "z": -4.99,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 12",
+   "kind": "fly",
+   "z": -5.24,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 13",
+   "kind": "fly",
+   "z": -5.49,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 14",
+   "kind": "fly",
+   "z": -5.75,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 16",
+   "kind": "fly",
+   "z": -6.61,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 17",
+   "kind": "fly",
+   "z": -7.26,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 18",
+   "kind": "fly",
+   "z": -7.51,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 19",
+   "kind": "fly",
+   "z": -7.77,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 20",
+   "kind": "fly",
+   "z": -8.01,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 21",
+   "kind": "fly",
+   "z": -8.26,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 22",
+   "kind": "fly",
+   "z": -8.52,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 23",
+   "kind": "fly",
+   "z": -8.76,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 24",
+   "kind": "fly",
+   "z": -9.13,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 26",
+   "kind": "fly",
+   "z": -10.18,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 27",
+   "kind": "fly",
+   "z": -10.42,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 28",
+   "kind": "fly",
+   "z": -10.68,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 29",
+   "kind": "fly",
+   "z": -10.93,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 30",
+   "kind": "fly",
+   "z": -11.17,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 31",
+   "kind": "fly",
+   "z": -11.65,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 32",
+   "kind": "fly",
+   "z": -12.29,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 33",
+   "kind": "fly",
+   "z": -12.53,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 34",
+   "kind": "fly",
+   "z": -12.79,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 35",
+   "kind": "fly",
+   "z": -13.04,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 36",
+   "kind": "fly",
+   "z": -13.29,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 37",
+   "kind": "fly",
+   "z": -13.54,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 38",
+   "kind": "fly",
+   "z": -13.79,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 39",
+   "kind": "fly",
+   "z": -14.16,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 40",
+   "kind": "fly",
+   "z": -14.81,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 41",
+   "kind": "fly",
+   "z": -15.06,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 42",
+   "kind": "fly",
+   "z": -15.3,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 43",
+   "kind": "fly",
+   "z": -15.58,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 44",
+   "kind": "fly",
+   "z": -15.83,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 45",
+   "kind": "fly",
+   "z": -16.21,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 46",
+   "kind": "fly",
+   "z": -16.46,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 47",
+   "kind": "fly",
+   "z": -16.7,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 48",
+   "kind": "fly",
+   "z": -17.12,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "배튼 49",
+   "kind": "fly",
+   "z": -17.31,
+   "y": 12.2,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -16.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 18.0,
+   "src": "안성맞춤아트홀무대기술자료(대극장).pdf p2 «하수 프로시니엄에서 하수 무대 벽면 18m»",
+   "assumed": false
+  },
+  "R": {
+   "w": 14.5,
+   "src": "안성맞춤아트홀무대기술자료(대극장).pdf p2 «상수 프로시니엄에서 상수 무대 벽면 14m50cm»",
+   "assumed": false
+  },
+  "legs": {
+   "w": 4.0,
+   "h": 11.0,
+   "pairs": 5,
+   "src": "안성맞춤아트홀무대기술자료(대극장).pdf p4 «다리막 4,000×11,000 5조»",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "사각덧마루 150T 10종 200개(300×900~1200×2700), 받침통 300×450×150 150·450×750×150 30, 계단 6종 12, 꺾쇠 ㄷ 200·ㄹ 20 (안성맞춤아트홀무대기술자료(대극장).pdf p3)",
+  "stock_legs": "머리막 19,000×3,000 5 · 다리막 4,000×11,000 5조 · 영사막 19,000×11,000 1 · 배경막 검정·흰 19,000×12,000 각 1 · 흑막 19,000×11,000 1 · 무용매트 1.4×22.5m 14롤 (안성맞춤아트홀무대기술자료(대극장).pdf p4)"
+ },
+ "lights": []
+}

@@ -1,0 +1,473 @@
+{
+ "id": "yongin_cheoin",
+ "name": "용인 처인홀 (용인시문예회관 처인홀, Cheoin Hall)",
+ "glb": "venues/yongin_cheoin/yongin_cheoin.glb",
+ "region": "경기 용인시",
+ "kind": "proscenium",
+ "seats_spec": 626,
+ "seats_built": 626,
+ "fixtures_built": 0,
+ "info": "용인 처인홀 (용인시문예회관 처인홀, Cheoin Hall) — 조사(spec.json) 기반 자동 생성. 좌석 626석. ⚠️ 실측 아님. ⚠️ 객석 평면도·좌석배치도·층별 좌석 수가 없어 열당 좌석·층 배분·객석 폭은 가정이다(열 수·단 높이는 단면도). 걸이 위치는 평면도 판독. 마감색은 사진이 없어 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.4,
+ "screen": [
+  0,
+  2.5300000000000002,
+  -6.01
+ ],
+ "dims": {
+  "name": "용인 처인홀 (용인시문예회관 처인홀, Cheoin Hall)",
+  "stageW": 29.64,
+  "stageD": 12.02,
+  "stageH": 0.93,
+  "apronD": 1.8,
+  "proW": 16.16,
+  "proH": 7.0,
+  "houseW": 24.0,
+  "houseD": 22.4,
+  "ceilH": 11.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#222226",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 15.73,
+ "hang_h": 16.66,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 24,
+ "sources": [
+  "cheoin_machinery.pdf (용인문화재단 처인홀 무대기계 목록)",
+  "cheoin_plan_20220731.pdf (무대평면도 1/100, 2022.7.31)",
+  "cheoin_section_20220731.pdf (무대단면도 1/120, 2022.7.31)"
+ ],
+ "build_log": [
+  "좌석 생성 626석 (spec seats_total=626)",
+  "라인셋 23개 (배튼 높이 [가정] 9.13m)",
+  "[가정] 조명봉 1 (No.1 Light Batten) 높이 없음 → 9.13m",
+  "[가정] 조명봉 2 (No.2 Light Batten) 높이 없음 → 9.13m",
+  "[가정] 조명봉 3 (No.3 Light Batten) 높이 없음 → 9.13m",
+  "[가정] 조명봉 4 (No.4 Light Batten) 높이 없음 → 9.13m",
+  "[가정] 하늘막상부조명 (Upper Horizont Light Batten) 높이 없음 → 9.13m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "천장 조명 브리지 1",
+   "kind": "light",
+   "z": 3.49,
+   "y": 10.5,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 조명 브리지 2",
+   "kind": "light",
+   "z": 6.12,
+   "y": 11.4,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 조명 브리지 3",
+   "kind": "light",
+   "z": 12.93,
+   "y": 10.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 조명 브리지 4",
+   "kind": "light",
+   "z": 18.3,
+   "y": 12.4,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면 투광 (Box Boom)",
+   "kind": "boom",
+   "z": 8.76,
+   "y": 8.0,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2층 난간 조명 (Balcony Rail)",
+   "kind": "light",
+   "z": 16.66,
+   "y": 6.3,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1 (No.1 Light Batten)",
+   "kind": "light",
+   "z": -2.21,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2 (No.2 Light Batten)",
+   "kind": "light",
+   "z": -3.937,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3 (No.3 Light Batten)",
+   "kind": "light",
+   "z": -5.927,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4 (No.4 Light Batten)",
+   "kind": "light",
+   "z": -7.468,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상부조명 (Upper Horizont Light Batten)",
+   "kind": "light",
+   "z": -8.721,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "01 방화막 (Safety Curtain)",
+   "kind": "fly",
+   "z": -0.161,
+   "y": 9.13,
+   "x0": -7.95,
+   "x1": 7.95,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "02 장치봉 1 (No.1 Fly Set Batten)",
+   "kind": "fly",
+   "z": -0.872,
+   "y": 9.13,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "03 끌막 1 (No.1 Draw Curtain, Up/Dn)",
+   "kind": "fly",
+   "z": -1.173,
+   "y": 9.13,
+   "x0": -11.7,
+   "x1": 11.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "04 장치봉 2 (No.2 Fly Set Batten)",
+   "kind": "fly",
+   "z": -1.787,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "06 천장음향반사판 1 (No.1 Ceiling Acoustic Shell)",
+   "kind": "fly",
+   "z": -2.93,
+   "y": 9.13,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "07 장치봉 3 (No.3 Fly Set Batten)",
+   "kind": "fly",
+   "z": -3.345,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "09 장치봉 4 (No.4 Fly Set, 구 Draw Curtain)",
+   "kind": "fly",
+   "z": -4.505,
+   "y": 9.13,
+   "x0": -10.2,
+   "x1": 10.2,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "10 장치봉 5 (No.5 Fly Set, 구 Projection Screen)",
+   "kind": "fly",
+   "z": -4.928,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "11 장치봉 6 (No.6 Fly Set)",
+   "kind": "fly",
+   "z": -5.445,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "13 천장음향반사판 2 (No.2 Ceiling Acoustic Shell)",
+   "kind": "fly",
+   "z": -6.689,
+   "y": 9.13,
+   "x0": -8.285,
+   "x1": 8.285,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "14 장치봉 7 (No.7 Fly Set)",
+   "kind": "fly",
+   "z": -7.003,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "16 장치봉 8 (No.8 Fly Set)",
+   "kind": "fly",
+   "z": -7.807,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "17 장치봉 9 (No.9 Fly Set, 구 Draw Curtain)",
+   "kind": "fly",
+   "z": -8.239,
+   "y": 9.13,
+   "x0": -10.2,
+   "x1": 10.2,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "19 장치봉 10 (No.10 Fly Set)",
+   "kind": "fly",
+   "z": -9.297,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "20 장치봉 11 (No.11 Fly Set)",
+   "kind": "fly",
+   "z": -9.712,
+   "y": 9.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "21 장치봉 12 (No.12 Fly Set, 구 Horizont Curtain Black)",
+   "kind": "fly",
+   "z": -10.034,
+   "y": 9.13,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "22 장치봉 13 (No.13 Fly Set, 구 Horizont Curtain White)",
+   "kind": "fly",
+   "z": -10.584,
+   "y": 9.13,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.02,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.74,
+   "src": "(29.64 − 16.16)/2 [계산], 평면도에서 좌우 대칭",
+   "assumed": false
+  },
+  "R": {
+   "w": 6.74,
+   "src": "같음 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "자료 없음"
+ },
+ "lights": []
+}

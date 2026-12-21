@@ -1086,5 +1086,68 @@
 1,
 1
 ]
+},
+"shellr": {
+"color": "#8e1b22",
+"rough": 0.3,
+"metal": 0.1,
+"img": null,
+"pbr": null
+},
+"headw": {
+"color": "#ece8dc",
+"rough": 0.6,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"pblk": {
+"color": "#0d0d0f",
+"rough": 0.18,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"keyw": {
+"color": "#f4f1e8",
+"rough": 0.35,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"keyk": {
+"color": "#111113",
+"rough": 0.3,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"tolex": {
+"color": "#1b1b1d",
+"rough": 0.85,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"gbody": {
+"color": "#b23a1c",
+"rough": 0.3,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"sunb": {
+"color": "#5a2c12",
+"rough": 0.35,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"pick": {
+"color": "#e9e4d6",
+"rough": 0.4,
+"metal": 0,
+"img": null,
+"pbr": null
 }
 }

@@ -1,0 +1,442 @@
+{
+ "id": "bucheon_ac_small",
+ "name": "부천아트센터 소공연장 (Bucheon Arts Center Arts Theater)",
+ "glb": "venues/bucheon_ac_small/bucheon_ac_small.glb",
+ "region": "경기 부천시",
+ "kind": "blackbox",
+ "seats_spec": 304,
+ "seats_built": 304,
+ "fixtures_built": 0,
+ "info": "부천아트센터 소공연장 (Bucheon Arts Center Arts Theater) — 조사(spec.json) 기반 자동 생성. 좌석 304석. ⚠️ 실측 아님. ⚠️ PIT·이동석·휠체어 자리와 높이는 배치도 순서로 놓은 [가정]. 측면·후면 갤러리와 사이드 라이트 배튼은 모델에 없음. 마감색 사진 없음",
+ "light_note": "조명: 보유 124대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.58,
+ "screen": [
+  0,
+  1.6,
+  -4.8
+ ],
+ "dims": {
+  "name": "부천아트센터 소공연장 (Bucheon Arts Center Arts Theater)",
+  "stageW": 12.6,
+  "stageD": 9.6,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 12.6,
+  "proH": 10.18,
+  "houseW": 12.6,
+  "houseD": 15.49,
+  "ceilH": 10.18
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#cf9d6c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#cf9d6c",
+   "seat": false
+  },
+  "벽": {
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#e7c198",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1c1c1e",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 124,
+ "fit_depth": null,
+ "grid_h": 10.18,
+ "hang_h": 10.18,
+ "assumed_keys": [],
+ "assumption_count": 5,
+ "sources": [
+  "1. 2026 BAC 무대기술자료.pdf (42쪽, 소공연장 p24~p37)",
+  "3. BAC 소공연장 도면(260102).pdf (단면·평면 객석 설치·평면 객석 수납)",
+  "2. BAC 소공연장 도면(260102).dwg (열 도구 없음)"
+ ],
+ "build_log": [
+  "좌석 생성 304석 (spec seats_total=304)",
+  "라인셋 15개 (배튼 높이 [가정] 8.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 124"
+ ],
+ "rig": [
+  {
+   "name": "NO.1 LB",
+   "kind": "light",
+   "z": 10.51,
+   "y": 10.175,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 LB",
+   "kind": "light",
+   "z": 8.71,
+   "y": 10.175,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 LB",
+   "kind": "light",
+   "z": 6.8,
+   "y": 10.175,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.4 LB",
+   "kind": "light",
+   "z": 4.56,
+   "y": 10.175,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.5 LB",
+   "kind": "light",
+   "z": 0.88,
+   "y": 10.175,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.6 LB",
+   "kind": "light",
+   "z": -1.67,
+   "y": 10.175,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.7 LB",
+   "kind": "light",
+   "z": -3.03,
+   "y": 10.175,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.8 LB",
+   "kind": "light",
+   "z": -5.38,
+   "y": 10.175,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.9 LB",
+   "kind": "light",
+   "z": -6.65,
+   "y": 10.175,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SET 4",
+   "kind": "fly",
+   "z": -0.12,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET 5",
+   "kind": "fly",
+   "z": -0.51,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET 6 (사용불가)",
+   "kind": "fly",
+   "z": -1.06,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET 7",
+   "kind": "fly",
+   "z": -2.36,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET 8",
+   "kind": "fly",
+   "z": -3.64,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET 9",
+   "kind": "fly",
+   "z": -4.08,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET 10",
+   "kind": "fly",
+   "z": -4.74,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET 11",
+   "kind": "fly",
+   "z": -5.79,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET 12",
+   "kind": "fly",
+   "z": -6.24,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET 13",
+   "kind": "fly",
+   "z": -7.1,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "ROLL SCREEN",
+   "kind": "fly",
+   "z": -7.69,
+   "y": 11.38,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET 14",
+   "kind": "fly",
+   "z": -7.93,
+   "y": 11.38,
+   "x0": -5.2,
+   "x1": 5.2,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -9.6,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": {
+   "w": 4.0,
+   "h": 8.0,
+   "pairs": 4,
+   "src": "1. 2026 BAC 무대기술자료.pdf p26 «LEG CURTAIN 4,000W×8,000H 8EA»",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "HEAD CURTAIN 10,400×2,000 ×2·10,400×3,000 ×2, LEG 4,000×8,000 ×8, BLACK·WHITE BACKDROP 10,400×8,500 (1. 2026 BAC 무대기술자료.pdf p26)"
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four 750W 19°",
+   "c": 5,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 26°",
+   "c": 2,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 36°",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 50°",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 25~50°",
+   "c": 30,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four LED3 Lustr X8 26°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "MARTIN Mac Ultra Performance (무빙 스팟)",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "MARTIN Mac Aura PXL (무빙 워시)",
+   "c": 10,
+   "k": "mvw"
+  },
+  {
+   "t": "USHIO XPS-2009SR/e Follow Spot",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "ARRI SkyPanel S60-C LED Panel",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "ARRI L7-C LED Fresnel",
+   "c": 12,
+   "k": "fresnel"
+  },
+  {
+   "t": "ASTERA AX2 PixelBar LED Strip",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "ANTARI F-7 Smaze Fog",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "MARTIN Glaciator Dynamic Low Fog",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "ETC Sensor3 디머",
+   "c": 280,
+   "k": ""
+  },
+  {
+   "t": "MA3 Light 콘솔",
+   "c": 1,
+   "k": ""
+  }
+ ]
+}

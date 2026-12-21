@@ -1,0 +1,520 @@
+{
+ "id": "pocheon_banwol_grand",
+ "name": "포천반월아트홀 대극장 (Pocheon Banweol Art Hall Main Theater)",
+ "glb": "venues/pocheon_banwol_grand/pocheon_banwol_grand.glb",
+ "region": "경기 포천시",
+ "kind": "proscenium",
+ "seats_spec": 910,
+ "seats_built": 910,
+ "fixtures_built": 48,
+ "info": "포천반월아트홀 대극장 (Pocheon Banweol Art Hall Main Theater) — 조사(spec.json) 기반 자동 생성. 좌석 910석. ⚠️ 실측 아님. ⚠️ 도면이 저해상 래스터 그림뿐(평면 406px). 무대 치수·라인셋은 공식 수치표와 p.10 그림으로 믿을 만하나, 객석 열당 좌석·블록 폭은 가정으로 910에 맞춘 것. 객석 천장 조명 위치는 도식 환산. 무대 걸이 높이 없음. 마감색 가정",
+ "light_note": "조명: 보유 99대 · 모델에 48대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.9,
+ "screen": [
+  0,
+  2.45,
+  -7.0
+ ],
+ "dims": {
+  "name": "포천반월아트홀 대극장 (Pocheon Banweol Art Hall Main Theater)",
+  "stageW": 26.09,
+  "stageD": 14.0,
+  "stageH": 0.85,
+  "apronD": 1.55,
+  "proW": 17.13,
+  "proH": 9.0,
+  "houseW": 28.4,
+  "houseD": 28.5,
+  "ceilH": 14.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3a30",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#222226",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 99,
+ "fit_depth": null,
+ "grid_h": 21.8,
+ "hang_h": 19.95,
+ "assumed_keys": [],
+ "assumption_count": 10,
+ "sources": [
+  "banwol_main_techdata_20251114.pdf (20쪽: 일반·작업방침·분장실·반입·무대 주요 치수·라인셋 표·무대기계·막·덧마루·조명·음향 / p.10 라인셋 평면 그림·p.11 평면·단면 그림·p.12 분장실·배치도·p.14 조명 회로도 — 모두 래스터)"
+ ],
+ "build_log": [
+  "피트 14.134×3.49 아래 2.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 910석 (spec seats_total=910)",
+  "라인셋 28개 (배튼 높이 [가정] 11.05m)",
+  "[가정] 1.SUSPENSION 높이 없음 → 11.05m",
+  "[가정] 2.SUSPENSION 높이 없음 → 11.05m",
+  "[가정] 3.SUSPENSION 높이 없음 → 11.05m",
+  "[가정] 4.SUSPENSION 높이 없음 → 11.05m",
+  "[가정] UPPER HORIZONT 높이 없음 → 11.05m",
+  "[가정] APRON 높이 없음 → 11.05m",
+  "조명기 48대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 99"
+ ],
+ "rig": [
+  {
+   "name": "1.SUSPENSION",
+   "kind": "light",
+   "z": -2.36,
+   "y": 11.05,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2.SUSPENSION",
+   "kind": "light",
+   "z": -5.39,
+   "y": 11.05,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3.SUSPENSION",
+   "kind": "light",
+   "z": -7.95,
+   "y": 11.05,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "4.SUSPENSION",
+   "kind": "light",
+   "z": -9.41,
+   "y": 11.05,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "UPPER HORIZONT",
+   "kind": "light",
+   "z": -10.88,
+   "y": 11.05,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "APRON",
+   "kind": "light",
+   "z": 1.3,
+   "y": 11.05,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1.CEILING",
+   "kind": "light",
+   "z": 6.0,
+   "y": 13.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": false,
+   "count": 24,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2.CEILING",
+   "kind": "light",
+   "z": 10.8,
+   "y": 13.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": false,
+   "count": 24,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "26. Cyclorama (White/Grey, front & rear screen)",
+   "kind": "fly",
+   "z": -12.87,
+   "y": 11.05,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "25. Cyclorama (Black)",
+   "kind": "fly",
+   "z": -12.64,
+   "y": 11.05,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "24. No.11 Fly Set Batten",
+   "kind": "fly",
+   "z": -12.14,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "23. No.10 Fly Set Batten",
+   "kind": "fly",
+   "z": -11.88,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "22. No.9 Fly Set Batten",
+   "kind": "fly",
+   "z": -11.61,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "20. No.4 Draw Curtain",
+   "kind": "fly",
+   "z": -10.45,
+   "y": 11.05,
+   "x0": -12.5,
+   "x1": 12.5,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "18. No.8 Fly Set Batten",
+   "kind": "fly",
+   "z": -8.28,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "16. No.3 Draw Curtain",
+   "kind": "fly",
+   "z": -7.02,
+   "y": 11.05,
+   "x0": -12.5,
+   "x1": 12.5,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "15. No.7 Fly Set Batten",
+   "kind": "fly",
+   "z": -6.65,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "14. No.6 Fly Set Batten",
+   "kind": "fly",
+   "z": -6.35,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "12. Top Masking Batten",
+   "kind": "fly",
+   "z": -4.96,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "11. No.5 Fly Set Batten",
+   "kind": "fly",
+   "z": -4.32,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "10. No.2 Draw Curtain",
+   "kind": "fly",
+   "z": -4.06,
+   "y": 11.05,
+   "x0": -12.5,
+   "x1": 12.5,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "9. No.4 Fly Set Batten",
+   "kind": "fly",
+   "z": -3.79,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "8. No.3 Fly Set Batten",
+   "kind": "fly",
+   "z": -2.56,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "6. Top Masking Batten",
+   "kind": "fly",
+   "z": -1.73,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "5. No.1 Draw Curtain",
+   "kind": "fly",
+   "z": -1.1,
+   "y": 11.05,
+   "x0": -12.5,
+   "x1": 12.5,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "4. No.2 Fly Set Batten",
+   "kind": "fly",
+   "z": -0.86,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "3. No.1 Fly Set Batten",
+   "kind": "fly",
+   "z": -0.57,
+   "y": 11.05,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "2. Main Curtain",
+   "kind": "fly",
+   "z": -0.4,
+   "y": 11.05,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "1. Safety Curtain",
+   "kind": "fly",
+   "z": -0.1,
+   "y": 11.05,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -14.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.47,
+   "src": "13.072 − 8.564 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.45,
+   "src": "13.018 − 8.564 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "Wood Rectangular Platform 300×900 20 · 300×1200 20 · 300×1800 25 · 600×600 20 · 600×900 20 · 600×1200 20 · 600×1800 15 · 600×2700 15 · 900×900 20 · 900×1200 30 · 900×1800 30 · 900×2700 20 · 1200×1200 20 · 1200×1800 20 · 1200×2700 20 · 1800×1800 15 · 1800×2700 15 (높이 150), 받침 300×450×150 150 — 대·소극장 공용 (p.9)",
+  "stock_legs": "Screen Black·Gray 20,000×9,500 각 1(front & rear, gerriets) · Scrim Black·White 각 1 · Top Masking 3 (20,000×5,000) · Wings 없음 · Floor Mat 9 (20,000×1,600) (p.9)"
+ },
+ "lights": [
+  {
+   "t": "ETC LED Series 3 LUSTR X8 305W 19° (ERS)",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source 4WRD Color II 146W 19°",
+   "c": 24,
+   "k": ""
+  },
+  {
+   "t": "ETC Source 4WRD Color II 146W 26°",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "Elation Artiste Picasso 1000W (Moving)",
+   "c": 3,
+   "k": ""
+  },
+  {
+   "t": "ERA 800 Performance 800W (Moving)",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "ROBE Robin Tarrantula 1000W (Moving)",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "CHAUVET COLORado PXL Curve 12 LED 790W",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "ARTHUR-1014 960W Follow Spot",
+   "c": 2,
+   "k": "follow"
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "id": "bupyeong_dalnuri",
+ "name": "부평아트센터 달누리극장 (Bupyeong Art Center Dalnuri Theater)",
+ "glb": "venues/bupyeong_dalnuri/bupyeong_dalnuri.glb",
+ "region": "인천 부평구",
+ "kind": "proscenium",
+ "seats_spec": 323,
+ "seats_built": 323,
+ "fixtures_built": 108,
+ "info": "부평아트센터 달누리극장 (Bupyeong Art Center Dalnuri Theater) — 조사(spec.json) 기반 자동 생성. 좌석 323석. ⚠️ 실측 아님. ⚠️ 1층 평면도가 없어 1층 A~G 열 z(간격 0.95)는 가정이다. 도면은 2010판(2층 발코니 8+8)이고 좌석 수는 현행 좌석배치도(9+9)를 따랐다. 마감색은 사진이 없어 가정",
+ "light_note": "조명: 보유 221대 · 모델에 108대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.3,
+ "screen": [
+  0,
+  2.6,
+  -4.785
+ ],
+ "dims": {
+  "name": "부평아트센터 달누리극장 (Bupyeong Art Center Dalnuri Theater)",
+  "stageW": 16.13,
+  "stageD": 9.57,
+  "stageH": 1.0,
+  "apronD": 0.55,
+  "proW": 12.2,
+  "proH": 5.5,
+  "houseW": 16.2,
+  "houseD": 15.9,
+  "ceilH": 8.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#222226",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "레그막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 221,
+ "fit_depth": null,
+ "grid_h": 6.9,
+ "hang_h": 7.4,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 12,
+ "sources": [
+  "달누리극장 평면도.pdf (객석층·상부 평면, 2010)",
+  "달누리극장 단면도.pdf (단면 + STAGE MACHINERY SPECIFICATION)",
+  "부평아트센터 무대제원.xlsx",
+  "seatmap.xlsx",
+  "부평아트센터 덧마루, 막 규격 및 수량.xlsx",
+  "02.달누리극장 조명장비리스트(260915).pdf",
+  "05.달누리극장 조명 그룹리스트(260915).pdf",
+  "01.달누리극장 조명회로도(261021).pdf",
+  "04.달누리극장 조명 기본도면(261021).pdf",
+  "dwg 3종(평면도·단면도·무대기계평면도) — 맥에서 열 도구 없음, 안 읽음"
+ ],
+ "build_log": [
+  "좌석 생성 323석 (spec seats_total=323)",
+  "라인셋 20개 (배튼 높이 [가정] 7.7m)",
+  "조명기 108대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 221"
+ ],
+ "rig": [
+  {
+   "name": "#1 SUS",
+   "kind": "light",
+   "z": -0.97,
+   "y": 6.97,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": false,
+   "count": 15,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 SUS",
+   "kind": "light",
+   "z": -3.02,
+   "y": 6.97,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": false,
+   "count": 17,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#3 SUS",
+   "kind": "light",
+   "z": -5.07,
+   "y": 6.97,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": false,
+   "count": 15,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#4 SUS",
+   "kind": "light",
+   "z": -7.13,
+   "y": 6.97,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": false,
+   "count": 17,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "U.H.L (Upper Horizont Light)",
+   "kind": "light",
+   "z": -7.78,
+   "y": 6.97,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": false,
+   "count": 7,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "APRON",
+   "kind": "light",
+   "z": 1.02,
+   "y": 7.95,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": 15,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "F.O.H (⑱ CEILING LIGHT FRAME)",
+   "kind": "light",
+   "z": 6.1,
+   "y": 6.6,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": 22,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "⑮ FLY SET BATTEN (7) + HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -9.08,
+   "y": 7.7,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑭ DRAW CURTAIN (2)",
+   "kind": "fly",
+   "z": -8.85,
+   "y": 7.7,
+   "x0": -7.8,
+   "x1": 7.8,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑭ FLY SET BATTEN (6)",
+   "kind": "fly",
+   "z": -8.68,
+   "y": 7.7,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑬ FLY SET BATTEN (5)",
+   "kind": "fly",
+   "z": -8.28,
+   "y": 7.7,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "① SIDE CURTAIN (뒤)",
+   "kind": "fly",
+   "z": -6.77,
+   "y": 7.7,
+   "x0": -7.1,
+   "x1": 7.1,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑩ FLY SET BATTEN (4)",
+   "kind": "fly",
+   "z": -6.33,
+   "y": 7.7,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑨ FLY SET BATTEN (3)",
+   "kind": "fly",
+   "z": -5.88,
+   "y": 7.7,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑥ DRAW CURTAIN (1)",
+   "kind": "fly",
+   "z": -4.5,
+   "y": 7.7,
+   "x0": -7.8,
+   "x1": 7.8,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑥ FLY SET BATTEN (2)",
+   "kind": "fly",
+   "z": -4.27,
+   "y": 7.7,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑦ ROLL SCREEN",
+   "kind": "fly",
+   "z": -2.57,
+   "y": 7.7,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "① SIDE CURTAIN (앞)",
+   "kind": "fly",
+   "z": -2.3,
+   "y": 7.7,
+   "x0": -7.1,
+   "x1": 7.1,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "④ FLY SET BATTEN (1)",
+   "kind": "fly",
+   "z": -1.97,
+   "y": 7.7,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "② DRAW CURTAIN (하우스)",
+   "kind": "fly",
+   "z": -0.44,
+   "y": 7.7,
+   "x0": -7.8,
+   "x1": 7.8,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.57,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 1.88,
+   "src": "달누리극장 평면도.pdf 하수(−x) 벽 −7.98 − 프로시니엄 반폭 6.1 [판독]",
+   "assumed": false
+  },
+  "R": {
+   "w": 2.05,
+   "src": "달누리극장 평면도.pdf 상수(+x) 사선 벽 평균 +8.15 − 6.1 [판독]",
+   "assumed": false
+  },
+  "legs": {
+   "w": 5.0,
+   "h": 6.7,
+   "pairs": 2,
+   "src": "달누리극장 단면도.pdf STAGE MACHINERY SPECIFICATION №01 SIDE CURTAIN 5,000×6,700×4",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "덧마루 90×180×15 14개, 받침통 30×45×15 62개, 계단 60×60×60 1 (부평아트센터 덧마루, 막 규격 및 수량.xlsx «덧마루» 달누리 칸)",
+  "stock_legs": "머리막 13,000×1,000 4(3 상부 행잉) · 드로우커튼 6,500×5,000 4(2조) · 흑샤·백샤 13,000×6,200 각 1 · 흑막 13,000×5,500 1 · 백막(스크린) 13,000×6,200 1 · 롤스크린 6,000×6,200 1 (부평아트센터 덧마루, 막 규격 및 수량.xlsx «막류»)"
+ },
+ "lights": [
+  {
+   "t": "Selecon RAMA 150PC 5~60° 1200W",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "Selecon RAMA 150F Fresnel 7~50° 1200W",
+   "c": 79,
+   "k": "fresnel"
+  },
+  {
+   "t": "Selecon Pacific 14~35° 1000W (ERS)",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "Selecon Pacific 23~50° 1000W (ERS)",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "Selecon Pacific 30° 1000W (ERS)",
+   "c": 13,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S-4 50° 750W",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "PAR 64 MFL/NSP 1000W",
+   "c": 30,
+   "k": "par"
+  },
+  {
+   "t": "PAR 46 28V-250W",
+   "c": 32,
+   "k": "par"
+  },
+  {
+   "t": "ELATION Seven Batten 72 (CYC)",
+   "c": 7,
+   "k": "cyc"
+  },
+  {
+   "t": "ROBE Spiider LED Wash",
+   "c": 12,
+   "k": "mvw"
+  },
+  {
+   "t": "ETC S-4 (달누리 고정)",
+   "c": 10,
+   "k": ""
+  }
+ ]
+}

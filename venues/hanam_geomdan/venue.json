@@ -1,0 +1,636 @@
+{
+ "id": "hanam_geomdan",
+ "name": "하남문화예술회관 검단홀",
+ "glb": "venues/hanam_geomdan/hanam_geomdan.glb",
+ "region": "경기 하남시",
+ "kind": "proscenium",
+ "seats_spec": 911,
+ "seats_built": 911,
+ "fixtures_built": 0,
+ "info": "하남문화예술회관 검단홀 — 조사(spec.json) 기반 자동 생성. 좌석 911석. ⚠️ 실측 아님. ⚠️ 좌석 배치도 없음 → 열 수·열당 좌석 가정(합은 공식). 배튼은 공식 위치표. 측무대 좌우 방향 ⚠️",
+ "light_note": "조명: 보유 346대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.9,
+ "screen": [
+  0,
+  2.45,
+  -8.35
+ ],
+ "dims": {
+  "name": "하남문화예술회관 검단홀",
+  "stageW": 45.6,
+  "stageD": 16.7,
+  "stageH": 0.85,
+  "apronD": 0.72,
+  "proW": 15.76,
+  "proH": 12.0,
+  "houseW": 30.0,
+  "houseD": 27.5,
+  "ceilH": 14.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3f38",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2c2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 346,
+ "fit_depth": null,
+ "grid_h": 28.9,
+ "hang_h": 28.35,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 13,
+ "sources": [
+  "geomdan_equip_2022.pdf p1 상부설비일람표 (중심 위치 = 영점선에서 거리 mm)",
+  "geomdan_plan_section.pdf p1 (KOCACA 평면 2018 — 250dpi 렌더, 회전무대 «D=12990» 665px = 51.2px/m)",
+  "geomdan_plan_section.pdf p2 (KOCACA 단면 — 170dpi 렌더, 01(747)~37(15139) 341px = 23.7px/m)",
+  "geomdan_equip_2022.pdf p2~p10"
+ ],
+ "build_log": [
+  "좌석 생성 911석 (spec seats_total=911)",
+  "라인셋 39개 (배튼 높이 [가정] 14.05m)",
+  "[가정] -1 앞무대조명 높이 없음 → 14.05m",
+  "[가정] 06 조명봉0 높이 없음 → 14.05m",
+  "[가정] 08 조명봉1 높이 없음 → 14.05m",
+  "[가정] 17 조명봉2 높이 없음 → 14.05m",
+  "[가정] 26 조명봉3 높이 없음 → 14.05m",
+  "[가정] 33 하늘막상단조명 + 머리막 높이 없음 → 14.05m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 346"
+ ],
+ "rig": [
+  {
+   "name": "-1 앞무대조명",
+   "kind": "light",
+   "z": 0.735,
+   "y": 14.05,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "06 조명봉0",
+   "kind": "light",
+   "z": -2.65,
+   "y": 14.05,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "08 조명봉1",
+   "kind": "light",
+   "z": -3.47,
+   "y": 14.05,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "17 조명봉2",
+   "kind": "light",
+   "z": -7.028,
+   "y": 14.05,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "26 조명봉3",
+   "kind": "light",
+   "z": -10.577,
+   "y": 14.05,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "33 하늘막상단조명 + 머리막",
+   "kind": "light",
+   "z": -13.4,
+   "y": 14.05,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "01 방화막",
+   "kind": "fly",
+   "z": -0.747,
+   "y": 14.05,
+   "x0": -8.45,
+   "x1": 8.45,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "02 면막",
+   "kind": "fly",
+   "z": -0.986,
+   "y": 14.05,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "03 장치봉1",
+   "kind": "fly",
+   "z": -1.262,
+   "y": 14.05,
+   "x0": -10.275,
+   "x1": 10.275,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "04 하우스커튼",
+   "kind": "fly",
+   "z": -1.709,
+   "y": 14.05,
+   "x0": -10.605,
+   "x1": 10.605,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "05 장치봉2",
+   "kind": "fly",
+   "z": -2.049,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "07 끌막1",
+   "kind": "fly",
+   "z": -3.054,
+   "y": 14.05,
+   "x0": -13.025,
+   "x1": 13.025,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "09 천장음향반사판1",
+   "kind": "fly",
+   "z": -3.933,
+   "y": 14.05,
+   "x0": -7.95,
+   "x1": 7.95,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "10 장치봉3",
+   "kind": "fly",
+   "z": -4.372,
+   "y": 14.05,
+   "x0": -10.24,
+   "x1": 10.24,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "11 영사막",
+   "kind": "fly",
+   "z": -4.708,
+   "y": 14.05,
+   "x0": -7.515,
+   "x1": 7.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "12 장치봉4",
+   "kind": "fly",
+   "z": -5.068,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "13 장치봉5",
+   "kind": "fly",
+   "z": -5.426,
+   "y": 14.05,
+   "x0": -10.24,
+   "x1": 10.24,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "14 장치봉6",
+   "kind": "fly",
+   "z": -5.873,
+   "y": 14.05,
+   "x0": -10.24,
+   "x1": 10.24,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "15 장치봉7",
+   "kind": "fly",
+   "z": -6.242,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "16 끌막2",
+   "kind": "fly",
+   "z": -6.594,
+   "y": 14.05,
+   "x0": -13.03,
+   "x1": 13.03,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "18 천장음향반사판2",
+   "kind": "fly",
+   "z": -7.471,
+   "y": 14.05,
+   "x0": -7.44,
+   "x1": 7.44,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "19 장치봉8",
+   "kind": "fly",
+   "z": -7.9,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "20 장치봉9",
+   "kind": "fly",
+   "z": -8.228,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "21 장치봉10",
+   "kind": "fly",
+   "z": -8.666,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "22 장치봉11",
+   "kind": "fly",
+   "z": -9.03,
+   "y": 14.05,
+   "x0": -10.24,
+   "x1": 10.24,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "23 장치봉12",
+   "kind": "fly",
+   "z": -9.417,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "24 장치봉13",
+   "kind": "fly",
+   "z": -9.76,
+   "y": 14.05,
+   "x0": -10.24,
+   "x1": 10.24,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "25 끌막3",
+   "kind": "fly",
+   "z": -10.108,
+   "y": 14.05,
+   "x0": -13.025,
+   "x1": 13.025,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "27 천장음향반사판3",
+   "kind": "fly",
+   "z": -11.043,
+   "y": 14.05,
+   "x0": -7.435,
+   "x1": 7.435,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "28 장치봉14",
+   "kind": "fly",
+   "z": -11.424,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "29 장치봉15",
+   "kind": "fly",
+   "z": -11.815,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "30 장치봉16",
+   "kind": "fly",
+   "z": -12.154,
+   "y": 14.05,
+   "x0": -10.24,
+   "x1": 10.24,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "31 장치봉17",
+   "kind": "fly",
+   "z": -12.531,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "32 후면음향반사판",
+   "kind": "fly",
+   "z": -13.112,
+   "y": 14.05,
+   "x0": -7.435,
+   "x1": 7.435,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "34 장치봉18",
+   "kind": "fly",
+   "z": -13.829,
+   "y": 14.05,
+   "x0": -10.245,
+   "x1": 10.245,
+   "assumed": true,
+   "count": null,
+   "load": 750
+  },
+  {
+   "name": "35 끌막4",
+   "kind": "fly",
+   "z": -14.325,
+   "y": 14.05,
+   "x0": -13.025,
+   "x1": 13.025,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "36 하늘막",
+   "kind": "fly",
+   "z": -14.72,
+   "y": 14.05,
+   "x0": -13.0,
+   "x1": 13.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "37 검정하늘막",
+   "kind": "fly",
+   "z": -15.139,
+   "y": 14.05,
+   "x0": -13.0,
+   "x1": 13.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -16.7,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 21.3,
+   "src": "geomdan_plan_section.pdf p1 (KOCACA 평면 2018 — 250dpi 렌더, 회전무대 «D=12990» 665px = 51.2px/m) 29.2 − 7.88 [계산] ⚠️ 도면 왼쪽=하수 가정",
+   "assumed": false
+  },
+  "R": {
+   "w": 8.5,
+   "src": "geomdan_plan_section.pdf p1 (KOCACA 평면 2018 — 250dpi 렌더, 회전무대 «D=12990» 665px = 51.2px/m) 16.4 − 7.88 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "geomdan_equip_2022 p3 덧마루·받침통, p2 합창단 5",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ADB F-201 Fresnel 2kW",
+   "c": 80,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB C-201 PC 2kW",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "ETC Source Four 750W (10/19/26/36/50°)",
+   "c": 104,
+   "k": "ers"
+  },
+  {
+   "t": "ADB DN205 줌 ERS 2kW",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom (15~30/25~50°)",
+   "c": 32,
+   "k": "ers"
+  },
+  {
+   "t": "CYC Light (upper/lower)",
+   "c": 56,
+   "k": "cyc"
+  },
+  {
+   "t": "Vello Stagebar LED",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "Martin MAC 700",
+   "c": 14,
+   "k": ""
+  },
+  {
+   "t": "Martin MAC 2000",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Follow spot (San-ei XPS 1kW/2kW)",
+   "c": 3,
+   "k": "follow"
+  },
+  {
+   "t": "Robert Juliat MSR 2.5kW HMI",
+   "c": 1,
+   "k": ""
+  }
+ ]
+}

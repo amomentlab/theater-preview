@@ -1,0 +1,384 @@
+{
+ "id": "pyeongtaek_soriter_jiyounghee",
+ "name": "한국소리터 지영희홀 (Ji Yeong-Hee Hall, Korea SORITER Arts Center)",
+ "glb": "venues/pyeongtaek_soriter_jiyounghee/pyeongtaek_soriter_jiyounghee.glb",
+ "region": "경기 평택시",
+ "kind": "proscenium",
+ "seats_spec": 557,
+ "seats_built": 551,
+ "fixtures_built": 0,
+ "info": "한국소리터 지영희홀 (Ji Yeong-Hee Hall, Korea SORITER Arts Center) — 조사(spec.json) 기반 자동 생성. 좌석 551석. ⚠️ 실측 아님. ⚠️ 평면도가 객석 앞 3열에서 잘려 객석 뒤쪽 폭은 가정. 열 높이는 단면 의자 4개 판독을 직선 보간. 일람표(2026.04)와 평면도 범례(2024.12)의 철거 표기가 다름. 사진이 없어 프로시니엄 외 마감색 가정",
+ "light_note": "조명: 보유 220대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.5,
+ "screen": [
+  0,
+  2.6500000000000004,
+  -5.189
+ ],
+ "dims": {
+  "name": "한국소리터 지영희홀 (Ji Yeong-Hee Hall, Korea SORITER Arts Center)",
+  "stageW": 26.14,
+  "stageD": 10.38,
+  "stageH": 1.05,
+  "apronD": 5.21,
+  "proW": 16.02,
+  "proH": 6.83,
+  "houseW": 21.6,
+  "houseD": 24.5,
+  "ceilH": 9.1
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a4a3c",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2622",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ba8f63",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 220,
+ "fit_depth": null,
+ "grid_h": 17.18,
+ "hang_h": 15.87,
+ "assumed_keys": [],
+ "assumption_count": 8,
+ "sources": [
+  "지영희홀_기술자료 및 부대장비.pdf",
+  "지영희홀_무대_평면도.pdf",
+  "지영희홀_무대_단면도.pdf",
+  "지영희홀_좌석배치도.xlsx",
+  "지영희홀_조명시설.pdf (안 읽음 — 기술자료 p12~14와 겹침)",
+  "지영희홀_음향시설.pdf (안 읽음)"
+ ],
+ "build_log": [
+  "좌석 생성 551석 (spec seats_total=557)",
+  "라인셋 16개 (배튼 높이 [가정] 9.08m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 220"
+ ],
+ "rig": [
+  {
+   "name": "SUS1 (#1 SET BATTEN)",
+   "kind": "light",
+   "z": -1.532,
+   "y": 15.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 LIGHT BATTEN",
+   "kind": "light",
+   "z": -3.926,
+   "y": 15.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#3 LIGHT BATTEN",
+   "kind": "light",
+   "z": -6.93,
+   "y": 15.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "UPPER CYC. LIGHT",
+   "kind": "light",
+   "z": -7.376,
+   "y": 15.2,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "APRON LIGHT",
+   "kind": "light",
+   "z": 1.389,
+   "y": 7.9,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": 6.45,
+   "y": 8.5,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 CEILING ROOM",
+   "kind": "light",
+   "z": 12.7,
+   "y": 9.7,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "17 영사막 SCREEN (고정)",
+   "kind": "fly",
+   "z": -8.798,
+   "y": 9.08,
+   "x0": -7.265,
+   "x1": 7.265,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "16 장치봉 7 (검정 배경막)",
+   "kind": "fly",
+   "z": -8.189,
+   "y": 9.08,
+   "x0": -9.515,
+   "x1": 9.515,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  },
+  {
+   "name": "15 장치봉 6",
+   "kind": "fly",
+   "z": -7.789,
+   "y": 9.08,
+   "x0": -9.515,
+   "x1": 9.515,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  },
+  {
+   "name": "11 천장음향반사판 2",
+   "kind": "fly",
+   "z": -5.785,
+   "y": 9.08,
+   "x0": -9.515,
+   "x1": 9.515,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  },
+  {
+   "name": "10 장치봉 5",
+   "kind": "fly",
+   "z": -5.127,
+   "y": 9.08,
+   "x0": -9.515,
+   "x1": 9.515,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  },
+  {
+   "name": "9 장치봉 4",
+   "kind": "fly",
+   "z": -4.735,
+   "y": 9.08,
+   "x0": -9.515,
+   "x1": 9.515,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  },
+  {
+   "name": "6 장치봉 3",
+   "kind": "fly",
+   "z": -2.899,
+   "y": 9.08,
+   "x0": -9.515,
+   "x1": 9.515,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  },
+  {
+   "name": "5 천장음향반사판 1",
+   "kind": "fly",
+   "z": -2.374,
+   "y": 9.08,
+   "x0": -9.515,
+   "x1": 9.515,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  },
+  {
+   "name": "4 장치봉 2",
+   "kind": "fly",
+   "z": -1.926,
+   "y": 9.08,
+   "x0": -9.515,
+   "x1": 9.515,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.378,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 5.06,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.06,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "덧마루 6×4자(1800×1200)×150 30, 받침통 1×1.5자 150 45·300 10, ㄷ꺾쇠 97, 합창단 4단 5, 댄스플로어 1500×16000 4·2000×18000 2 (지영희홀_기술자료 및 부대장비.pdf p9~p11)",
+  "stock_legs": "망사막 W15000×H8000 1(검정 샤크투스), 막봉 ⌀21 L3610 6·L1170 1, 머리막·다리막·흑막·끌막 보유 없음(«-») (지영희홀_기술자료 및 부대장비.pdf p10)"
+ },
+ "lights": [
+  {
+   "t": "Marumo FQB-1000 Fresnel 1kW",
+   "c": 92,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Source Four 36° 750W",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 15~30° 750W",
+   "c": 36,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 25~50° 750W",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "Horizont Light 500W",
+   "c": 48,
+   "k": ""
+  },
+  {
+   "t": "Lower Horizont Light 4kW (8 Lamps)",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Coemar Infinity Spot M",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "JB Lighting A8 RGBW",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Ushio XPS-1004SR/e Follow Spot",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Robert Juliat TOPAZE 990 Follow Spot 1200W",
+   "c": 1,
+   "k": "follow"
+  }
+ ]
+}

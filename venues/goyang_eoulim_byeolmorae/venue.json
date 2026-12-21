@@ -1,0 +1,512 @@
+{
+ "id": "goyang_eoulim_byeolmorae",
+ "name": "고양 어울림누리 별모래극장",
+ "glb": "venues/goyang_eoulim_byeolmorae/goyang_eoulim_byeolmorae.glb",
+ "region": "경기 고양시",
+ "kind": "proscenium",
+ "seats_spec": 366,
+ "seats_built": 366,
+ "fixtures_built": 0,
+ "info": "고양 어울림누리 별모래극장 — 조사(spec.json) 기반 자동 생성. 좌석 366석. ⚠️ 실측 아님. ⚠️ 좌석 배치도 없음 → 열·좌석 배분 가정. 배튼 위치는 단면 라벨 판독(±0.3). 조명 목록 없음. 마감색 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.7,
+ "screen": [
+  0,
+  2.6,
+  -5.29
+ ],
+ "dims": {
+  "name": "고양 어울림누리 별모래극장",
+  "stageW": 29.05,
+  "stageD": 10.58,
+  "stageH": 1.0,
+  "apronD": 1.85,
+  "proW": 13.25,
+  "proH": 5.4,
+  "houseW": 21.0,
+  "houseD": 15.6,
+  "ceilH": 13.3
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2e2b2a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2e2b2a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3d3a38",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#252322",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#d1445b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 18.6,
+ "hang_h": 14.1,
+ "assumed_keys": [],
+ "assumption_count": 12,
+ "sources": [
+  "stage_Device.pdf p2 별모래극장 주요치수 (2023.01)",
+  "stage_Knowledge_BaseKR_202306.pdf p19 별모래극장 기술자료",
+  "stage_Profile.pdf (무대 단면도, 1/60 A1 표기 — A3 100dpi 렌더 32.2px/m: 면막 x450 ~ 백막 x140 = 9,620)",
+  "stage_Machinery_List_2023062.pdf (상부 무대기계 40항)",
+  "stage_Floor_Plan.pdf (무대 평면)",
+  "stage_Knowledge_BaseEN.pdf (어울림극장 위주)"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 366석 (spec seats_total=366)",
+  "라인셋 32개 (배튼 높이 [가정] 7.6m)",
+  "[가정] 32 APRON LIGHT (CEILING LIGHT BATTEN) 높이 없음 → 7.6m",
+  "[가정] 04 BORDER LIGHT 01 높이 없음 → 7.6m",
+  "[가정] 05 SUSPENSION LIGHT 01 높이 없음 → 7.6m",
+  "[가정] 10 BORDER LIGHT 02 높이 없음 → 7.6m",
+  "[가정] 11 SUSPENSION LIGHT 02 높이 없음 → 7.6m",
+  "[가정] 20 SUSPENSION LIGHT 03 높이 없음 → 7.6m",
+  "[가정] 24 UPPER HORIZONT LIGHT 높이 없음 → 7.6m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "32 APRON LIGHT (CEILING LIGHT BATTEN)",
+   "kind": "light",
+   "z": 1.6,
+   "y": 7.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "04 BORDER LIGHT 01",
+   "kind": "light",
+   "z": -0.93,
+   "y": 7.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "05 SUSPENSION LIGHT 01",
+   "kind": "light",
+   "z": -1.34,
+   "y": 7.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "10 BORDER LIGHT 02",
+   "kind": "light",
+   "z": -3.45,
+   "y": 7.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "11 SUSPENSION LIGHT 02",
+   "kind": "light",
+   "z": -3.94,
+   "y": 7.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "20 SUSPENSION LIGHT 03",
+   "kind": "light",
+   "z": -6.8,
+   "y": 7.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "24 UPPER HORIZONT LIGHT",
+   "kind": "light",
+   "z": -8.11,
+   "y": 7.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "01 MAIN CURTAIN",
+   "kind": "fly",
+   "z": 0.0,
+   "y": 7.6,
+   "x0": -7.9,
+   "x1": 7.9,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "02 DRAW CURTAIN 1",
+   "kind": "fly",
+   "z": -0.31,
+   "y": 7.6,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "03 SET BATTEN 01",
+   "kind": "fly",
+   "z": -0.55,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "06 U.S.R.BOARD 01",
+   "kind": "fly",
+   "z": -1.8,
+   "y": 7.6,
+   "x0": -7.05,
+   "x1": 7.05,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "07 SET BATTEN 02",
+   "kind": "fly",
+   "z": -2.36,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "08 SET BATTEN 03",
+   "kind": "fly",
+   "z": -2.67,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "09 DRAW CURTAIN 2",
+   "kind": "fly",
+   "z": -3.04,
+   "y": 7.6,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "12 SET BATTEN 04",
+   "kind": "fly",
+   "z": -4.19,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "13 SET BATTEN 05",
+   "kind": "fly",
+   "z": -4.47,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "14 SCREEN",
+   "kind": "fly",
+   "z": -4.75,
+   "y": 7.6,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "15 SET BATTEN 06",
+   "kind": "fly",
+   "z": -5.09,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "16 U.S.R.BOARD 02",
+   "kind": "fly",
+   "z": -5.53,
+   "y": 7.6,
+   "x0": -7.05,
+   "x1": 7.05,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "17 DRAW CURTAIN 3",
+   "kind": "fly",
+   "z": -5.96,
+   "y": 7.6,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "18 SET BATTEN 07",
+   "kind": "fly",
+   "z": -6.24,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "19 SET BATTEN 08",
+   "kind": "fly",
+   "z": -6.52,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "21 SET BATTEN 09",
+   "kind": "fly",
+   "z": -7.11,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "22 SET BATTEN 10",
+   "kind": "fly",
+   "z": -7.39,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "23 FRONT S.R.BOARD",
+   "kind": "fly",
+   "z": -7.67,
+   "y": 7.6,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "25 DRAW CURTAIN 4",
+   "kind": "fly",
+   "z": -8.63,
+   "y": 7.6,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "26 SET BATTEN 11",
+   "kind": "fly",
+   "z": -8.91,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "27 SET BATTEN 12",
+   "kind": "fly",
+   "z": -9.13,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "28 SET BATTEN 13",
+   "kind": "fly",
+   "z": -9.08,
+   "y": 7.6,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "29 HORIZONT CURTAIN (WHITE)",
+   "kind": "fly",
+   "z": -9.62,
+   "y": 7.6,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "30 HORIZONT CURTAIN (BLACK)",
+   "kind": "fly",
+   "z": -9.94,
+   "y": 7.6,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.58,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 7.9,
+   "src": "stage_Knowledge_BaseKR_202306.pdf p19 별모래극장 기술자료 «하수 프로세니움에서 하수 무대벽면 7.9m»",
+   "assumed": false
+  },
+  "R": {
+   "w": 7.9,
+   "src": "stage_Knowledge_BaseKR_202306.pdf p19 별모래극장 기술자료 «상수 … 7.9m»",
+   "assumed": false
+  },
+  "legs": {
+   "w": 2.5,
+   "h": 7.2,
+   "pairs": 4,
+   "src": "stage_Device.pdf p1 «다리막 18,500 x 7,200 조 4» (폭은 [가정])",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "stage_Device.pdf p3 덧마루 현황",
+  "stock_legs": "stage_Device.pdf p1: 다리막 4조·머리막 4조·흑막·백막·스크린·사막 2"
+ },
+ "lights": []
+}

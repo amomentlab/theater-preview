@@ -1,0 +1,463 @@
+{
+ "id": "yongin_keun",
+ "name": "용인문화재단 큰어울마당 (용인시평생학습관)",
+ "glb": "venues/yongin_keun/yongin_keun.glb",
+ "region": "경기 용인시",
+ "kind": "proscenium",
+ "seats_spec": 542,
+ "seats_built": 542,
+ "fixtures_built": 0,
+ "info": "용인문화재단 큰어울마당 (용인시평생학습관) — 조사(spec.json) 기반 자동 생성. 좌석 542석. ⚠️ 실측 아님. ⚠️ 좌석 수·배치도·객석 평면 없음 → 열당 좌석과 객석 폭 가정. 배튼 위치는 범례 지시선 판독. 조명 목록 없음",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.4,
+ "screen": [
+  0,
+  2.6,
+  -5.625
+ ],
+ "dims": {
+  "name": "용인문화재단 큰어울마당 (용인시평생학습관)",
+  "stageW": 21.02,
+  "stageD": 11.25,
+  "stageH": 1.0,
+  "apronD": 3.98,
+  "proW": 11.0,
+  "proH": 6.3,
+  "houseW": 22.0,
+  "houseD": 25.6,
+  "ceilH": 14.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3f38",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2c2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 17.35,
+ "hang_h": 16.5,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 15,
+ "sources": [
+  "keun_plan.pdf (STAGE PLAN, 벡터 — 150dpi 렌더 «16,200» 698px = 43.1px/m)",
+  "keun_section.pdf (STAGE SECTION, 벡터 — 150dpi 렌더 «36,550» 1255px = 34.3px/m)",
+  "keun_stage_equip.pdf"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 542석 (spec seats_total=542)",
+  "라인셋 28개 (배튼 높이 [가정] 8.5m)",
+  "[가정] APRON STAGE LIGHT BATTEN 높이 없음 → 8.5m",
+  "[가정] NO.1 SUSPENSION LIGHT BATTEN 높이 없음 → 8.5m",
+  "[가정] NO.2 SUSPENSION LIGHT BATTEN 높이 없음 → 8.5m",
+  "[가정] NO.3 SUSPENSION LIGHT BATTEN 높이 없음 → 8.5m",
+  "[가정] UPPER HORIZONT LIGHT BATTEN 높이 없음 → 8.5m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "APRON STAGE LIGHT BATTEN",
+   "kind": "light",
+   "z": 0.81,
+   "y": 8.5,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -1.25,
+   "y": 8.5,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -4.01,
+   "y": 8.5,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -6.75,
+   "y": 8.5,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "UPPER HORIZONT LIGHT BATTEN",
+   "kind": "light",
+   "z": -7.15,
+   "y": 8.5,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SAFETY CURTAIN",
+   "kind": "fly",
+   "z": -0.26,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "CONTOUR CURTAIN",
+   "kind": "fly",
+   "z": -0.56,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 FLY SET BATTEN (H. CURTAIN)",
+   "kind": "fly",
+   "z": -0.86,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 FLY SET BATTEN (S. CURTAIN)",
+   "kind": "fly",
+   "z": -1.67,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 CEILING SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -2.16,
+   "y": 8.5,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 HEAD CURTAIN BATTEN",
+   "kind": "fly",
+   "z": -2.65,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -2.83,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.4 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -3.13,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FRONT SCREEN",
+   "kind": "fly",
+   "z": -3.5,
+   "y": 8.5,
+   "x0": -5.75,
+   "x1": 5.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.5 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -4.41,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.6 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -4.71,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.7 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.01,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 CEILING SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -5.5,
+   "y": 8.5,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.8 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.73,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 HEAD CURTAIN BATTEN",
+   "kind": "fly",
+   "z": -5.96,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.9 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -6.29,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.10 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -7.56,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 CEILING SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -7.96,
+   "y": 8.5,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.11 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -8.31,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FRONT SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -8.93,
+   "y": 8.5,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.12 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -9.35,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.13 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -9.65,
+   "y": 8.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -11.25,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.96,
+   "src": "keun_plan.pdf (STAGE PLAN, 벡터 — 150dpi 렌더 «16,200» 698px = 43.1px/m) 중심선 x688 → 왼벽 x237 = 10.46 − 5.5 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.06,
+   "src": "keun_plan.pdf (STAGE PLAN, 벡터 — 150dpi 렌더 «16,200» 698px = 43.1px/m) 중심선 → 오른벽 x1143 = 10.56 − 5.5 [계산]",
+   "assumed": false
+  },
+  "legs": {
+   "w": 4.0,
+   "h": 8.0,
+   "pairs": 4,
+   "src": "keun_stage_equip.pdf «다리막(Black Legs) 4000×8000 4조»",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "keun_stage_equip.pdf: 배경막 15800×7800 흑·백, 샤막 2, 머리막 14000×2400 3, 다리막 4000×8000 4조, 영사막 11500×6400"
+ },
+ "lights": []
+}

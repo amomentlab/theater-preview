@@ -1,0 +1,526 @@
+{
+ "id": "hanam_arang",
+ "name": "하남문화예술회관 아랑홀 (Hanam Arts Center Arang Hall)",
+ "glb": "venues/hanam_arang/hanam_arang.glb",
+ "region": "경기 하남시",
+ "kind": "proscenium",
+ "seats_spec": 355,
+ "seats_built": 355,
+ "fixtures_built": 0,
+ "info": "하남문화예술회관 아랑홀 (Hanam Arts Center Arang Hall) — 조사(spec.json) 기반 자동 생성. 좌석 355석. ⚠️ 실측 아님. ⚠️ 좌석배치도가 없어 2~18열 좌석 수는 공식 355에 맞춘 가정. 프로시니엄 높이는 가정(도면 치수 없음). 배튼 높이 가정. 마감색 가정",
+ "light_note": "조명: 보유 173대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.4,
+ "screen": [
+  0,
+  2.3600000000000003,
+  -6.1
+ ],
+ "dims": {
+  "name": "하남문화예술회관 아랑홀 (Hanam Arts Center Arang Hall)",
+  "stageW": 22.3,
+  "stageD": 12.2,
+  "stageH": 0.76,
+  "apronD": 0.37,
+  "proW": 12.0,
+  "proH": 7.5,
+  "houseW": 15.1,
+  "houseD": 14.85,
+  "ceilH": 8.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#795e48",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 173,
+ "fit_depth": null,
+ "grid_h": 11.3,
+ "hang_h": 11.56,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 14,
+ "sources": [
+  "arang_equip_2022.pdf (극장기술정보 2022.02)",
+  "arang_plan_section.pdf (평면도·단면도 2019, 한국극장제도표준)"
+ ],
+ "build_log": [
+  "좌석 생성 355석 (spec seats_total=355)",
+  "라인셋 23개 (배튼 높이 [가정] 9.46m)",
+  "[가정] 조명봉1(#1 Light Batten) 높이 없음 → 9.46m",
+  "[가정] 조명봉2(#2 Light Batten) 높이 없음 → 9.46m",
+  "[가정] 조명봉3(#3 Light Batten) 높이 없음 → 9.46m",
+  "[가정] 하늘막상단조명(Upper CYC. Light) 높이 없음 → 9.46m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 173"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명(Apron Light)",
+   "kind": "light",
+   "z": 0.805,
+   "y": 8.0,
+   "x0": -6.27,
+   "x1": 6.27,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉1(#1 Light Batten)",
+   "kind": "light",
+   "z": -2.454,
+   "y": 9.46,
+   "x0": -7.02,
+   "x1": 7.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉2(#2 Light Batten)",
+   "kind": "light",
+   "z": -5.454,
+   "y": 9.46,
+   "x0": -7.025,
+   "x1": 7.025,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉3(#3 Light Batten)",
+   "kind": "light",
+   "z": -7.858,
+   "y": 9.46,
+   "x0": -7.02,
+   "x1": 7.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명(Upper CYC. Light)",
+   "kind": "light",
+   "z": -9.146,
+   "y": 9.46,
+   "x0": -7.02,
+   "x1": 7.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "01 현수막봉(Placard Batten)",
+   "kind": "fly",
+   "z": -0.715,
+   "y": 9.46,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "02 면막(Main Curtain)",
+   "kind": "fly",
+   "z": -1.11,
+   "y": 9.46,
+   "x0": -7.475,
+   "x1": 7.475,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "03 하우스커튼(House Curtain)",
+   "kind": "fly",
+   "z": -1.427,
+   "y": 9.46,
+   "x0": -7.895,
+   "x1": 7.895,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "04 장치봉1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -1.677,
+   "y": 9.46,
+   "x0": -7.025,
+   "x1": 7.025,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "05 끌막1(#1 Draw Curtain)",
+   "kind": "fly",
+   "z": -1.962,
+   "y": 9.46,
+   "x0": -7.51,
+   "x1": 7.51,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "07 장치봉2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -2.896,
+   "y": 9.46,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "08 천장음향반사판1",
+   "kind": "fly",
+   "z": -3.266,
+   "y": 9.46,
+   "x0": -5.83,
+   "x1": 5.83,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "09 장치봉3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -3.809,
+   "y": 9.46,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "10 장치봉4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -4.13,
+   "y": 9.46,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "11 장치봉5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -4.398,
+   "y": 9.46,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "12 끌막2(#2 Draw Curtain)",
+   "kind": "fly",
+   "z": -4.689,
+   "y": 9.46,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "13 영사막(Screen)",
+   "kind": "fly",
+   "z": -4.97,
+   "y": 9.46,
+   "x0": -6.53,
+   "x1": 6.53,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "15 장치봉6(#6 Set Batten)",
+   "kind": "fly",
+   "z": -5.905,
+   "y": 9.46,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "16 장치봉7(#7 Set Batten)",
+   "kind": "fly",
+   "z": -6.2,
+   "y": 9.46,
+   "x0": -7.01,
+   "x1": 7.01,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "17 장치봉8(#8 Set Batten)",
+   "kind": "fly",
+   "z": -6.503,
+   "y": 9.46,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "18 천장음향반사판2",
+   "kind": "fly",
+   "z": -6.919,
+   "y": 9.46,
+   "x0": -5.195,
+   "x1": 5.195,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "19 끌막3(#3 Draw Curtain)",
+   "kind": "fly",
+   "z": -7.417,
+   "y": 9.46,
+   "x0": -7.505,
+   "x1": 7.505,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "21 장치봉9(#9 Set Batten)",
+   "kind": "fly",
+   "z": -8.315,
+   "y": 9.46,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "22 후면음향반사판",
+   "kind": "fly",
+   "z": -8.854,
+   "y": 9.46,
+   "x0": -5.405,
+   "x1": 5.405,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "24 장치봉10(#10 Set Batten)",
+   "kind": "fly",
+   "z": -9.608,
+   "y": 9.46,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "25 장치봉11(#11 Set Batten)",
+   "kind": "fly",
+   "z": -9.986,
+   "y": 9.46,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "26 끌막4(#4 Draw Curtain)",
+   "kind": "fly",
+   "z": -10.262,
+   "y": 9.46,
+   "x0": -7.51,
+   "x1": 7.51,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "27 하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -10.558,
+   "y": 9.46,
+   "x0": -7.02,
+   "x1": 7.02,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.2,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.4,
+   "src": "12.4 − 6.0 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.9,
+   "src": "9.9 − 6.0 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "사각덧마루 여러 크기(높이 147mm) — arang_equip_2022.pdf (극장기술정보 2022.02, 한문연 양식 10쪽) p3 표",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ADB F201 Fresnel 2kW",
+   "c": 32,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Source Four 10° (천장투광실)",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36°",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 50°",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 15~30° (천장투광실)",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 25~50°",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source PAR 750W",
+   "c": 50,
+   "k": "par"
+  },
+  {
+   "t": "Upper Horizont CYC Light 500W",
+   "c": 36,
+   "k": "cyc"
+  },
+  {
+   "t": "San-Ei XPS-1003SR1 follow",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Martin Atomic 3000 Strobe (검단홀 공유)",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "High End F-100 Fog (공유)",
+   "c": 4,
+   "k": "haze"
+  },
+  {
+   "t": "Look Unique Haze (공유)",
+   "c": 2,
+   "k": "haze"
+  }
+ ]
+}

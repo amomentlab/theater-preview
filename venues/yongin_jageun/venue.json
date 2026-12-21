@@ -1,0 +1,249 @@
+{
+ "id": "yongin_jageun",
+ "name": "용인문화재단 평생학습관 작은어울마당 (Yongin Jageun Eoulmadang)",
+ "glb": "venues/yongin_jageun/yongin_jageun.glb",
+ "region": "경기 용인시",
+ "kind": "proscenium",
+ "seats_spec": 162,
+ "seats_built": 162,
+ "fixtures_built": 0,
+ "info": "용인문화재단 평생학습관 작은어울마당 (Yongin Jageun Eoulmadang) — 조사(spec.json) 기반 자동 생성. 좌석 162석. ⚠️ 실측 아님. ⚠️ 앞줄 18석은 평면도 직사각형을 좌석으로 본 [가정]. 단면도(10열)와 평면도(8열+1) 열 수가 다르다. 마감색 사진 없음",
+ "light_note": "조명: 보유 27대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 3.55,
+ "screen": [
+  0,
+  2.025,
+  -1.8
+ ],
+ "dims": {
+  "name": "용인문화재단 평생학습관 작은어울마당 (Yongin Jageun Eoulmadang)",
+  "stageW": 10.33,
+  "stageD": 3.6,
+  "stageH": 0.42,
+  "apronD": 0.0,
+  "proW": 10.33,
+  "proH": 3.02,
+  "houseW": 12.6,
+  "houseD": 11.1,
+  "ceilH": 4.15
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 27,
+ "fit_depth": null,
+ "grid_h": 3.72,
+ "hang_h": 4.11,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 5,
+ "sources": [
+  "wo_small_01.pdf 무대평면도(STAGE PLAN)",
+  "wo_small_02.pdf 무대단면도(STAGE SECTION)",
+  "wo_small_03.pdf 조명 회로도(Circuit Plan)",
+  "wo_small_06.pdf 무대 장비 목록",
+  "wo_small_07.pdf 조명 장비 목록",
+  "wo_small_08.pdf 음향 장비 목록"
+ ],
+ "build_log": [
+  "좌석 생성 162석 (spec seats_total=162)",
+  "라인셋 5개 (배튼 높이 [가정] 4.65m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 27"
+ ],
+ "rig": [
+  {
+   "name": "CEILING (APRON STAGE LIGHT BATTEN)",
+   "kind": "light",
+   "z": 2.15,
+   "y": 4.14,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -2.22,
+   "y": 4.1,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2 PLACARD BATTEN",
+   "kind": "fly",
+   "z": -0.62,
+   "y": 4.64,
+   "x0": -4.9,
+   "x1": 4.9,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "3 HEAD CURTAIN BATTEN",
+   "kind": "fly",
+   "z": -1.13,
+   "y": 4.64,
+   "x0": -4.9,
+   "x1": 4.9,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "4 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -1.53,
+   "y": 4.64,
+   "x0": -4.9,
+   "x1": 4.9,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "6 FLAG BATTEN",
+   "kind": "fly",
+   "z": -2.95,
+   "y": 4.64,
+   "x0": -4.65,
+   "x1": 4.65,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "7 ROLL SCREEN",
+   "kind": "fly",
+   "z": -3.23,
+   "y": 4.64,
+   "x0": -4.65,
+   "x1": 4.65,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -3.6,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "영사막 White 1EA 고정형(롤) (wo_small_06.pdf p1)"
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four 750W 26°",
+   "c": 2,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 36°",
+   "c": 1,
+   "k": "ers"
+  },
+  {
+   "t": "KOREA Fresnel 1kW",
+   "c": 24,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Sensor+ 디머 5kW",
+   "c": 44,
+   "k": ""
+  },
+  {
+   "t": "COMPULITE Photon 콘솔",
+   "c": 1,
+   "k": ""
+  }
+ ]
+}

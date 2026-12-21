@@ -1,0 +1,224 @@
+{
+ "id": "paju_solgaram",
+ "name": "파주 솔가람아트홀 (Paju Solgaram Art Hall)",
+ "glb": "venues/paju_solgaram/paju_solgaram.glb",
+ "region": "경기 파주시",
+ "kind": "proscenium",
+ "seats_spec": 300,
+ "seats_built": 300,
+ "fixtures_built": 26,
+ "info": "파주 솔가람아트홀 (Paju Solgaram Art Hall) — 조사(spec.json) 기반 자동 생성. 좌석 300석. ⚠️ 실측 아님. ⚠️ 연주홀(프로시니엄 없음) — 반사판 무대를 프로시니엄 틀로 근사. 좌석 수는 조사표 값, 열당 좌석은 가정. 마감색 가정",
+ "light_note": "조명: 보유 26대 · 모델에 26대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.35,
+  -3.1
+ ],
+ "dims": {
+  "name": "파주 솔가람아트홀 (Paju Solgaram Art Hall)",
+  "stageW": 10.5,
+  "stageD": 6.2,
+  "stageH": 0.75,
+  "apronD": 2.8,
+  "proW": 10.5,
+  "proH": 6.2,
+  "houseW": 29.0,
+  "houseD": 14.2,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a4030",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a4030",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ba8f63",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#6a5240",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 26,
+ "fit_depth": null,
+ "grid_h": 9.5,
+ "hang_h": 7.95,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 12,
+ "sources": [
+  "unzip/장비현황 및 도면/솔가람아트홀 무대장치 평면도.pdf (POS-MK-02, 2013.12, A3 1/150, 벡터 — «29700» 으로 축척 19.5px/m@75dpi)",
+  "unzip/장비현황 및 도면/솔가람아트홀 무대장치 단면도.pdf (POS-MK-01, A3 1/100, 벡터 — «27800» 으로 축척 28.4px/m@75dpi, 확대 60.6px/m@160dpi)",
+  "unzip/장비현황 및 도면/1.조명 장비목록_솔가람 아트홀.pdf",
+  "unzip/장비현황 및 도면/1.음향영상_장비현황_솔가람 아트홀.pdf"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 300석 (spec seats_total=300)",
+  "라인셋 3개 (배튼 높이 [가정] 8.15m)",
+  "조명기 26대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 26"
+ ],
+ "rig": [
+  {
+   "name": "4. CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": 4.4,
+   "y": 6.95,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": false,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "6. DOWN LIGHT (음향 반사판)",
+   "kind": "light",
+   "z": -2.6,
+   "y": 6.3,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": false,
+   "count": 14,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1. PLACARD BATTEN",
+   "kind": "fly",
+   "z": -0.5,
+   "y": 8.15,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "2. SET BATTEN",
+   "kind": "fly",
+   "z": -5.45,
+   "y": 8.15,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "3. ROLL SCREEN (6,000×5,000)",
+   "kind": "fly",
+   "z": -5.7,
+   "y": 8.15,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.2,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "연주홀 — 소대 없음 (양옆 대기실 문)",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "같음",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ELATION KL FRESNEL 8 (LED Fresnel)",
+   "c": 6,
+   "k": "fresnel"
+  },
+  {
+   "t": "LEVITON LEO LED Ellipsoidal 15°~30°",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "CAMEO F2 T (LED Fresnel)",
+   "c": 14,
+   "k": "fresnel"
+  }
+ ]
+}

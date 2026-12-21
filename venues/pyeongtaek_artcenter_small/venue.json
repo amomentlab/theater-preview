@@ -1,0 +1,301 @@
+{
+ "id": "pyeongtaek_artcenter_small",
+ "name": "평택아트센터 소공연장 (Pyeongtaek Arts Center Small Theater)",
+ "glb": "venues/pyeongtaek_artcenter_small/pyeongtaek_artcenter_small.glb",
+ "region": "경기 평택시",
+ "kind": "blackbox",
+ "seats_spec": 305,
+ "seats_built": 301,
+ "fixtures_built": 20,
+ "info": "평택아트센터 소공연장 (Pyeongtaek Arts Center Small Theater) — 조사(spec.json) 기반 자동 생성. 좌석 301석. ⚠️ 실측 아님. ⚠️ 이동식 1~3열 위치, 수납·고정 객석 높이, 갤러리 높이는 단면 근사 판독이다. 조명 CEILING 2·3 이 어느 배튼인지 자료가 없어 천장 칸 순서로 짝지었다. 사진이 없어 마감색 가정",
+ "light_note": "조명: 보유 75대 · 모델에 20대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.4,
+ "screen": [
+  0,
+  1.6,
+  -3.5
+ ],
+ "dims": {
+  "name": "평택아트센터 소공연장 (Pyeongtaek Arts Center Small Theater)",
+  "stageW": 14.0,
+  "stageD": 7.0,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 14.0,
+  "proH": 9.0,
+  "houseW": 18.1,
+  "houseD": 14.7,
+  "ceilH": 10.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2c",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#202022",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#151517",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#2a2b2e",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 75,
+ "fit_depth": null,
+ "grid_h": 10.0,
+ "hang_h": 9.0,
+ "assumed_keys": [],
+ "assumption_count": 15,
+ "sources": [
+  "평택아트센터 소공연장 평면도 PDF.pdf",
+  "평택아트센터 소공연장 단면도 PDF.pdf",
+  "평택아트센터 기술 자료 [무대]_소공연장.pdf",
+  "평택아트센터 기술 자료 [기계]_소공연장.pdf",
+  "평택아트센터 기술 자료 [조명]_소공연장.pdf",
+  "평택아트센터 기술 자료 [음향]_소공연장.pdf (안 읽음 — 걸이 무관)",
+  "평택아트센터 공연장 좌석배치도(대관 홈페이지 게시용).xlsx «소공연장(307석)» 시트"
+ ],
+ "build_log": [
+  "좌석 생성 301석 (spec seats_total=305)",
+  "라인셋 16개 (배튼 높이 [가정] 10.2m)",
+  "조명기 20대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 75"
+ ],
+ "rig": [
+  {
+   "name": "CEILING 2 (Ceiling Front)",
+   "kind": "light",
+   "z": 4.511,
+   "y": 9.0,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": 10,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "CEILING 3 (Ceiling Front)",
+   "kind": "light",
+   "z": 8.711,
+   "y": 9.0,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": 10,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.9 SET BATTEN (전동 스크린/CYC·흑막)",
+   "kind": "fly",
+   "z": -6.514,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "NO.8 SET BATTEN",
+   "kind": "fly",
+   "z": -5.614,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "NO.7 SET BATTEN",
+   "kind": "fly",
+   "z": -4.914,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "NO.6 SET BATTEN",
+   "kind": "fly",
+   "z": -4.564,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "NO.5 SET BATTEN",
+   "kind": "fly",
+   "z": -3.964,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "NO.4 SET BATTEN",
+   "kind": "fly",
+   "z": -3.364,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "NO.3 SET BATTEN",
+   "kind": "fly",
+   "z": -2.764,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "NO.2 SET BATTEN",
+   "kind": "fly",
+   "z": -2.164,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "NO.1 SET BATTEN",
+   "kind": "fly",
+   "z": -0.189,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "NO.1 APRON BATTEN",
+   "kind": "fly",
+   "z": 0.311,
+   "y": 10.2,
+   "x0": -6.2,
+   "x1": 6.2,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "SIDE CURTAIN (L,R)",
+   "kind": "fly",
+   "z": 0.0,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -7.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": {
+   "w": 2.4,
+   "h": 8.0,
+   "pairs": 2,
+   "src": "평택아트센터 기술 자료 [무대]_소공연장.pdf p4 «다리막 2,400L × 8,000H 4(2조)»",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "덧마루 900×1800×150 14·900×2700×150 14, 받침통 300×450×150 40, ㄷ꺽쇠 50, 댄스플로어 1.2t 1500×12000 19 (평택아트센터 기술 자료 [무대]_소공연장.pdf p4)",
+  "stock_legs": "머리막 14,000×1,200 2·12,000×1,200 2, 다리막 2,400×8,000 4(2조), CYC 배경막 블랙 16,700×8,500 1·화이트 16,700×8,000 1, 전동 롤스크린 10,000×8,500 1(고정), 스크린 14,000×8,500 1 (평택아트센터 기술 자료 [무대]_소공연장.pdf p4)"
+ },
+ "lights": [
+  {
+   "t": "ELATION KL Fresnel 6 LED 160W 15~38°",
+   "c": 30,
+   "k": "fresnel"
+  },
+  {
+   "t": "Martin ELP CL ERS 26° 259W",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "Martin ELP CL ERS 36° 259W",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "Martin ELP CL Zoom ERS 25~50° 259W",
+   "c": 30,
+   "k": "ers"
+  },
+  {
+   "t": "USHIO Follow Spot 3000W XENON",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Antari HZ-500 Hazer",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

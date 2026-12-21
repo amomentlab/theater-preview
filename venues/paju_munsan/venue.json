@@ -1,0 +1,570 @@
+{
+ "id": "paju_munsan",
+ "name": "파주 문산행복센터 대공연장 (Paju Munsan Community Center Arthall)",
+ "glb": "venues/paju_munsan/paju_munsan.glb",
+ "region": "경기 파주시",
+ "kind": "proscenium",
+ "seats_spec": 429,
+ "seats_built": 429,
+ "fixtures_built": 128,
+ "info": "파주 문산행복센터 대공연장 (Paju Munsan Community Center Arthall) — 조사(spec.json) 기반 자동 생성. 좌석 429석. ⚠️ 실측 아님. ⚠️ 무대 기술표 없음 → 도면 판독. 배튼 이름 배정 가정(판독 17줄 vs 범례 15). 좌석 층별 나눔·열별 수 가정. 공식 좌석 수 429 는 조사표 값. 마감 가정",
+ "light_note": "조명: 보유 186대 · 모델에 128대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.4,
+ "screen": [
+  0,
+  2.1500000000000004,
+  -4.95
+ ],
+ "dims": {
+  "name": "파주 문산행복센터 대공연장 (Paju Munsan Community Center Arthall)",
+  "stageW": 18.8,
+  "stageD": 9.9,
+  "stageH": 0.55,
+  "apronD": 1.3,
+  "proW": 14.4,
+  "proH": 7.93,
+  "houseW": 17.0,
+  "houseD": 20.0,
+  "ceilH": 14.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3836",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#d0ccc4",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff4f5b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 186,
+ "fit_depth": null,
+ "grid_h": 19.2,
+ "hang_h": 18.95,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 43,
+ "sources": [
+  "파주문화재단 문산행복센터 대공연장 무대도면.pdf",
+  "1.조명_장비현황_문산 대공연장.pdf",
+  "1.음향영상_장비현황_문산 대공연장.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 429석 (spec seats_total=429)",
+  "라인셋 22개 (배튼 높이 [가정] 9.68m)",
+  "[가정] Apron Sus (APRON LIGHT BATTEN) 높이 없음 → 9.68m",
+  "[가정] No.1 Sus 높이 없음 → 9.68m",
+  "[가정] No.2 Sus 높이 없음 → 9.68m",
+  "[가정] No.3 Sus 높이 없음 → 9.68m",
+  "[가정] Upper CYC (UPPER HORIZONT LIGHT BATTEN) 높이 없음 → 9.68m",
+  "조명기 128대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 186"
+ ],
+ "rig": [
+  {
+   "name": "Apron Sus (APRON LIGHT BATTEN)",
+   "kind": "light",
+   "z": 0.68,
+   "y": 9.68,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.1 Sus",
+   "kind": "light",
+   "z": -1.74,
+   "y": 9.68,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.2 Sus",
+   "kind": "light",
+   "z": -4.12,
+   "y": 9.68,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.3 Sus",
+   "kind": "light",
+   "z": -6.47,
+   "y": 9.68,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper CYC (UPPER HORIZONT LIGHT BATTEN)",
+   "kind": "light",
+   "z": -7.74,
+   "y": 9.68,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": 32,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Side Ladder 좌",
+   "kind": "boom",
+   "z": -3.5,
+   "y": 4.0,
+   "x0": -8.8,
+   "x1": -8.4,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Side Ladder 우",
+   "kind": "boom",
+   "z": -3.5,
+   "y": 4.0,
+   "x0": 8.4,
+   "x1": 8.8,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.1 Ceiling (제1투광실)",
+   "kind": "light",
+   "z": 7.5,
+   "y": 13.5,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.2 Ceiling (제2투광실)",
+   "kind": "light",
+   "z": 17.2,
+   "y": 16.2,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": 16,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Balcony",
+   "kind": "light",
+   "z": 12.0,
+   "y": 7.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Front Side 좌",
+   "kind": "boom",
+   "z": 3.0,
+   "y": 5.0,
+   "x0": -8.7,
+   "x1": -8.3,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Front Side 우",
+   "kind": "boom",
+   "z": 3.0,
+   "y": 5.0,
+   "x0": 8.3,
+   "x1": 8.7,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 SAFETY BATTEN",
+   "kind": "fly",
+   "z": -0.29,
+   "y": 9.68,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "MAIN CURTAIN",
+   "kind": "fly",
+   "z": -0.53,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 1",
+   "kind": "fly",
+   "z": -0.71,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 2",
+   "kind": "fly",
+   "z": -1.24,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 3",
+   "kind": "fly",
+   "z": -2.18,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 4",
+   "kind": "fly",
+   "z": -2.5,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 5",
+   "kind": "fly",
+   "z": -2.8,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 6",
+   "kind": "fly",
+   "z": -3.1,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 7",
+   "kind": "fly",
+   "z": -3.4,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 DRAW BATTEN",
+   "kind": "fly",
+   "z": -3.7,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 8",
+   "kind": "fly",
+   "z": -4.56,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 9",
+   "kind": "fly",
+   "z": -4.85,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 10",
+   "kind": "fly",
+   "z": -5.15,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 11",
+   "kind": "fly",
+   "z": -5.41,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 12",
+   "kind": "fly",
+   "z": -5.68,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 DRAW BATTEN",
+   "kind": "fly",
+   "z": -6.0,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 13",
+   "kind": "fly",
+   "z": -6.91,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 14",
+   "kind": "fly",
+   "z": -7.21,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FLY SET BATTEN 15",
+   "kind": "fly",
+   "z": -8.21,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 HORIZONT BATTEN (WHITE)",
+   "kind": "fly",
+   "z": -8.5,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 HORIZONT BATTEN (BLACK)",
+   "kind": "fly",
+   "z": -8.8,
+   "y": 9.68,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.9,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 2.2,
+   "src": "(18.8 − 14.405)/2 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 2.2,
+   "src": "(18.8 − 14.405)/2 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "LED Fresnel Pioneer 350C Zoom",
+   "c": 50,
+   "k": "fresnel"
+  },
+  {
+   "t": "LED Ellipsoid Profile S300",
+   "c": 32,
+   "k": ""
+  },
+  {
+   "t": "LED Zoom Ellipsoid Honor 300 (White)",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "LED Zoom Ellipsoid Honor 250 (Color)",
+   "c": 24,
+   "k": ""
+  },
+  {
+   "t": "LED CYC RGBW 175W",
+   "c": 32,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Spot Hero 400 BSW",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "Moving Wash LX-1240L",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "Antari HZ-500 Hazer",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "id": "hwaseong_nurim",
+ "name": "화성 모두누림센터 누림아트홀 (Nurim Art Hall)",
+ "glb": "venues/hwaseong_nurim/hwaseong_nurim.glb",
+ "region": "경기 화성시",
+ "kind": "proscenium",
+ "seats_spec": 360,
+ "seats_built": 360,
+ "fixtures_built": 0,
+ "info": "화성 모두누림센터 누림아트홀 (Nurim Art Hall) — 조사(spec.json) 기반 자동 생성. 좌석 360석. ⚠️ 실측 아님. ⚠️ 좌석은 공식 배치도대로, 열 위치·높이는 단면 판독 근사. 소대 좌우(6680/8345) 방향 ⚠️ 확인 필요. 객석 벽 색 가정",
+ "light_note": "조명: 보유 248대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.5100000000000002,
+  -5.21
+ ],
+ "dims": {
+  "name": "화성 모두누림센터 누림아트홀 (Nurim Art Hall)",
+  "stageW": 27.35,
+  "stageD": 10.42,
+  "stageH": 0.91,
+  "apronD": 1.35,
+  "proW": 12.32,
+  "proH": 6.64,
+  "houseW": 21.0,
+  "houseD": 15.14,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3b2a20",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3b2a20",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3634",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2827",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#cb445b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 248,
+ "fit_depth": null,
+ "grid_h": 17.6,
+ "hang_h": 16.81,
+ "assumed_keys": [],
+ "assumption_count": 8,
+ "sources": [
+  "2. 누림아트홀 무대 기술자료(2026.01).pdf",
+  "3. 누림아트홀 조명 기술자료(2026.01).pdf p1",
+  "1. 누림아트홀 일반사항(2026.01).pdf",
+  "nurim_seats.png (공식 좌석배치도 «일반좌석 356 | 휠체어석 4 | 총 좌석 360»)",
+  "누림아트홀 무대 도면(2026.01).dwg (열지 못함)"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 360석 (spec seats_total=360)",
+  "라인셋 24개 (배튼 높이 [가정] 8.75m)",
+  "[가정] 02 APRON LIGHT BATTEN 높이 없음 → 8.75m",
+  "[가정] 05 #1 LIGHT BATTEN 높이 없음 → 8.75m",
+  "[가정] 10 #2 LIGHT BATTEN 높이 없음 → 8.75m",
+  "[가정] 16 #3 LIGHT BATTEN 높이 없음 → 8.75m",
+  "[가정] 19 UPPER HORIZONT LIGHT BATTEN 높이 없음 → 8.75m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 248"
+ ],
+ "rig": [
+  {
+   "name": "02 APRON LIGHT BATTEN",
+   "kind": "light",
+   "z": 0.74,
+   "y": 8.75,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "05 #1 LIGHT BATTEN",
+   "kind": "light",
+   "z": -1.66,
+   "y": 8.75,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "10 #2 LIGHT BATTEN",
+   "kind": "light",
+   "z": -4.88,
+   "y": 8.75,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "16 #3 LIGHT BATTEN",
+   "kind": "light",
+   "z": -8.0,
+   "y": 8.75,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "19 UPPER HORIZONT LIGHT BATTEN",
+   "kind": "light",
+   "z": -9.29,
+   "y": 8.75,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "03 #1 SET BATTEN",
+   "kind": "fly",
+   "z": -0.61,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "04 #1 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -1.08,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "06 #2 SET BATTEN",
+   "kind": "fly",
+   "z": -2.17,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "07 #3 SET BATTEN",
+   "kind": "fly",
+   "z": -2.73,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "08 #1 UPPER SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -3.29,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "24 #3 SIDE SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -3.52,
+   "y": 8.75,
+   "x0": -1.8,
+   "x1": 1.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "09 #2 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -4.11,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "11 #4 SET BATTEN",
+   "kind": "fly",
+   "z": -5.42,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "12 SCREEN",
+   "kind": "fly",
+   "z": -5.77,
+   "y": 8.75,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "13 #5 SET BATTEN",
+   "kind": "fly",
+   "z": -6.43,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "14 #2 UPPER SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -6.8,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "26 #4 SIDE SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -7.03,
+   "y": 8.75,
+   "x0": -1.8,
+   "x1": 1.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "15 #3 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -7.58,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "17 #6 SET BATTEN",
+   "kind": "fly",
+   "z": -8.41,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "18 FRONT SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -8.84,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "20 #7 SET BATTEN",
+   "kind": "fly",
+   "z": -9.76,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "21 #4 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -10.14,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "22 HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -10.45,
+   "y": 8.75,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.42,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.68,
+   "src": "2. 누림아트홀 무대 기술자료(2026.01).pdf p7 Ceiling Machine Plan (줄 사이 간격 숫자 표기) «6680» (도면 오른쪽 = 무대 기준 ⚠️ 좌우 판독 확인 필요)",
+   "assumed": false
+  },
+  "R": {
+   "w": 8.35,
+   "src": "2. 누림아트홀 무대 기술자료(2026.01).pdf p7 Ceiling Machine Plan (줄 사이 간격 숫자 표기) «8345»",
+   "assumed": false
+  },
+  "legs": {
+   "w": 3.0,
+   "h": 8.0,
+   "pairs": 2,
+   "src": "2. 누림아트홀 무대 기술자료(2026.01).pdf p2 «다리막(Draw) 3000 × 8,000 2»",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "2. 누림아트홀 무대 기술자료(2026.01).pdf p2 덧마루·받침통·계단 (규격별)",
+  "stock_legs": "2. 누림아트홀 무대 기술자료(2026.01).pdf p2: 머리막 14,000×3,100 / 다리막 3000×8,000 2 / 전장막 14,000×1,400 등"
+ },
+ "lights": [
+  {
+   "t": "ETC SOURCE FOUR 고정 (19/26/36/50°)",
+   "c": 42,
+   "k": "ers"
+  },
+  {
+   "t": "ETC SOURCE FOUR ZOOM (15~30/25~50°)",
+   "c": 28,
+   "k": "ers"
+  },
+  {
+   "t": "ADB DN105 / DN205 (Fresnel 줌)",
+   "c": 16,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB F101 FRESNEL 1.2kW",
+   "c": 58,
+   "k": "fresnel"
+  },
+  {
+   "t": "PARCAN-64 1kW",
+   "c": 25,
+   "k": "par"
+  },
+  {
+   "t": "PARCAN-46 250W",
+   "c": 24,
+   "k": "par"
+  },
+  {
+   "t": "FDL 500 (HORIZONT)",
+   "c": 32,
+   "k": ""
+  },
+  {
+   "t": "ROBERT FLO-1800 (FOLLOW)",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "MARTIN MAC Quantum Profile",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "MARTIN MAC Aura XB",
+   "c": 12,
+   "k": "mvw"
+  },
+  {
+   "t": "MARTIN ATOMIC 3000 LED (STROBE)",
+   "c": 1,
+   "k": ""
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "id": "michuhol_haksan",
+ "name": "학산소극장 (Haksan Little Theater)",
+ "glb": "venues/michuhol_haksan/michuhol_haksan.glb",
+ "region": "인천 미추홀구",
+ "kind": "blackbox",
+ "seats_spec": 114,
+ "seats_built": 114,
+ "fixtures_built": 0,
+ "info": "학산소극장 (Haksan Little Theater) — 조사(spec.json) 기반 자동 생성. 좌석 114석. ⚠️ 실측 아님. ⚠️ 객석 단 높이·열 간격·좌석 폭은 가정이다(단면도엔 수납 상태만 있음). 사진이 없어 마감색 전부 가정. 보조 16석 미배치",
+ "light_note": "조명: 보유 121대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 5.83,
+ "screen": [
+  0,
+  2.0,
+  -5.36
+ ],
+ "dims": {
+  "name": "학산소극장 (Haksan Little Theater)",
+  "stageW": 9.75,
+  "stageD": 10.72,
+  "stageH": 0.4,
+  "apronD": 0.0,
+  "proW": 9.75,
+  "proH": 7.6,
+  "houseW": 11.75,
+  "houseD": 11.06,
+  "ceilH": 7.6
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2c",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#202022",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#323237",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#6e7788",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#2a2b2e",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 121,
+ "fit_depth": null,
+ "grid_h": 6.03,
+ "hang_h": 6.03,
+ "assumed_keys": [],
+ "assumption_count": 10,
+ "sources": [
+  "학산소극장 무대평면.pdf (1/40 A1, 학산문화원 theater_drawing.zip)",
+  "학산소극장 무대단면.pdf (1/40 A1)",
+  "학산 소극장 상부 조명 회로도.pdf (2015.08)",
+  "학산 소극장 조명 기본패치.pdf",
+  "theatre_evacuation.pdf (피난안내도)",
+  "equipment.xlsx (조명·음향·무대 장비현황)",
+  "theater_rent_seat.jpg (좌석배치도)"
+ ],
+ "build_log": [
+  "좌석 생성 114석 (spec seats_total=114)",
+  "라인셋 2개 (배튼 높이 [가정] 8.6m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 121"
+ ],
+ "rig": [
+  {
+   "name": "#1 SUS LIGHT BATTEN",
+   "kind": "light",
+   "z": -8.05,
+   "y": 6.03,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 SUS LIGHT BATTEN",
+   "kind": "light",
+   "z": -6.39,
+   "y": 6.03,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#3 SUS LIGHT BATTEN",
+   "kind": "light",
+   "z": -3.94,
+   "y": 6.03,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#4 SUS LIGHT BATTEN",
+   "kind": "light",
+   "z": -0.99,
+   "y": 6.03,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 쪽 조명 파이프(회로 49~54)",
+   "kind": "light",
+   "z": 1.66,
+   "y": 6.03,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SET# 1 BATTEN",
+   "kind": "fly",
+   "z": -8.29,
+   "y": 9.2,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET# 2 BATTEN",
+   "kind": "fly",
+   "z": -3.47,
+   "y": 9.2,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -8.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel 1kW",
+   "c": 61,
+   "k": "fresnel"
+  },
+  {
+   "t": "PAR64 1kW",
+   "c": 31,
+   "k": "par"
+  },
+  {
+   "t": "PAR46 28V 230W (조)",
+   "c": 3,
+   "k": "par"
+  },
+  {
+   "t": "MINI PAR",
+   "c": 3,
+   "k": "par"
+  },
+  {
+   "t": "ELLIPSOID ETC (ERS)",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ELLIPSOID China (ERS)",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "Moving Spot FAVO F-500S",
+   "c": 1,
+   "k": ""
+  },
+  {
+   "t": "Moving Wash Clay Paky A.leda B-EYE K10",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Fog Machine ANTARI Z-3000II",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

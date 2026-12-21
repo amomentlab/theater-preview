@@ -1,0 +1,224 @@
+{
+ "id": "namdong_jebi",
+ "name": "남동소래아트홀 스튜디오 제비 (Namdong Sorae Art Hall Studio Jebi)",
+ "glb": "venues/namdong_jebi/namdong_jebi.glb",
+ "region": "인천 남동구",
+ "kind": "blackbox",
+ "seats_spec": 193,
+ "seats_built": 193,
+ "fixtures_built": 34,
+ "info": "남동소래아트홀 스튜디오 제비 (Namdong Sorae Art Hall Studio Jebi) — 조사(spec.json) 기반 자동 생성. 좌석 193석. ⚠️ 실측 아님. ⚠️ 객석 열 간격·단 높이는 가정이다(인출 상태 단면 없음). 도면·장비표가 2014년 판. 사진이 없어 마감색 가정. 장애인석 2(휠체어 공간)는 좌석으로 놓지 않음",
+ "light_note": "조명: 보유 34대 · 모델에 34대 작도 · 조명기 대수는 무대장치 표(01·04 HL 650W 프레넬 12, 06 HL 800W 엘립소이달 10)만 — 2014년 표라 지금 보유와 다를 수 있음",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 3.9,
+ "screen": [
+  0,
+  1.6,
+  -3.305
+ ],
+ "dims": {
+  "name": "남동소래아트홀 스튜디오 제비 (Namdong Sorae Art Hall Studio Jebi)",
+  "stageW": 9.86,
+  "stageD": 6.61,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 9.86,
+  "proH": 4.5,
+  "houseW": 16.08,
+  "houseD": 10.74,
+  "ceilH": 4.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2c",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#202022",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#151517",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#2a2b2e",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 34,
+ "fit_depth": null,
+ "grid_h": 4.5,
+ "hang_h": 3.9,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 9,
+ "sources": [
+  "jebi_gridplan.pdf (무대 평면도 1/50, 하온아텍 2014.04)",
+  "jebi_section.pdf (집회장 무대기계 단면도 1/60 + 무대장치 SPECIFICATION)",
+  "jebi_seatmap.xls (좌석배치도, 총 193)"
+ ],
+ "build_log": [
+  "좌석 생성 193석 (spec seats_total=193)",
+  "라인셋 0개 (배튼 높이 [가정] 8.2m)",
+  "조명기 34대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 34"
+ ],
+ "rig": [
+  {
+   "name": "01 NO1. CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": -0.68,
+   "y": 4.5,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "02 PLACARD BATTEN",
+   "kind": "light",
+   "z": -2.99,
+   "y": 4.5,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "03 NO1. SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -3.43,
+   "y": 4.5,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "09 FIXED BATTEN",
+   "kind": "light",
+   "z": -4.27,
+   "y": 4.5,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "04 NO2. SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -5.05,
+   "y": 4.5,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "05 FLAG BATTEN",
+   "kind": "light",
+   "z": -6.24,
+   "y": 4.5,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "06 NO2. CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": 1.28,
+   "y": 4.4,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": 10,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "08 NO3. CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": 2.87,
+   "y": 4.4,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.61,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "HL 650W Fresnel 6\"",
+   "c": 24,
+   "k": "fresnel"
+  },
+  {
+   "t": "HL 800W Convex 36° ellipsoid (ERS)",
+   "c": 10,
+   "k": "ers"
+  }
+ ]
+}

@@ -1,0 +1,761 @@
+{
+ "id": "seongnam_opera",
+ "name": "성남아트센터 오페라하우스",
+ "glb": "venues/seongnam_opera/seongnam_opera.glb",
+ "region": "경기 성남시",
+ "kind": "proscenium",
+ "seats_spec": 1808,
+ "seats_built": 1808,
+ "fixtures_built": 0,
+ "info": "성남아트센터 오페라하우스 — 조사(spec.json) 기반 자동 생성. 좌석 1808석. ⚠️ 실측 아님. ⚠️ 3층 오페라극장 — 층별 좌석 수·박스석 모양 자료 없음 → 객석 전부 근사. 배튼은 위치만 판독, 종류 미상. 프로시니엄 높이 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 21.4,
+ "screen": [
+  0,
+  2.8,
+  -9.94
+ ],
+ "dims": {
+  "name": "성남아트센터 오페라하우스",
+  "stageW": 58.8,
+  "stageD": 19.88,
+  "stageH": 1.2,
+  "apronD": 6.02,
+  "proW": 16.0,
+  "proH": 11.0,
+  "houseW": 32.0,
+  "houseD": 34.0,
+  "ceilH": 22.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a3a30",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2c2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff3c5b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 28.85,
+ "hang_h": 28.2,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 19,
+ "sources": [
+  "opera_full_plan_2014.pdf (전체 평면 2017.09 개정, 1/100 표기 — 하단 «14980» 615pt 로 0.0244m/pt)",
+  "opera_full_section_2014.pdf (전체 단면, «42545» 412px@18dpi 로 0.1033m/px)",
+  "opera_stage_plan_2014.pdf (무대 평면 «1420|15990|3990|16000|3990|15990|1450», «21400/18620/16180»)",
+  "opera_machinery_list.pdf p1 (상부 무대기계 — FLY SET BATTEN 39 ea 22,000L 600kg 등)",
+  "opera_stage_section_2014.pdf"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 1808석 (spec seats_total=1808)",
+  "라인셋 55개 (배튼 높이 [가정] 13.4m)",
+  "[가정] NO1. APRON LIGHT BATTEN 높이 없음 → 13.4m",
+  "[가정] NO2. APRON LIGHT BATTEN 높이 없음 → 13.4m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "NO1. APRON LIGHT BATTEN",
+   "kind": "light",
+   "z": 2.0,
+   "y": 13.4,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO2. APRON LIGHT BATTEN",
+   "kind": "light",
+   "z": 4.0,
+   "y": 13.4,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "01 SAFETY CURTAIN (추정)",
+   "kind": "fly",
+   "z": -0.71,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "02 MAIN CURTAIN (추정)",
+   "kind": "fly",
+   "z": -0.85,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 03",
+   "kind": "fly",
+   "z": -1.15,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 04",
+   "kind": "fly",
+   "z": -1.46,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 05",
+   "kind": "fly",
+   "z": -2.15,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 06",
+   "kind": "fly",
+   "z": -2.39,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 07",
+   "kind": "fly",
+   "z": -2.61,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 08",
+   "kind": "fly",
+   "z": -2.81,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 09",
+   "kind": "fly",
+   "z": -3.04,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 10",
+   "kind": "fly",
+   "z": -3.25,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 11",
+   "kind": "fly",
+   "z": -3.56,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 12",
+   "kind": "fly",
+   "z": -3.81,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 13",
+   "kind": "fly",
+   "z": -4.04,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 14",
+   "kind": "fly",
+   "z": -4.27,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 15",
+   "kind": "fly",
+   "z": -5.0,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 16",
+   "kind": "fly",
+   "z": -5.2,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 17",
+   "kind": "fly",
+   "z": -5.44,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 18",
+   "kind": "fly",
+   "z": -5.64,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 19",
+   "kind": "fly",
+   "z": -5.86,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 20",
+   "kind": "fly",
+   "z": -6.04,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 21",
+   "kind": "fly",
+   "z": -6.36,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 22",
+   "kind": "fly",
+   "z": -6.55,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 23",
+   "kind": "fly",
+   "z": -6.77,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 24",
+   "kind": "fly",
+   "z": -6.98,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 25",
+   "kind": "fly",
+   "z": -7.25,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 26",
+   "kind": "fly",
+   "z": -7.47,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 27",
+   "kind": "fly",
+   "z": -7.59,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 28",
+   "kind": "fly",
+   "z": -7.98,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 29",
+   "kind": "fly",
+   "z": -8.47,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 30",
+   "kind": "fly",
+   "z": -8.7,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 31",
+   "kind": "fly",
+   "z": -8.88,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 32",
+   "kind": "fly",
+   "z": -9.2,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 33",
+   "kind": "fly",
+   "z": -9.41,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 34",
+   "kind": "fly",
+   "z": -9.64,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 35",
+   "kind": "fly",
+   "z": -9.88,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 36",
+   "kind": "fly",
+   "z": -10.15,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 37",
+   "kind": "fly",
+   "z": -10.37,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 38",
+   "kind": "fly",
+   "z": -10.61,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 39",
+   "kind": "fly",
+   "z": -11.08,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 40",
+   "kind": "fly",
+   "z": -11.31,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 41",
+   "kind": "fly",
+   "z": -11.55,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 42",
+   "kind": "fly",
+   "z": -11.79,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 43",
+   "kind": "fly",
+   "z": -12.1,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 44",
+   "kind": "fly",
+   "z": -12.32,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 45",
+   "kind": "fly",
+   "z": -12.57,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 46",
+   "kind": "fly",
+   "z": -12.83,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 47",
+   "kind": "fly",
+   "z": -13.15,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 48",
+   "kind": "fly",
+   "z": -13.54,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 49",
+   "kind": "fly",
+   "z": -14.23,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 50",
+   "kind": "fly",
+   "z": -14.42,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 51",
+   "kind": "fly",
+   "z": -14.73,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "52 HORIZONT CURTAIN (추정)",
+   "kind": "fly",
+   "z": -14.99,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "53 HORIZONT CURTAIN (추정)",
+   "kind": "fly",
+   "z": -15.23,
+   "y": 13.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -19.88,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 19.98,
+   "src": "opera_stage_plan_2014.pdf (무대 평면 «1420|15990|3990|16000|3990|15990|1450», «21400/18620/16180») «3990 + 15990»",
+   "assumed": false
+  },
+  "R": {
+   "w": 19.98,
+   "src": "opera_stage_plan_2014.pdf (무대 평면 «1420|15990|3990|16000|3990|15990|1450», «21400/18620/16180») «3990 + 15990»",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

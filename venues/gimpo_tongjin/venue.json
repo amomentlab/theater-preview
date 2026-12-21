@@ -1,0 +1,441 @@
+{
+ "id": "gimpo_tongjin",
+ "name": "김포 통진두레문화센터 두레홀 (Tongjin Dure Culture Center Dure Hall)",
+ "glb": "venues/gimpo_tongjin/gimpo_tongjin.glb",
+ "region": "경기 김포시",
+ "kind": "proscenium",
+ "seats_spec": 217,
+ "seats_built": 214,
+ "fixtures_built": 0,
+ "info": "김포 통진두레문화센터 두레홀 (Tongjin Dure Culture Center Dure Hall) — 조사(spec.json) 기반 자동 생성. 좌석 214석. ⚠️ 실측 아님. ⚠️ 도면이 래스터 스캔이라 치수는 축척 판독(±0.1~0.3m). 객석 열 z·단 높이는 단면 판독 근사, 마감색은 사진이 없어 가정",
+ "light_note": "조명: 보유 100대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.5,
+  -4.25
+ ],
+ "dims": {
+  "name": "김포 통진두레문화센터 두레홀 (Tongjin Dure Culture Center Dure Hall)",
+  "stageW": 15.3,
+  "stageD": 8.5,
+  "stageH": 0.9,
+  "apronD": 1.5,
+  "proW": 9.0,
+  "proH": 5.64,
+  "houseW": 16.2,
+  "houseD": 15.8,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3634",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 100,
+ "fit_depth": null,
+ "grid_h": 12.6,
+ "hang_h": 11.9,
+ "assumed_keys": [],
+ "assumption_count": 7,
+ "sources": [
+  "stage_facility_status_2026.pdf (2026.01, 14쪽: p3 시설현황 · p4 무대설비·바튼목록 · p6 평면도 · p7 단면도 · p8 조명회로 · p10 조명장비)",
+  "tongjin_seating_chart.pdf (두레홀 좌석 배치도)"
+ ],
+ "build_log": [
+  "좌석 생성 214석 (spec seats_total=217)",
+  "라인셋 20개 (배튼 높이 [가정] 7.74m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 100"
+ ],
+ "rig": [
+  {
+   "name": "① APRON LIGHT BATTEN",
+   "kind": "light",
+   "z": 0.9,
+   "y": 7.4,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "④ NO.1 SUS",
+   "kind": "light",
+   "z": -1.01,
+   "y": 7.4,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "⑨ NO.2 SUS",
+   "kind": "light",
+   "z": -3.05,
+   "y": 7.4,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "⑭ NO.3 SUS",
+   "kind": "light",
+   "z": -5.09,
+   "y": 7.4,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "⑯ U.H.L",
+   "kind": "light",
+   "z": -6.16,
+   "y": 7.4,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "㉑ NO.1 CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": 5.5,
+   "y": 10.4,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "㉓ NO.2 CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": 13.0,
+   "y": 11.3,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "② PLACARD BATTEN",
+   "kind": "fly",
+   "z": 0.43,
+   "y": 7.74,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "③ NO.1 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -0.23,
+   "y": 7.74,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑤ NO.1 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -1.42,
+   "y": 7.74,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑥ NO.2 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -1.84,
+   "y": 7.74,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑦ NO.3 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -2.3,
+   "y": 7.74,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑧ PROJECTION SCREEN",
+   "kind": "fly",
+   "z": -2.58,
+   "y": 7.74,
+   "x0": -3.5,
+   "x1": 3.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑩ NO.2 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -3.52,
+   "y": 7.74,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑪ NO.4 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -3.79,
+   "y": 7.74,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑫ NO.5 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -4.21,
+   "y": 7.74,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑬ NO.6 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -4.7,
+   "y": 7.74,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑮ NO.7 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.76,
+   "y": 7.74,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑰ HORIZONT COVER CURTAIN",
+   "kind": "fly",
+   "z": -6.62,
+   "y": 7.74,
+   "x0": -7.15,
+   "x1": 7.15,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑱ NO.8 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -6.91,
+   "y": 7.74,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑲ WHITE HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -7.21,
+   "y": 7.74,
+   "x0": -6.6,
+   "x1": 6.6,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "⑳ BLACK HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -7.49,
+   "y": 7.74,
+   "x0": -6.6,
+   "x1": 6.6,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.15,
+   "src": "(15.3 − 9.0) ÷ 2 [계산] — 평면도상 양옆 대칭",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.15,
+   "src": "(15.3 − 9.0) ÷ 2 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "FRESNEL 1kW",
+   "c": 40,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Source Four 750 ELIP 19°",
+   "c": 18,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750 ELIP 36°",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750 ELIP 50°",
+   "c": 1,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750 ZOOM ELIP 15°-30°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "CLAYPAKY AXCOR SPOT 300 (무빙)",
+   "c": 11,
+   "k": ""
+  },
+  {
+   "t": "TERBLY LED PAR LPAR7QZ",
+   "c": 12,
+   "k": "par"
+  },
+  {
+   "t": "EUROLITE Superstrobe 2700 (strobe)",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "HAZEBASE Base*Hazer*Pro (haze)",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "id": "gwangju_maengsasung",
+ "name": "광주시문화예술의전당 맹사성홀 (Gwangju Arts Center Maengsasung Hall)",
+ "glb": "venues/gwangju_maengsasung/gwangju_maengsasung.glb",
+ "region": "경기 광주시",
+ "kind": "proscenium",
+ "seats_spec": 270,
+ "seats_built": 270,
+ "fixtures_built": 0,
+ "info": "광주시문화예술의전당 맹사성홀 (Gwangju Arts Center Maengsasung Hall) — 조사(spec.json) 기반 자동 생성. 좌석 270석. ⚠️ 실측 아님. ⚠️ 좌석 수 270 은 조사표 값(받은 자료에 없음). 평면에 앞 3열만 있어 4열 이후 좌석 수는 가정. 조명 장비 목록 없음. 마감색 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.4000000000000004,
+  -2.9
+ ],
+ "dims": {
+  "name": "광주시문화예술의전당 맹사성홀 (Gwangju Arts Center Maengsasung Hall)",
+  "stageW": 14.2,
+  "stageD": 5.8,
+  "stageH": 0.8,
+  "apronD": 1.8,
+  "proW": 12.6,
+  "proH": 7.6,
+  "houseW": 15.85,
+  "houseD": 15.0,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3f38",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2c2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 12.3,
+ "hang_h": 12.2,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 12,
+ "sources": [
+  "unzip/1. 맹사성홀 무대평면도.pdf (2023.3, 1/70 A3, 래스터 — «12600»·«14200» 으로 축척 61.4px/m@110dpi)",
+  "unzip/2. 맹사성홀 단면도.pdf (2023.3, 1/90 A3, 래스터 — «5800»·«1800» 으로 축척 47.8px/m@110dpi)",
+  "b1_1_batten_schedule.pdf (Batten Schedule 1:90, 벡터)"
+ ],
+ "build_log": [
+  "좌석 생성 270석 (spec seats_total=270)",
+  "라인셋 13개 (배튼 높이 [가정] 9.6m)",
+  "[가정] APRON 높이 없음 → 9.6m",
+  "[가정] Light #1 높이 없음 → 9.6m",
+  "[가정] Light #2 높이 없음 → 9.6m",
+  "[가정] Upper Hori 높이 없음 → 9.6m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "APRON",
+   "kind": "light",
+   "z": 0.31,
+   "y": 9.6,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Light #1",
+   "kind": "light",
+   "z": -1.07,
+   "y": 9.6,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Light #2",
+   "kind": "light",
+   "z": -2.95,
+   "y": 9.6,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper Hori",
+   "kind": "light",
+   "z": -3.42,
+   "y": 9.6,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 천장 조명 슬롯",
+   "kind": "light",
+   "z": 8.9,
+   "y": 10.7,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "HOUSE C/T (DRAW)",
+   "kind": "fly",
+   "z": -0.41,
+   "y": 9.6,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #1",
+   "kind": "fly",
+   "z": -0.64,
+   "y": 9.6,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #2",
+   "kind": "fly",
+   "z": -1.61,
+   "y": 9.6,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Roll Screen (W5m×H7m)",
+   "kind": "fly",
+   "z": -2.08,
+   "y": 9.6,
+   "x0": -2.5,
+   "x1": 2.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #3",
+   "kind": "fly",
+   "z": -2.44,
+   "y": 9.6,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #4",
+   "kind": "fly",
+   "z": -3.88,
+   "y": 9.6,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #5",
+   "kind": "fly",
+   "z": -4.35,
+   "y": 9.6,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "WHITE HORI / BLACK DRAW (UP&DOWN)",
+   "kind": "fly",
+   "z": -4.82,
+   "y": 9.6,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -5.8,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.8,
+   "src": "(14.2 − 12.6) ÷ 2 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.8,
+   "src": "(14.2 − 12.6) ÷ 2 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

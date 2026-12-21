@@ -1,0 +1,287 @@
+{
+ "id": "bucheon_civic_small",
+ "name": "부천시민회관 소공연장 (Bucheon Citizen’s Hall Small Hall)",
+ "glb": "venues/bucheon_civic_small/bucheon_civic_small.glb",
+ "region": "경기 부천시",
+ "kind": "proscenium",
+ "seats_spec": 214,
+ "seats_built": 212,
+ "fixtures_built": 0,
+ "info": "부천시민회관 소공연장 (Bucheon Citizen’s Hall Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 212석. ⚠️ 실측 아님. ⚠️ 좌석배치도가 없어 열·구역은 평면 단 선 판독 + 합계 맞춤 가정. 평면·단면의 배튼 위치가 약 0.3m 어긋나 평면을 따름. 마감색 가정",
+ "light_note": "조명: 보유 74대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.4,
+ "screen": [
+  0,
+  2.0,
+  -3.7
+ ],
+ "dims": {
+  "name": "부천시민회관 소공연장 (Bucheon Citizen’s Hall Small Hall)",
+  "stageW": 14.3,
+  "stageD": 7.4,
+  "stageH": 0.4,
+  "apronD": 1.2,
+  "proW": 14.0,
+  "proH": 4.2,
+  "houseW": 14.4,
+  "houseD": 14.6,
+  "ceilH": 5.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2e2c2c",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#222226",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#151515",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "레그막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 74,
+ "fit_depth": null,
+ "grid_h": 5.45,
+ "hang_h": 5.4,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 12,
+ "sources": [
+  "극장기술정보_부천시민회관(소공연장)_20261002.pdf (2026.10.02)",
+  "2. 20211109_소공연장평면도.pdf (2017 리모델링 설계, A3 1/150, 벡터 — 격자 X3~X8 6,000 으로 축척 26.1px/m@100dpi)",
+  "3. 20211109_소공연장단면도.pdf (A3 1/100, 벡터 — «30575»·6,000 격자로 축척 39.2px/m@100dpi)"
+ ],
+ "build_log": [
+  "좌석 생성 212석 (spec seats_total=214)",
+  "라인셋 9개 (배튼 높이 [가정] 5.8m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 74"
+ ],
+ "rig": [
+  {
+   "name": "8. LIGHT BRIDGE",
+   "kind": "light",
+   "z": 4.0,
+   "y": 4.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2. DRAW CURTAIN",
+   "kind": "fly",
+   "z": 0.0,
+   "y": 5.8,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "7. SIDE CURTAIN (1)",
+   "kind": "fly",
+   "z": -1.03,
+   "y": 5.8,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "3. NO.1 ROLL SCREEN",
+   "kind": "fly",
+   "z": -1.3,
+   "y": 5.8,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "7. SIDE CURTAIN (2)",
+   "kind": "fly",
+   "z": -2.7,
+   "y": 5.8,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "4. NO.1 SET BATTEN",
+   "kind": "fly",
+   "z": -3.98,
+   "y": 5.8,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "7. SIDE CURTAIN (3)",
+   "kind": "fly",
+   "z": -4.8,
+   "y": 5.8,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "5. NO.2 SET BATTEN",
+   "kind": "fly",
+   "z": -5.67,
+   "y": 5.8,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "6. NO.2 ROLL SCREEN",
+   "kind": "fly",
+   "z": -6.59,
+   "y": 5.8,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -7.4,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.15,
+   "src": "(14.3 − 14.0) ÷ 2 [계산] — 사실상 소대 없음",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.15,
+   "src": "같음",
+   "assumed": false
+  },
+  "legs": {
+   "w": 4.0,
+   "h": 5.0,
+   "pairs": 3,
+   "src": "3. 20211109_소공연장단면도.pdf (A3 1/100, 벡터 — «30575»·6,000 격자로 축척 39.2px/m@100dpi) 표 «SIDE CURTAIN 4,000L×5,000H 6 SET» — 평면 좌우 3줄",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "머리막 12,000×40 3 · 끌막 12,000×3,200 2+1 (검정 벨벳) — 극장기술정보_부천시민회관(소공연장)_20261002.pdf p2"
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four PARNel 750W (Fresnel 칸)",
+   "c": 18,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Fresnel 750W",
+   "c": 36,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Source Four ERS 50° 575W",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "Cooper LED PAR 150W",
+   "c": 8,
+   "k": "par"
+  },
+  {
+   "t": "Martin ERA 150 WASH (LED Moving Wash)",
+   "c": 8,
+   "k": "mvw"
+  }
+ ]
+}

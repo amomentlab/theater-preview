@@ -1,0 +1,615 @@
+{
+ "id": "anyang_gwanak",
+ "name": "안양아트센터 관악홀",
+ "glb": "venues/anyang_gwanak/anyang_gwanak.glb",
+ "region": "경기 안양시",
+ "kind": "proscenium",
+ "seats_spec": 1126,
+ "seats_built": 1126,
+ "fixtures_built": 0,
+ "info": "안양아트센터 관악홀 — 조사(spec.json) 기반 자동 생성. 좌석 1126석. ⚠️ 실측 아님. ⚠️ 좌석 배치도·객석 평면 없음, 기술정보 hwp 못 엶 → 프로시니엄 폭·높이·객석 폭·열당 좌석은 판독 근사/가정. 배튼 위치는 KOCACA 도면 글자 좌표",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.4,
+ "screen": [
+  0,
+  2.5,
+  -9.1
+ ],
+ "dims": {
+  "name": "안양아트센터 관악홀",
+  "stageW": 48.0,
+  "stageD": 18.2,
+  "stageH": 0.9,
+  "apronD": 5.3,
+  "proW": 18.7,
+  "proH": 8.0,
+  "houseW": 32.0,
+  "houseD": 30.0,
+  "ceilH": 14.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3f38",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2c2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 27.4,
+ "hang_h": 26.4,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 55,
+ "sources": [
+  "unzip/20260907_무대기계설비_관악홀/관악홀 단면도.pdf (KOCACA 2018, 「1/100」 표기 — 평면 회전무대 «R = 5922» 로 축척 0.0661m/pt)",
+  "unzip/20260907_무대기계설비_관악홀/관악홀 평면도.pdf (같은 축척, 80dpi 0.0595m/px)",
+  "unzip/20260907_무대기계설비_관악홀/극장기술정보_안양아트센터 관악홀.hwp (열지 못함)",
+  "unzip/20260907_무대기계설비_관악홀/관악홀 무대도면.dwg (열지 못함)"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 1126석 (spec seats_total=1126)",
+  "라인셋 40개 (배튼 높이 [가정] 10.1m)",
+  "[가정] -01 앞무대조명 (APRON LIGHT) 높이 없음 → 10.1m",
+  "[가정] 06 브릿지 1 + 머리막 높이 없음 → 10.1m",
+  "[가정] 07 브릿지 2 + 머리막 높이 없음 → 10.1m",
+  "[가정] 15 보더 라이트 1 + 머리막 높이 없음 → 10.1m",
+  "[가정] 18 서스 라이트 1 높이 없음 → 10.1m",
+  "[가정] 21 어퍼 호리라이트 1 + 머리막 높이 없음 → 10.1m",
+  "[가정] 28 보더 라이트 2 + 머리막 높이 없음 → 10.1m",
+  "[가정] 29 서스 라이트 2 높이 없음 → 10.1m",
+  "[가정] 35 보더 라이트 3 + 머리막 높이 없음 → 10.1m",
+  "[가정] 36 서스 라이트 3 높이 없음 → 10.1m",
+  "[가정] 40 어퍼 호리라이트 2 + 머리막 높이 없음 → 10.1m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "-01 앞무대조명 (APRON LIGHT)",
+   "kind": "light",
+   "z": 3.13,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "06 브릿지 1 + 머리막",
+   "kind": "light",
+   "z": -2.47,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "07 브릿지 2 + 머리막",
+   "kind": "light",
+   "z": -2.88,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "15 보더 라이트 1 + 머리막",
+   "kind": "light",
+   "z": -5.6,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "18 서스 라이트 1",
+   "kind": "light",
+   "z": -6.4,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "21 어퍼 호리라이트 1 + 머리막",
+   "kind": "light",
+   "z": -7.44,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "28 보더 라이트 2 + 머리막",
+   "kind": "light",
+   "z": -9.76,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "29 서스 라이트 2",
+   "kind": "light",
+   "z": -10.16,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "35 보더 라이트 3 + 머리막",
+   "kind": "light",
+   "z": -12.64,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "36 서스 라이트 3",
+   "kind": "light",
+   "z": -13.09,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "40 어퍼 호리라이트 2 + 머리막",
+   "kind": "light",
+   "z": -14.68,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "01 방화막",
+   "kind": "fly",
+   "z": -0.62,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "02 면막",
+   "kind": "fly",
+   "z": -0.94,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "03 현수막봉",
+   "kind": "fly",
+   "z": -1.24,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "04 장치봉 1",
+   "kind": "fly",
+   "z": -1.49,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "05 끌막 1",
+   "kind": "fly",
+   "z": -1.86,
+   "y": 10.1,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "08 장치봉 2",
+   "kind": "fly",
+   "z": -3.24,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "11 끌막 2",
+   "kind": "fly",
+   "z": -4.1,
+   "y": 10.1,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "12 천장음향반사판 1",
+   "kind": "fly",
+   "z": -4.4,
+   "y": 10.1,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "13 장치봉 3",
+   "kind": "fly",
+   "z": -4.75,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "14 장치봉 4",
+   "kind": "fly",
+   "z": -5.08,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "19 장치봉 5",
+   "kind": "fly",
+   "z": -6.65,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "20 장치봉 6",
+   "kind": "fly",
+   "z": -6.95,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "22 끌막 3",
+   "kind": "fly",
+   "z": -7.8,
+   "y": 10.1,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "23 영사막",
+   "kind": "fly",
+   "z": -8.06,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "24 천장음향반사판 2",
+   "kind": "fly",
+   "z": -8.37,
+   "y": 10.1,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "27 하늘막 1",
+   "kind": "fly",
+   "z": -9.23,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "30 장치봉 7",
+   "kind": "fly",
+   "z": -10.55,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "31 후면음향반사판",
+   "kind": "fly",
+   "z": -10.84,
+   "y": 10.1,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "32 끌막 4",
+   "kind": "fly",
+   "z": -11.47,
+   "y": 10.1,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "33 장치봉 8",
+   "kind": "fly",
+   "z": -11.83,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "34 장치봉 9",
+   "kind": "fly",
+   "z": -12.18,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "37 장치봉 10",
+   "kind": "fly",
+   "z": -13.43,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "38 장치봉 11",
+   "kind": "fly",
+   "z": -13.75,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "39 끌막 5 (HOUSE LEG)",
+   "kind": "fly",
+   "z": -14.23,
+   "y": 10.1,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "41 장치봉 12",
+   "kind": "fly",
+   "z": -15.04,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "42 장치봉 13",
+   "kind": "fly",
+   "z": -15.35,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "43 장치봉 14",
+   "kind": "fly",
+   "z": -15.61,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "44 검정하늘막",
+   "kind": "fly",
+   "z": -16.31,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "45 하늘막 2",
+   "kind": "fly",
+   "z": -16.79,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -18.2,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 14.6,
+   "src": "(48.0 − 18.7) ÷ 2 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 14.6,
+   "src": "같음",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [
+   "39 끌막 5 (HOUSE LEG)"
+  ],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

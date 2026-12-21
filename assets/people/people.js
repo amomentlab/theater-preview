@@ -4,9 +4,9 @@ import * as THREE from 'three';
 import {makeFan} from './dance.js';
 const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z), Q=()=>new THREE.Quaternion(), DIR='assets/people/';
 // pn = 쉬는 자세에서 오른손 손바닥이 보는 쪽(왼손은 x 반대), h = 모델이 맞는 키
-export const KIND={ m_seat:{h:1.7,pn:[1,0,0],seat:true}, f_seat:{h:1.65,pn:[.25,.6,.75],seat:true}, m_stand:{h:1.7,pn:[1,0,0]}, f_stand:{h:1.65,pn:[.25,.6,.75]}, f_pung:{h:1.65,pn:[1,0,0]} };
+export const KIND={ m_seat:{h:1.7,pn:[1,0,0],seat:true}, f_seat:{h:1.65,pn:[.25,.6,.75],seat:true}, m_stand:{h:1.7,pn:[1,0,0]}, f_stand:{h:1.65,pn:[.25,.6,.75]}, f_pung:{h:1.65,pn:[1,0,0]}, m_act:{h:1.7,pn:[1,0,0],act:1}, f_act:{h:1.65,pn:[1,0,0],act:1} };   // act = 기본 배우(흰 셔츠·검은 바지, 연출가 12-21)
 const lib={};
-export const kindOf=o=>{ const f=o.person==='f'; return o.sit? (o.chair? null : f?'f_seat':'m_seat') : o.pung? (f?'f_pung':'m_stand') : f?'f_stand':'m_stand'; };
+export const kindOf=o=>{ const f=o.person==='f'; return o.sit? (o.chair||!o.han? null : f?'f_seat':'m_seat') : o.pung? (f?'f_pung':'m_stand') : o.han? (f?'f_stand':'m_stand') : f?'f_act':'m_act'; };   // 원인(연출가 12-21 «풍물 말고 기본 배우 남녀는 검은 바지에 흰 셔츠»): 한복은 국악·연희에 묶인 사람(han)만
 export function loadKind(k,loader,ready){ if(lib[k]) return lib[k]; const a=lib[k]={scene:null};
   loader.load(DIR+k+'.glb',g=>{ g.scene.updateMatrixWorld(true); const R={}, P={}; g.scene.traverse(b=>{ if(b.isBone){ const n=b.userData.name||b.name, key=n.replace(/([a-z])\.?([RL])$/,'$1$2'); b.name=key; R[key]=b.getWorldQuaternion(Q()); P[key]=b.getWorldPosition(V()); } });
     a.rest=R; a.pos=P; a.scene=g.scene; ready(k); },undefined,e=>{ a.failed=true; console.warn('사람 모델을 못 읽어 도형으로 보임:',k,e?.message||e); }); return a; }
@@ -31,6 +31,16 @@ function armAttr(q){ const g=q.geometry; if(g.attributes.aArm) return; const si=
 export function pressCloth(r,id,inst){   // inst = 악기 좌표계(바닥 0) 오브제. 없으면 끔
   const c=inst&&clothOf(id); for(const d of r.cloth||[]){ const u=d.userData.u; if(!c){ u.uC1.value.x=0; continue; } d.updateWorldMatrix(true,false); inst.updateWorldMatrix(true,false);
     u.uCA.value.copy(inst.matrixWorld).invert().multiply(d.matrixWorld); u.uCB.value.copy(u.uCA.value).invert(); u.uC1.value.set(c.x,c.z?.[0]||0,c.z?.[1]||0,c.y||0); u.uC2.value.set(c.r||0,c.s||0,c.top||.24,0); } }
+/* 기본 배우 옷 색: 흰 셔츠(밝고 채도 낮은 곳) → shirt, 검은 바지(어둡고 바인드 자세 높이 0.08~0.95m — 머리·구두 제외) → pants. 없으면 사진 그대로 */
+function tintAct(m,shirt,pants){ if(!shirt&&!pants) return; const a=new THREE.Color(shirt||'#ffffff'), b=new THREE.Color(pants||'#000000');
+  m.onBeforeCompile=sh=>{ sh.uniforms.uSh={value:a}; sh.uniforms.uPa={value:b}; sh.uniforms.uOn={value:new THREE.Vector2(shirt?1:0,pants?1:0)};
+    sh.vertexShader='varying float vBy;\n'+sh.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvBy=position.y;');
+    sh.fragmentShader='uniform vec3 uSh; uniform vec3 uPa; uniform vec2 uOn; varying float vBy;\n'+sh.fragmentShader.replace('#include <map_fragment>',`#include <map_fragment>
+    { vec3 c=diffuseColor.rgb; float mx=max(c.r,max(c.g,c.b)), mn=min(c.r,min(c.g,c.b));
+      float ms=uOn.x*smoothstep(.20,.36,mn)*(1.-smoothstep(.07,.13,mx-mn))*step(.80,vBy)*step(vBy,1.47);   /* 원인(12-21 사진): 그늘진 셔츠(min .3)가 안 잡혀 짙은 셔츠에 흰 얼룩 */
+      float mp=uOn.y*(1.-smoothstep(.10,.20,mx))*smoothstep(.06,.10,vBy)*(1.-smoothstep(.93,.99,vBy));
+      diffuseColor.rgb=mix(diffuseColor.rgb, uSh*min(1.25,mx*1.2), ms); diffuseColor.rgb=mix(diffuseColor.rgb, uPa*(.45+mx*6.), mp); }`); };
+  m.customProgramCacheKey=()=>'tintAct'+(shirt||'')+(pants||''); }
 function tint(m,kind,col){ if(!MASK[kind]||!col) return; const c=new THREE.Color(col); m.onBeforeCompile=sh=>{ sh.uniforms.uCl={value:c}; sh.fragmentShader='uniform vec3 uCl;\n'+sh.fragmentShader.replace('#include <map_fragment>',`#include <map_fragment>\n{ float mk=${MASK[kind]}; float lu=max(diffuseColor.r,max(diffuseColor.g,diffuseColor.b)); diffuseColor.rgb=mix(diffuseColor.rgb, uCl*min(1.6,lu*${GAIN[kind].toFixed(1)}), mk); }`); }; m.customProgramCacheKey=()=>'tint'+kind; }
 // 치맛자락: 몸이 가는 반대쪽으로 쏠리고(uSw.xy, m) 돌 때 감기며(uSw.z, rad) 밑단이 물결친다(uSw.w). 원인(r29): 선 여성 치마가 굳은 원뿔이라 춤출 때 인형처럼 보임
 function sway(m,u){ m.onBeforeCompile=sh=>{ sh.uniforms.uSw=u; sh.uniforms.uSt=u.t; sh.vertexShader='uniform vec4 uSw; uniform float uSt;\n'+sh.vertexShader.replace('#include <skinning_vertex>',`#include <skinning_vertex>
@@ -38,7 +48,7 @@ function sway(m,u){ m.onBeforeCompile=sh=>{ sh.uniforms.uSw=u; sh.uniforms.uSt=u
 export function makeBody(kind,h,col,skirt){
   const a=lib[kind]; if(!a?.scene) return null; const c=a.scene.clone(true), src=[],dst=[],B={},sw={}; a.scene.traverse(q=>src.push(q)); c.traverse(q=>dst.push(q)); const map=new Map(src.map((q,i)=>[q,dst[i]])), parts=[];
   c.traverse(q=>{ if(q.isBone) B[q.name]=q; });
-  src.forEach((q,i)=>{ if(!q.isSkinnedMesh) return; const d=dst[i]; d.bind(new THREE.Skeleton(q.skeleton.bones.map(b=>map.get(b)),q.skeleton.boneInverses),q.bindMatrix); d.material=q.material.clone(); d.material.metalness=0; if(q.material.map) /* 흰 옷·피부가 워크 라이트에서 날아감 → 조금 낮추고, 여성 모델은 원래 사진처럼 따뜻하게 */ (/^f_s/.test(kind)||/fhead/.test(q.name))? d.material.color.setRGB(.80,.70,.61) : d.material.color.setScalar(.80); d.material.side=q.material.side; if(d.material.map){ d.material.map.anisotropy=8; tint(d.material,kind,col); } else if(/skirt/.test(q.material.name)&&skirt) d.material.color.set(skirt); if(kind==='f_stand'&&/skirt/.test(q.material.name)){ sw.value=new THREE.Vector4(); sw.t={value:0}; sway(d.material,sw); } d.castShadow=d.receiveShadow=true; d.frustumCulled=false; parts.push(d); });
+  src.forEach((q,i)=>{ if(!q.isSkinnedMesh) return; const d=dst[i]; d.bind(new THREE.Skeleton(q.skeleton.bones.map(b=>map.get(b)),q.skeleton.boneInverses),q.bindMatrix); d.material=q.material.clone(); d.material.metalness=0; if(q.material.map) /* 흰 옷·피부가 워크 라이트에서 날아감 → 조금 낮추고, 여성 모델은 원래 사진처럼 따뜻하게 */ (/^f_s/.test(kind)||/fhead/.test(q.name))? d.material.color.setRGB(.80,.70,.61) : d.material.color.setScalar(.80); d.material.side=q.material.side; if(d.material.map){ d.material.map.anisotropy=8; if(KIND[kind].act) tintAct(d.material,col,skirt); else tint(d.material,kind,col); } else if(/skirt/.test(q.material.name)&&skirt) d.material.color.set(skirt); if(kind==='f_stand'&&/skirt/.test(q.material.name)){ sw.value=new THREE.Vector4(); sw.t={value:0}; sway(d.material,sw); } d.castShadow=d.receiveShadow=true; d.frustumCulled=false; parts.push(d); });
   const cl=[]; if(KIND[kind].seat) for(const d of parts) if(d.material.map){ armAttr(d); d.userData.u={uCA:{value:new THREE.Matrix4()},uCB:{value:new THREE.Matrix4()},uC1:{value:new THREE.Vector4()},uC2:{value:new THREE.Vector4()}}; cloth(d.material,d.userData.u,kind==='m_seat'); cl.push(d); }
   const g=new THREE.Group(), k=h/KIND[kind].h; g.scale.setScalar(k); g.add(c); return {g,parts,rig:{B,k,kind,rest:a.rest,pos:a.pos,g,sticks:{},cloth:cl,sw:sw.value?sw:null}};
 }
@@ -84,7 +94,11 @@ Object.assign(HAND,{
   bipa:{R:{d:[.55,-.35,.6],n:[.2,-.2,-.95],c:.85,m:'pluck'},L:{d:[-.2,.7,.5],n:[-.5,.2,-.85],c:1.1,m:'press'}},
   nagak:{R:{d:[.45,.35,.8],n:[.85,.2,-.2],c:.8},L:{d:[-.45,.35,.8],n:[-.85,.2,-.2],c:.8}},
   bak:{R:{d:[.4,.2,.85],n:[.6,-.3,-.6],c:1.2},L:{d:[-.4,-.1,.85],n:[-.6,.3,-.6],c:1.2}},
+  /* 검증 r5 과제1: 서양 악기는 HAND 가 없어 실사 몸이 팔을 내린 채 기타·바이올린이 떠 있었다 → gugak.json hold.grip 자리로 손을 보낸다 (비파·해금 손 모양을 빌림) */
+  e_guitar:{R:{d:[.5,-.5,.6],n:[.2,-.3,-.95],c:.85,m:'pluck'},L:{d:[-.15,.45,.85],n:[-.6,.1,-.8],c:1.1,m:'press'}},
+  violin:{tilt:.18,yaw:.15,R:{d:[.5,.05,.8],n:[.3,.9,-.2],c:1.0,m:'bow'},L:{d:[-.35,.5,.75],n:[-.7,-.1,-.6],c:1.15,m:'press'}},
 });
+HAND.bass_guitar=HAND.e_guitar;
 for(const k of ['ajaeng_dae','ajaeng_sanjo']) HAND[k].lean=.20;
 export const isLap=id=>!!HAND[id]?.lap;
 // 앉아 무릎에 얹는 악기(가야금·거문고): 오른쪽 머리는 무릎 위, 왼쪽 꼬리는 바닥 [가정: 무릎 높이 0.27m]

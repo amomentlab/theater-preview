@@ -1,0 +1,501 @@
+{
+ "id": "incheon_arts_small",
+ "name": "인천문화예술회관 소공연장 (Small Hall, Incheon Culture & Arts Center)",
+ "glb": "venues/incheon_arts_small/incheon_arts_small.glb",
+ "region": "인천 남동구",
+ "kind": "proscenium",
+ "seats_spec": 486,
+ "seats_built": 481,
+ "fixtures_built": 24,
+ "info": "인천문화예술회관 소공연장 (Small Hall, Incheon Culture & Arts Center) — 조사(spec.json) 기반 자동 생성. 좌석 481석. ⚠️ 실측 아님. ⚠️ 도면은 2017판(2025.5 재개관 전) — 열 높이·객석 벽은 2017 단면/평면, 좌석 수·배치는 2025 좌석배치도. 객석이 부채꼴이라 벽은 사다리꼴로 감쌈(앞쪽이 실제보다 넓음). 무대 벽 마름모꼴 → 대칭 상자. SUS 조명기 수 자료 없음. 마감색 가정",
+ "light_note": "조명: 보유 173대 · 모델에 24대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.7,
+ "screen": [
+  0,
+  2.48,
+  -6.25
+ ],
+ "dims": {
+  "name": "인천문화예술회관 소공연장 (Small Hall, Incheon Culture & Arts Center)",
+  "stageW": 27.0,
+  "stageD": 12.5,
+  "stageH": 0.88,
+  "apronD": 3.85,
+  "proW": 12.9,
+  "proH": 6.36,
+  "houseW": 31.5,
+  "houseD": 17.2,
+  "ceilH": 10.3
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#6c6868",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#222226",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#111113",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 173,
+ "fit_depth": null,
+ "grid_h": 14.3,
+ "hang_h": 13.88,
+ "assumed_keys": [],
+ "assumption_count": 6,
+ "sources": [
+  "small_theaterinfo_202610.pdf (Theatre Technical Information 2026.10, 19쪽)",
+  "small_stage_lighting_drawing.pdf (2017.2.28 단면도·평면/조명회로도 1/100, ICG-S-A3)",
+  "small_seatmap_250702.pdf (좌석배치도 2025.7.2)",
+  "small_stage_lighting_drawing.dwg — 맥에서 열 도구 없음, 안 읽음"
+ ],
+ "build_log": [
+  "좌석 생성 481석 (spec seats_total=486)",
+  "라인셋 25개 (배튼 높이 [가정] 8.44m)",
+  "[가정] BOX BOOM (측면투광실 FRONT) 높이 없음 → 13.04m",
+  "조명기 24대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 173"
+ ],
+ "rig": [
+  {
+   "name": "PROSCENIUM LIGHT BATTEN (앞무대조명)",
+   "kind": "light",
+   "z": 0.76,
+   "y": 7.75,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#1 SUS",
+   "kind": "light",
+   "z": -1.65,
+   "y": 7.75,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 SUS",
+   "kind": "light",
+   "z": -4.68,
+   "y": 7.75,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#3 SUS",
+   "kind": "light",
+   "z": -7.58,
+   "y": 7.75,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#4 SUS",
+   "kind": "light",
+   "z": -8.57,
+   "y": 7.75,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#5 SUS",
+   "kind": "light",
+   "z": -10.4,
+   "y": 7.75,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "CEILING COVE (천장투광실)",
+   "kind": "light",
+   "z": 8.3,
+   "y": 10.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": false,
+   "count": 18,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "BOX BOOM (측면투광실 FRONT)",
+   "kind": "boom",
+   "z": 3.8,
+   "y": 13.035,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": 6,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "02 SAFETY CURTAIN",
+   "kind": "fly",
+   "z": -0.46,
+   "y": 8.44,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "03 MAIN CURTAIN",
+   "kind": "fly",
+   "z": -0.69,
+   "y": 8.44,
+   "x0": -7.1,
+   "x1": 7.1,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "04 NO.1 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -0.88,
+   "y": 8.44,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "05 NO.1 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -1.08,
+   "y": 8.44,
+   "x0": -8.65,
+   "x1": 8.65,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "06 NO.2 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -1.4,
+   "y": 8.44,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "08 NO.3 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -2.58,
+   "y": 8.44,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "11 NO.4 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -3.0,
+   "y": 8.44,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "12 NO.5 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -3.43,
+   "y": 8.44,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "13 UPPER SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -3.6,
+   "y": 8.44,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "14 NO.2 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -4.25,
+   "y": 8.44,
+   "x0": -8.65,
+   "x1": 8.65,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "15 NO.6 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -4.47,
+   "y": 8.44,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "17 NO.7 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.55,
+   "y": 8.44,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "20 NO.8 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.97,
+   "y": 8.44,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "21 NO.3 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -6.25,
+   "y": 8.44,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "22 NO.9 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -6.59,
+   "y": 8.44,
+   "x0": -8.05,
+   "x1": 8.05,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "23 NO.10 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -6.88,
+   "y": 8.44,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "24 FRONT SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -7.15,
+   "y": 8.44,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "27 NO.11 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -9.05,
+   "y": 8.44,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "28 NO.12 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -9.41,
+   "y": 8.44,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "30 NO.13 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -11.0,
+   "y": 8.44,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.05,
+   "src": "small_theaterinfo_202610.pdf p6 우측(SR, 하수=−x) 벽 10.5 − 프로시니엄 반폭 6.45",
+   "assumed": false
+  },
+  "R": {
+   "w": 10.05,
+   "src": "small_theaterinfo_202610.pdf p6 좌측(SL, 상수=+x) 벽 16.5 − 6.45",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "사각·삼각 덧마루 높이 150, 받침통 1.5자 70개, 1994년 제작 (small_theaterinfo_202610.pdf p10 «19. 덧마루» — 표 칸 정렬이 깨져 크기별 수량은 못 읽음)",
+  "stock_legs": "머리막 13,000×2,000 3(라이트 바튼에 고정) · 흑막 14,000×7,000 1(싸이크 대용) · 백막 14,000×7,000 1(스크린 대용) · 망사막 14,000×7,000 1 · 끌막 17,300×8,000 3 (small_theaterinfo_202610.pdf p11)"
+ },
+ "lights": [
+  {
+   "t": "Spotlight FN HY LED 200 WW Fresnel 14~81° 200W",
+   "c": 48,
+   "k": "fresnel"
+  },
+  {
+   "t": "EK E PROFILE HP ERS 26° 205W",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Standard 36° 750W",
+   "c": 28,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 25~50° 750W",
+   "c": 35,
+   "k": "ers"
+  },
+  {
+   "t": "Kupo Par64 Can 1000W",
+   "c": 70,
+   "k": "par"
+  },
+  {
+   "t": "Claypaky AROLLA PROFILE MP 740W (Moving)",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "LYCIAN SUPERSTAR 1000 LED (Follow Spot)",
+   "c": 2,
+   "k": "follow"
+  }
+ ]
+}

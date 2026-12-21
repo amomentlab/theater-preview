@@ -1,0 +1,300 @@
+{
+ "id": "guri_yuchae",
+ "name": "구리아트홀 유채꽃소극장 (Guri Art Hall Yuchaekkot Small Theater)",
+ "glb": "venues/guri_yuchae/guri_yuchae.glb",
+ "region": "경기 구리시",
+ "kind": "proscenium",
+ "seats_spec": 280,
+ "seats_built": 280,
+ "fixtures_built": 48,
+ "info": "구리아트홀 유채꽃소극장 (Guri Art Hall Yuchaekkot Small Theater) — 조사(spec.json) 기반 자동 생성. 좌석 280석. ⚠️ 실측 아님. ⚠️ 도면 글자가 윤곽선이라 숫자를 직접 읽지 못한 곳은 축척 판독. 단 높이·천장·그리드·프로시니엄 높이는 판독 근사. 무대 뒤 수납 객석은 모델에 없음. 마감색 사진 없음",
+ "light_note": "조명: 보유 자료 없음 · 모델에 48대 작도 · 조명 장비 목록 PDF 없음 — 조명기 대수는 평면도에 그려진 것",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.4,
+ "screen": [
+  0,
+  2.7,
+  -3.25
+ ],
+ "dims": {
+  "name": "구리아트홀 유채꽃소극장 (Guri Art Hall Yuchaekkot Small Theater)",
+  "stageW": 13.0,
+  "stageD": 6.5,
+  "stageH": 1.1,
+  "apronD": 0.0,
+  "proW": 12.0,
+  "proH": 4.6,
+  "houseW": 13.0,
+  "houseD": 17.8,
+  "ceilH": 8.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 7.4,
+ "hang_h": 8.1,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 2,
+ "sources": [
+  "무대 평면도 PDF.pdf (1/50)",
+  "무대 단면도 PDF.pdf (1/50)",
+  "무대기계목록 PDF.pdf (UPPER STAGE MACHINERY LIST)",
+  "무대장비목록 PDF.pdf (3쪽)",
+  "무대 평면도·단면도 CAD.dwg (열 도구 없음)"
+ ],
+ "build_log": [
+  "좌석 생성 280석 (spec seats_total=280)",
+  "라인셋 7개 (배튼 높이 [가정] 6.9m)",
+  "조명기 48대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "LIGHT BATTEN 1 (객석)",
+   "kind": "light",
+   "z": 5.25,
+   "y": 6.78,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": 10,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LIGHT BATTEN 2 (객석)",
+   "kind": "light",
+   "z": 2.87,
+   "y": 6.78,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": 10,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LIGHT BATTEN 3",
+   "kind": "light",
+   "z": -0.9,
+   "y": 6.78,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": 10,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LIGHT BATTEN 4",
+   "kind": "light",
+   "z": -2.88,
+   "y": 6.78,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": 9,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LIGHT BATTEN 5",
+   "kind": "light",
+   "z": -4.78,
+   "y": 6.78,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": 9,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "CYCLORAMA LIGHT BATTEN",
+   "kind": "light",
+   "z": -5.17,
+   "y": 6.78,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FLY SET BATTEN 4 (HEAD C)",
+   "kind": "fly",
+   "z": -0.03,
+   "y": 6.9,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "DRAW CURTAIN",
+   "kind": "fly",
+   "z": -0.45,
+   "y": 6.9,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "FLY SET BATTEN 5",
+   "kind": "fly",
+   "z": -1.48,
+   "y": 6.9,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "FLY SET BATTEN 6 (HEAD C)",
+   "kind": "fly",
+   "z": -3.34,
+   "y": 6.9,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "ROLL SCREEN",
+   "kind": "fly",
+   "z": -3.85,
+   "y": 6.9,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "FLY SET BATTEN 7",
+   "kind": "fly",
+   "z": -5.69,
+   "y": 6.9,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "CYCLORAMA BATTEN",
+   "kind": "fly",
+   "z": -6.0,
+   "y": 6.9,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -6.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.5,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.5,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "음향반사판, 그랜드피아노 Kawai RX-7H, 덧마루(사각·삼각 다수)·연주단 (무대장비목록 PDF.pdf p1~3)",
+  "stock_legs": "배경막 10×4.7 흑·백, 샤막 10×4.7 흑·백, 스크린 6×6 (무대장비목록 PDF.pdf p1), SIDE CURTAIN 1,500L×7,000H ×4 · 3,000L×7,000H ×2"
+ },
+ "lights": []
+}

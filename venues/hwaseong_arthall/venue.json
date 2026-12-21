@@ -1,0 +1,713 @@
+{
+ "id": "hwaseong_arthall",
+ "name": "유앤아이센터 화성아트홀 (Hwaseong Art Hall)",
+ "glb": "venues/hwaseong_arthall/hwaseong_arthall.glb",
+ "region": "경기 화성시",
+ "kind": "proscenium",
+ "seats_spec": 678,
+ "seats_built": 678,
+ "fixtures_built": 0,
+ "info": "유앤아이센터 화성아트홀 (Hwaseong Art Hall) — 조사(spec.json) 기반 자동 생성. 좌석 678석. ⚠️ 실측 아님. ⚠️ 라인셋 z 는 간격 열 누적(판독). 조명봉 높이·FOH 위치 일부 가정. 좌석 블록 열별 수 판독(±1). 마감 가정",
+ "light_note": "조명: 보유 359대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.4,
+ "screen": [
+  0,
+  2.5,
+  -7.685
+ ],
+ "dims": {
+  "name": "유앤아이센터 화성아트홀 (Hwaseong Art Hall)",
+  "stageW": 38.86,
+  "stageD": 15.37,
+  "stageH": 0.9,
+  "apronD": 4.08,
+  "proW": 15.08,
+  "proH": 8.5,
+  "houseW": 26.0,
+  "houseD": 21.25,
+  "ceilH": 13.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3b2a20",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3b2a20",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3a30",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2e2e32",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2220",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff485b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 359,
+ "fit_depth": null,
+ "grid_h": 23.75,
+ "hang_h": 22.7,
+ "assumed_keys": [],
+ "assumption_count": 16,
+ "sources": [
+  "2. 화성아트홀 무대 기술자료(2026.01).pdf",
+  "1. 화성아트홀 일반사항(2026.01).pdf",
+  "3. 화성아트홀 조명 기술자료(2026.01).pdf",
+  "4. 화성아트홀 음향 기술자료(2026.01).pdf",
+  "hwaseong_arthall_seats.jpg"
+ ],
+ "build_log": [
+  "좌석 생성 678석 (spec seats_total=678)",
+  "라인셋 30개 (배튼 높이 [가정] 10.6m)",
+  "[가정] UPPER HORIZONT LIGHT BATTEN 높이 없음 → 10.6m",
+  "[가정] #4 LIGHT BATTEN 높이 없음 → 10.6m",
+  "[가정] #3 LIGHT BATTEN 높이 없음 → 10.6m",
+  "[가정] #2 LIGHT BATTEN 높이 없음 → 10.6m",
+  "[가정] #1 LIGHT BATTEN 높이 없음 → 10.6m",
+  "[가정] APRON LIGHT BATTEN 높이 없음 → 10.6m",
+  "[가정] SIDE LIGHT BATTEN (L) 높이 없음 → 10.6m",
+  "[가정] SIDE LIGHT BATTEN (R) 높이 없음 → 10.6m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 359"
+ ],
+ "rig": [
+  {
+   "name": "UPPER HORIZONT LIGHT BATTEN",
+   "kind": "light",
+   "z": -13.22,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#4 LIGHT BATTEN",
+   "kind": "light",
+   "z": -12.12,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#3 LIGHT BATTEN",
+   "kind": "light",
+   "z": -9.07,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 LIGHT BATTEN",
+   "kind": "light",
+   "z": -5.21,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#1 LIGHT BATTEN",
+   "kind": "light",
+   "z": -2.2,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "APRON LIGHT BATTEN",
+   "kind": "light",
+   "z": 2.2,
+   "y": 10.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SIDE LIGHT BATTEN (L)",
+   "kind": "light",
+   "z": -6.0,
+   "y": 10.6,
+   "x0": -11.5,
+   "x1": -10.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SIDE LIGHT BATTEN (R)",
+   "kind": "light",
+   "z": -6.0,
+   "y": 10.6,
+   "x0": 10.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 CEILING",
+   "kind": "light",
+   "z": 7.0,
+   "y": 11.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 CEILING",
+   "kind": "light",
+   "z": 13.0,
+   "y": 12.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "BALCONY",
+   "kind": "light",
+   "z": 15.8,
+   "y": 6.0,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FRONT SIDE (L)",
+   "kind": "boom",
+   "z": 4.0,
+   "y": 5.0,
+   "x0": -10.7,
+   "x1": -10.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FRONT SIDE (R)",
+   "kind": "boom",
+   "z": 4.0,
+   "y": 5.0,
+   "x0": 10.3,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -14.46,
+   "y": 10.6,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#17 SET BATTEN",
+   "kind": "fly",
+   "z": -14.25,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#5 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -13.95,
+   "y": 10.6,
+   "x0": -10.25,
+   "x1": 10.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#16 SET BATTEN",
+   "kind": "fly",
+   "z": -13.66,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#15 SET BATTEN",
+   "kind": "fly",
+   "z": -12.67,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#14 SET BATTEN",
+   "kind": "fly",
+   "z": -11.63,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#4 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -11.29,
+   "y": 10.6,
+   "x0": -10.25,
+   "x1": 10.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#13 SET BATTEN",
+   "kind": "fly",
+   "z": -10.95,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#12 SET BATTEN",
+   "kind": "fly",
+   "z": -10.59,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "FRONT SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -10.09,
+   "y": 10.6,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#11 SET BATTEN",
+   "kind": "fly",
+   "z": -9.7,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#10 SET BATTEN",
+   "kind": "fly",
+   "z": -9.46,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#3 UPPER SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -8.54,
+   "y": 10.6,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#3 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -7.84,
+   "y": 10.6,
+   "x0": -10.25,
+   "x1": 10.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#9 SET BATTEN",
+   "kind": "fly",
+   "z": -7.52,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#8 SET BATTEN",
+   "kind": "fly",
+   "z": -7.09,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#7 SET BATTEN",
+   "kind": "fly",
+   "z": -6.64,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#6 SET BATTEN",
+   "kind": "fly",
+   "z": -6.21,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#2 UPPER SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -5.79,
+   "y": 10.6,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SCREEN",
+   "kind": "fly",
+   "z": -4.76,
+   "y": 10.6,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#2 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -4.46,
+   "y": 10.6,
+   "x0": -10.25,
+   "x1": 10.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#5 SET BATTEN",
+   "kind": "fly",
+   "z": -4.07,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#4 SET BATTEN",
+   "kind": "fly",
+   "z": -3.62,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#1 UPPER SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -3.04,
+   "y": 10.6,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#3 SET BATTEN",
+   "kind": "fly",
+   "z": -2.54,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#2 SET BATTEN",
+   "kind": "fly",
+   "z": -1.7,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#1 SET BATTEN",
+   "kind": "fly",
+   "z": -1.26,
+   "y": 10.6,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "#1 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -0.88,
+   "y": 10.6,
+   "x0": -10.25,
+   "x1": 10.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "HEAD CURTAIN",
+   "kind": "fly",
+   "z": -0.63,
+   "y": 10.6,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -15.37,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 11.81,
+   "src": "2. 화성아트홀 무대 기술자료(2026.01).pdf p1 «하수 측무대 11,810»",
+   "assumed": false
+  },
+  "R": {
+   "w": 11.96,
+   "src": "2. 화성아트홀 무대 기술자료(2026.01).pdf p1 «상수 측무대 11,960»",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "머리막 18,000×3,000 · 다리막 5,000×12,000 · 전장막 23,000×10,000 · 샤막 18,000×9,500 (2. 화성아트홀 무대 기술자료(2026.01).pdf p2)"
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four 19°",
+   "c": 36,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 26°",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36°",
+   "c": 13,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 50°",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 15~30°",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 25~50°",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "ADB DS205 2kW",
+   "c": 28,
+   "k": "ers"
+  },
+  {
+   "t": "ADB DN205 2kW",
+   "c": 24,
+   "k": ""
+  },
+  {
+   "t": "ADB C101 1.2kW Fresnel",
+   "c": 10,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB F101 1.2kW Fresnel",
+   "c": 72,
+   "k": "fresnel"
+  },
+  {
+   "t": "KUPO PAR64 1kW",
+   "c": 46,
+   "k": "par"
+  },
+  {
+   "t": "KUPO PAR46 250W",
+   "c": 40,
+   "k": "par"
+  },
+  {
+   "t": "Philips SL-BAL 640 (Horizont)",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "San-ei Xenon 2kW follow",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "Clay Paky Alpha Spot QWO800",
+   "c": 5,
+   "k": ""
+  },
+  {
+   "t": "Martin MAC Aura",
+   "c": 11,
+   "k": "mvw"
+  }
+ ]
+}

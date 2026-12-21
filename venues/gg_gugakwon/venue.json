@@ -1,0 +1,482 @@
+{
+ "id": "gg_gugakwon",
+ "name": "경기아트센터 경기국악원 국악당",
+ "glb": "venues/gg_gugakwon/gg_gugakwon.glb",
+ "region": "경기 용인시",
+ "kind": "proscenium",
+ "seats_spec": 426,
+ "seats_built": 426,
+ "fixtures_built": 0,
+ "info": "경기아트센터 경기국악원 국악당 — 조사(spec.json) 기반 자동 생성. 좌석 426석. ⚠️ 실측 아님. ⚠️ 좌석 배치도·객석 평면 없음 → 열당 좌석·객석 폭 가정. 소대 좌우 방향 ⚠️. 조명 목록 없음",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.4,
+ "screen": [
+  0,
+  2.6,
+  -7.6
+ ],
+ "dims": {
+  "name": "경기아트센터 경기국악원 국악당",
+  "stageW": 38.4,
+  "stageD": 15.2,
+  "stageH": 1.0,
+  "apronD": 4.21,
+  "proW": 14.0,
+  "proH": 7.85,
+  "houseW": 23.0,
+  "houseD": 18.72,
+  "ceilH": 14.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3a2c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3a2c",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a4636",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2c2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 22.0,
+ "hang_h": 21.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 14,
+ "sources": [
+  "unzip/국악당 무대 평면도.pdf (1/100, 오른쪽 누적 거리 표기 mm)",
+  "unzip/국악당 무대 측면도.pdf (측면도, 250dpi 렌더 «18720» 948px = 50.6px/m)",
+  "ggad_upper_stage.pdf (상부무대기계 제원 — 배튼 사이 DISTANCE)",
+  "ggad_lower_stage.pdf",
+  "국악당 무대장비현황.pdf",
+  "국악당 2020(평면,측면).dwg (열지 못함)"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 426석 (spec seats_total=426)",
+  "라인셋 30개 (배튼 높이 [가정] 10.05m)",
+  "[가정] 35 APRON TOP LIGHT BATTEN 높이 없음 → 10.05m",
+  "[가정] 04 NO.1 TOP(SUSPENSION) LIGHT BATTEN 높이 없음 → 10.05m",
+  "[가정] 12 NO.2 TOP(SUSPENSION) LIGHT BATTEN 높이 없음 → 10.05m",
+  "[가정] 25 NO.3 TOP(SUSPENSION) LIGHT BATTEN 높이 없음 → 10.05m",
+  "[가정] 31 UPPER HORIZONTAL LIGHT BATTEN 높이 없음 → 10.05m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "35 APRON TOP LIGHT BATTEN",
+   "kind": "light",
+   "z": 1.055,
+   "y": 10.05,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "04 NO.1 TOP(SUSPENSION) LIGHT BATTEN",
+   "kind": "light",
+   "z": -1.545,
+   "y": 10.05,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "12 NO.2 TOP(SUSPENSION) LIGHT BATTEN",
+   "kind": "light",
+   "z": -4.495,
+   "y": 10.05,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "25 NO.3 TOP(SUSPENSION) LIGHT BATTEN",
+   "kind": "light",
+   "z": -8.945,
+   "y": 10.05,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "31 UPPER HORIZONTAL LIGHT BATTEN",
+   "kind": "light",
+   "z": -11.495,
+   "y": 10.05,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "01 MAIN CURTAIN",
+   "kind": "fly",
+   "z": -0.245,
+   "y": 10.05,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "02 NO.1 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -0.645,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "03 NO.1 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -0.945,
+   "y": 10.05,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "05 NO.1 UPPER SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -2.345,
+   "y": 10.05,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "08 FRONT SCREEN / SCREEN COVER",
+   "kind": "fly",
+   "z": -2.845,
+   "y": 10.05,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "09 NO.2 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -3.245,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "10 NO.3 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -3.695,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "11 NO.2 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -3.995,
+   "y": 10.05,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "13 NO.2 UPPER SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -5.195,
+   "y": 10.05,
+   "x0": -6.4,
+   "x1": 6.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "16 NO.4 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.785,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "17 NO.5 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -6.175,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "18 NO.6 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -6.565,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "19 NO.7 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -6.955,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "20 NO.8 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -7.345,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "21 NO.3 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -7.745,
+   "y": 10.05,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "22 NO.3 UPPER SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -8.195,
+   "y": 10.05,
+   "x0": -5.95,
+   "x1": 5.95,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "26 FRONT SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -9.695,
+   "y": 10.05,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "27 NO.9 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -10.095,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "28 NO.10 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -10.395,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "29 NO.11 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -10.695,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "30 NO.4 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -11.045,
+   "y": 10.05,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "32 NO.12 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -11.995,
+   "y": 10.05,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "33 HORIZONTAL CURTAIN (BLACK)",
+   "kind": "fly",
+   "z": -12.395,
+   "y": 10.05,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "34 HORIZONTAL CURTAIN (WHITE)",
+   "kind": "fly",
+   "z": -12.795,
+   "y": 10.05,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -15.2,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 17.8,
+   "src": "unzip/국악당 무대 평면도.pdf (1/100, 오른쪽 누적 거리 표기 mm) «17800» (왜건 수납 측무대 포함)",
+   "assumed": false
+  },
+  "R": {
+   "w": 6.4,
+   "src": "unzip/국악당 무대 평면도.pdf (1/100, 오른쪽 누적 거리 표기 mm) «6400»",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

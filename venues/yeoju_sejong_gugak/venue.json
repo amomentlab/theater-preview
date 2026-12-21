@@ -1,0 +1,412 @@
+{
+ "id": "yeoju_sejong_gugak",
+ "name": "여주 세종국악당 (Yeoju Sejong Gugakdang)",
+ "glb": "venues/yeoju_sejong_gugak/yeoju_sejong_gugak.glb",
+ "region": "경기 여주시",
+ "kind": "proscenium",
+ "seats_spec": 392,
+ "seats_built": 392,
+ "fixtures_built": 38,
+ "info": "여주 세종국악당 (Yeoju Sejong Gugakdang) — 조사(spec.json) 기반 자동 생성. 좌석 392석. ⚠️ 실측 아님. ⚠️ 라인셋 위치는 첫·마지막 값 사이 균등 배분 가정. 좌석배치도가 없어 열별 좌석 수 가정. 마감색 가정",
+ "light_note": "조명: 보유 67대 · 모델에 38대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.9,
+ "screen": [
+  0,
+  2.25,
+  -4.21
+ ],
+ "dims": {
+  "name": "여주 세종국악당 (Yeoju Sejong Gugakdang)",
+  "stageW": 17.4,
+  "stageD": 8.42,
+  "stageH": 0.65,
+  "apronD": 2.06,
+  "proW": 9.83,
+  "proH": 5.94,
+  "houseW": 16.6,
+  "houseD": 17.3,
+  "ceilH": 9.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6c56",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#a4876c",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 67,
+ "fit_depth": null,
+ "grid_h": 13.12,
+ "hang_h": 12.44,
+ "assumed_keys": [],
+ "assumption_count": 50,
+ "sources": [
+  "sejong_gugak_techinfo_2610.pdf",
+  "sejong_gugak_machinery_drawing.pdf",
+  "sejong_gugak_lighting_2610.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 392석 (spec seats_total=392)",
+  "라인셋 15개 (배튼 높이 [가정] 7.79m)",
+  "[가정] NO.1 SUSPENSION LIGHT BATTEN 높이 없음 → 7.79m",
+  "[가정] NO.2 SUSPENSION LIGHT BATTEN 높이 없음 → 7.79m",
+  "[가정] NO.3 SUSPENSION LIGHT BATTEN 높이 없음 → 7.79m",
+  "[가정] NO.4 SUSPENSION LIGHT BATTEN (UPPER LIGHT) 높이 없음 → 7.79m",
+  "조명기 38대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 67"
+ ],
+ "rig": [
+  {
+   "name": "NO.1 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -2.27,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -3.44,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": 10,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -4.6,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.4 SUSPENSION LIGHT BATTEN (UPPER LIGHT)",
+   "kind": "light",
+   "z": -6.06,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 (Ceiling Room)",
+   "kind": "light",
+   "z": 9.0,
+   "y": 9.0,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SAFETY CURTAIN",
+   "kind": "fly",
+   "z": -0.17,
+   "y": 7.79,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "PLACARD BATTEN",
+   "kind": "fly",
+   "z": -1.69,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -1.98,
+   "y": 7.79,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 UPPER SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -2.56,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -2.85,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "NO.2 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -3.15,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "NO.3 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -3.73,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "NO.2 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -4.02,
+   "y": 7.79,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FRONT SCREEN",
+   "kind": "fly",
+   "z": -4.31,
+   "y": 7.79,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 UPPER SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -4.89,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.4 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.18,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "NO.5 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.48,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "NO.6 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.77,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "FRONT SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -6.35,
+   "y": 7.79,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -6.64,
+   "y": 7.79,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.42,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.845,
+   "src": "8.76 − 4.915 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.725,
+   "src": "8.64 − 4.915 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "끌막 W15,770×H6,500·W15,200×H6,500 ×2 (sejong_gugak_techinfo_2610.pdf (극장기술정보 2026.10, 한문연 양식 19쪽) p10)"
+ },
+ "lights": [
+  {
+   "t": "Silverstar FREZNO ze-2 LED Fresnel",
+   "c": 24,
+   "k": "fresnel"
+  },
+  {
+   "t": "3S-CDX-02 ERS 26°",
+   "c": 1,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 15~30°",
+   "c": 18,
+   "k": "ers"
+  },
+  {
+   "t": "Silverstar SOLAR ze LED PAR",
+   "c": 20,
+   "k": "par"
+  },
+  {
+   "t": "Acme Xperior 700SZ Spot",
+   "c": 3,
+   "k": ""
+  },
+  {
+   "t": "Griven Dardo 2500 HMI follow",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Antari Ice-101 Fog (사용불가)",
+   "c": null,
+   "k": "haze"
+  }
+ ]
+}

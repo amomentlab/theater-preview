@@ -1,0 +1,312 @@
+{
+ "id": "goyang_aram_saerasae",
+ "name": "고양아람누리 새라새극장 (Goyang Aram Nuri Saerasae Theater)",
+ "glb": "venues/goyang_aram_saerasae/goyang_aram_saerasae.glb",
+ "region": "경기 고양시",
+ "kind": "proscenium",
+ "seats_spec": 300,
+ "seats_built": 300,
+ "fixtures_built": 0,
+ "info": "고양아람누리 새라새극장 (Goyang Aram Nuri Saerasae Theater) — 조사(spec.json) 기반 자동 생성. 좌석 300석. ⚠️ 실측 아님. ⚠️ 가변 극장(객석 리프트 16대). 좌석 배치 그림이 없어 1층 12열·2층 갤러리 2열 배치 전부 가정(층별 합계만 공식). 걸이 이름 배정 가정. 마감색 가정",
+ "light_note": "조명: 보유 250대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.0,
+ "screen": [
+  0,
+  1.6,
+  -5.65
+ ],
+ "dims": {
+  "name": "고양아람누리 새라새극장 (Goyang Aram Nuri Saerasae Theater)",
+  "stageW": 21.3,
+  "stageD": 11.3,
+  "stageH": 0.0,
+  "apronD": 1.6,
+  "proW": 11.9,
+  "proH": 6.0,
+  "houseW": 16.8,
+  "houseD": 16.4,
+  "ceilH": 7.6
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2e2e32",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#202022",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ab4f5b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 250,
+ "fit_depth": null,
+ "grid_h": 7.7,
+ "hang_h": 7.0,
+ "assumed_keys": [],
+ "assumption_count": 14,
+ "sources": [
+  "Technical_Data.pdf",
+  "s_stage_setting.pdf",
+  "ground_plan(25v2).pdf",
+  "sectional(25v2).pdf",
+  "dwg 2종(열 도구 없음)"
+ ],
+ "build_log": [
+  "좌석 생성 300석 (spec seats_total=300)",
+  "라인셋 10개 (배튼 높이 [가정] 7.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 250"
+ ],
+ "rig": [
+  {
+   "name": "브릿지 1 (무대 위)",
+   "kind": "light",
+   "z": 1.42,
+   "y": 7.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "브릿지 2 (무대 위)",
+   "kind": "light",
+   "z": 5.45,
+   "y": 7.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "브릿지 3 (무대 위)",
+   "kind": "light",
+   "z": 9.57,
+   "y": 7.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "캣워크 1 (객석 위)",
+   "kind": "light",
+   "z": -2.84,
+   "y": 6.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "캣워크 2 (객석 위)",
+   "kind": "light",
+   "z": -6.16,
+   "y": 6.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "캣워크 3 (객석 위)",
+   "kind": "light",
+   "z": -10.66,
+   "y": 6.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "DRAW CURTAIN",
+   "kind": "fly",
+   "z": 0.24,
+   "y": 7.2,
+   "x0": -8.25,
+   "x1": 8.25,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  },
+  {
+   "name": "SET No.3 (객석)",
+   "kind": "fly",
+   "z": -3.93,
+   "y": 7.2,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  },
+  {
+   "name": "SET No.2 (객석)",
+   "kind": "fly",
+   "z": -7.58,
+   "y": 7.2,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  },
+  {
+   "name": "SET No.1 (객석)",
+   "kind": "fly",
+   "z": -8.29,
+   "y": 7.2,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": 350
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -11.3,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.3,
+   "src": "s_stage_setting.pdf (주요치수·무대장비목록 2025.01) «하수 프로시니엄 → 하수 벽 4.3»",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.7,
+   "src": "s_stage_setting.pdf (주요치수·무대장비목록 2025.01) «상수 프로시니엄 → 상수 벽 4.7»",
+   "assumed": false
+  },
+  "legs": {
+   "w": 2.8,
+   "h": 7.0,
+   "pairs": 2,
+   "src": "s_stage_setting.pdf (주요치수·무대장비목록 2025.01) p2 «다리막 2,800×7,000 2조 이동식»",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "들막 14,300×7,200 · 동서막 8,000×7,000 2조 · 끌막 15,000×6,500·16,500×7,000 · 흑막·백막 18,000×7,000 · 롤스크린 6,000×7,000 (s_stage_setting.pdf (주요치수·무대장비목록 2025.01))"
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four 19°",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 26°",
+   "c": 42,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36°",
+   "c": 38,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 50°",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "Xenon UFS 1000A follow",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "Marumo 8\" Fresnel 1.5kW",
+   "c": 56,
+   "k": "fresnel"
+  },
+  {
+   "t": "KUPO PAR64 MFL 1kW",
+   "c": 52,
+   "k": "par"
+  },
+  {
+   "t": "KUPO PAR46 250W",
+   "c": 32,
+   "k": "par"
+  }
+ ]
+}

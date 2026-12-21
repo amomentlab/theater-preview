@@ -1,0 +1,560 @@
+{
+ "id": "gwangju_namhansanseong",
+ "name": "광주시문화예술의전당 남한산성홀 (Gwangju Arts Center Namhansanseong Hall)",
+ "glb": "venues/gwangju_namhansanseong/gwangju_namhansanseong.glb",
+ "region": "경기 광주시",
+ "kind": "proscenium",
+ "seats_spec": 1038,
+ "seats_built": 1026,
+ "fixtures_built": 0,
+ "info": "광주시문화예술의전당 남한산성홀 (Gwangju Arts Center Namhansanseong Hall) — 조사(spec.json) 기반 자동 생성. 좌석 1026석. ⚠️ 실측 아님. ⚠️ 좌석배치도가 없어 객석 열·블록은 층별 공식 수에 맞춘 가정이다(⚠️ 가장 큰 가정). 프로시니엄 높이·무대 높이 근사. 배튼 길이·하중·조명 장비 자료 없음. 마감색 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명 장비 목록 자료 없음 → 걸이만 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 14.4,
+ "screen": [
+  0,
+  2.6,
+  -7.425
+ ],
+ "dims": {
+  "name": "광주시문화예술의전당 남한산성홀 (Gwangju Arts Center Namhansanseong Hall)",
+  "stageW": 44.2,
+  "stageD": 14.85,
+  "stageH": 1.0,
+  "apronD": 1.4,
+  "proW": 17.0,
+  "proH": 11.0,
+  "houseW": 27.6,
+  "houseD": 28.5,
+  "ceilH": 15.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3c34",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#26221f",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 29.5,
+ "hang_h": 29.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 19,
+ "sources": [
+  "a1_1_batten_schedule.pdf",
+  "unzip/1. 남한산성홀 무대평면도.pdf",
+  "unzip/3. 남한산성홀 단면도.pdf",
+  "2·4 음향반사판 평면·단면 (안 읽음)",
+  "dwg 4종 (열 도구 없음)"
+ ],
+ "build_log": [
+  "피트 15.9×2.98 아래 2.5m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 1026석 (spec seats_total=1038)",
+  "라인셋 37개 (배튼 높이 [가정] 13.2m)",
+  "[가정] Apron 높이 없음 → 13.2m",
+  "[가정] L.B #1 높이 없음 → 13.2m",
+  "[가정] L.B #3 높이 없음 → 13.2m",
+  "[가정] L.B #4 높이 없음 → 13.2m",
+  "[가정] Upper Hori 높이 없음 → 13.2m",
+  "[가정] L.B #2 높이 없음 → 13.2m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "Apron",
+   "kind": "light",
+   "z": 1.21,
+   "y": 13.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "L.B #1",
+   "kind": "light",
+   "z": -1.61,
+   "y": 13.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "L.B #3",
+   "kind": "light",
+   "z": -7.82,
+   "y": 13.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "L.B #4",
+   "kind": "light",
+   "z": -10.0,
+   "y": 13.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper Hori",
+   "kind": "light",
+   "z": -10.41,
+   "y": 13.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "L.B #2",
+   "kind": "light",
+   "z": -4.49,
+   "y": 13.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Black",
+   "kind": "fly",
+   "z": -12.87,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "White",
+   "kind": "fly",
+   "z": -12.62,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #30",
+   "kind": "fly",
+   "z": -12.33,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #29",
+   "kind": "fly",
+   "z": -12.02,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #28",
+   "kind": "fly",
+   "z": -11.72,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #27",
+   "kind": "fly",
+   "z": -11.43,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #26",
+   "kind": "fly",
+   "z": -11.12,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #25",
+   "kind": "fly",
+   "z": -10.82,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #23(Draw)",
+   "kind": "fly",
+   "z": -9.36,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #22",
+   "kind": "fly",
+   "z": -8.94,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #21",
+   "kind": "fly",
+   "z": -8.53,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #20",
+   "kind": "fly",
+   "z": -8.24,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #19",
+   "kind": "fly",
+   "z": -7.48,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #18",
+   "kind": "fly",
+   "z": -7.1,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #17",
+   "kind": "fly",
+   "z": -6.82,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #16",
+   "kind": "fly",
+   "z": -6.51,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #15",
+   "kind": "fly",
+   "z": -6.26,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #13",
+   "kind": "fly",
+   "z": -5.61,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #12",
+   "kind": "fly",
+   "z": -5.3,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #11",
+   "kind": "fly",
+   "z": -5.0,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #10(Draw)",
+   "kind": "fly",
+   "z": -4.05,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #9",
+   "kind": "fly",
+   "z": -3.75,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #8",
+   "kind": "fly",
+   "z": -3.46,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #7",
+   "kind": "fly",
+   "z": -3.15,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #6",
+   "kind": "fly",
+   "z": -2.86,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #5",
+   "kind": "fly",
+   "z": -2.61,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #3",
+   "kind": "fly",
+   "z": -1.94,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #2",
+   "kind": "fly",
+   "z": -1.23,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Set #1",
+   "kind": "fly",
+   "z": -0.85,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "House Curtain",
+   "kind": "fly",
+   "z": -0.55,
+   "y": 13.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -14.85,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 13.6,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 13.6,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "자료 없음",
+  "stock_legs": "자료 없음"
+ },
+ "lights": []
+}

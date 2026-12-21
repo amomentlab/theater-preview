@@ -1,0 +1,232 @@
+{
+ "id": "ansan_byeolmuri",
+ "name": "안산문화예술의전당 별무리극장 (블랙박스)",
+ "glb": "venues/ansan_byeolmuri/ansan_byeolmuri.glb",
+ "region": "경기 안산시",
+ "kind": "blackbox",
+ "seats_spec": 140,
+ "seats_built": 140,
+ "fixtures_built": 0,
+ "info": "안산문화예술의전당 별무리극장 (블랙박스) — 조사(spec.json) 기반 자동 생성. 좌석 140석. ⚠️ 실측 아님. ⚠️ 좌석 배치도 없음(가변석 140) → 배치·무대 구역 전부 가정. 평면 축척 표기가 측면도와 안 맞아 측면 «8250 stroke» 로 축척. 조명 목록 없음",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.4,
+ "screen": [
+  0,
+  1.6,
+  -4.0
+ ],
+ "dims": {
+  "name": "안산문화예술의전당 별무리극장 (블랙박스)",
+  "stageW": 15.0,
+  "stageD": 8.0,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 15.0,
+  "proH": 13.0,
+  "houseW": 17.3,
+  "houseD": 9.3,
+  "ceilH": 13.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#141414",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#141414",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#111111",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#0c0c0c",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#404040",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 11.0,
+ "hang_h": 10.05,
+ "assumed_keys": [],
+ "assumption_count": 14,
+ "sources": [
+  "unzip/무대/평면도/B_ground plan.pdf (평면도, 500×500 격자, 방이 정사각 648×647px)",
+  "unzip/무대/측면도/B_side view.pdf (측면도, «1/60(A3)» 표기지만 레터 크기 — 250dpi 렌더에서 «8250 stroke» 475px = 57.6px/m 로 축척)",
+  "별무리_조명회로도.pdf",
+  "안산문화재단 별무리 음향 기술 목록 자료_261104.pdf",
+  "*.dwg (열지 못함)"
+ ],
+ "build_log": [
+  "좌석 생성 140석 (spec seats_total=140)",
+  "라인셋 13개 (배튼 높이 [가정] 8.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "NO.1,2 LIGHT BRIDGE",
+   "kind": "light",
+   "z": 6.67,
+   "y": 9.3,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3,4 LIGHT BRIDGE",
+   "kind": "light",
+   "z": 3.68,
+   "y": 9.3,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.5,6 LIGHT BRIDGE",
+   "kind": "light",
+   "z": 0.7,
+   "y": 9.3,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.7,8 LIGHT BRIDGE",
+   "kind": "light",
+   "z": -2.29,
+   "y": 9.3,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.9,10 LIGHT BRIDGE",
+   "kind": "light",
+   "z": -5.27,
+   "y": 9.3,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.16~20 ONE POINT HOIST (26~30)",
+   "kind": "fly",
+   "z": -0.8,
+   "y": 14.2,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.21~25 ONE POINT HOIST (31~35)",
+   "kind": "fly",
+   "z": -3.8,
+   "y": 14.2,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.26~30 ONE POINT HOIST (36~40)",
+   "kind": "fly",
+   "z": -6.8,
+   "y": 14.2,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "41 NO.1 HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -7.34,
+   "y": 14.2,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "42 NO.2 HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -7.58,
+   "y": 14.2,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -8.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

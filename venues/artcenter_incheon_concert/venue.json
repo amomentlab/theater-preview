@@ -1,0 +1,239 @@
+{
+ "id": "artcenter_incheon_concert",
+ "name": "아트센터인천 콘서트홀",
+ "glb": "venues/artcenter_incheon_concert/artcenter_incheon_concert.glb",
+ "region": "인천 연수구",
+ "kind": "concert",
+ "seats_spec": 1727,
+ "seats_built": 1727,
+ "fixtures_built": 0,
+ "info": "아트센터인천 콘서트홀 — 조사(spec.json) 기반 자동 생성. 좌석 1727석. ⚠️ 실측 아님. ⚠️ 빈야드 객석(엇갈린 블록)을 곧은 단으로 단순화 — 2·3층 배치·높이는 가정. 원포인트 호이스트 19개 위치 없음",
+ "light_note": "조명: 보유 271대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 15.0,
+ "screen": [
+  0,
+  2.5,
+  -8.7
+ ],
+ "dims": {
+  "name": "아트센터인천 콘서트홀",
+  "stageW": 20.6,
+  "stageD": 17.4,
+  "stageH": 0.9,
+  "apronD": 0.0,
+  "proW": 20.6,
+  "proH": 16.3,
+  "houseW": 33.0,
+  "houseD": 29.5,
+  "ceilH": 16.3
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#6a5038",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#6a5038",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#8a6a48",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a4a3a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 271,
+ "fit_depth": null,
+ "grid_h": 14.7,
+ "hang_h": 14.4,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 16,
+ "sources": [
+  "aci_tech_guide_241017.pdf p2 (콘서트홀 현황·무대기계 리스트)",
+  "aci_concert_drawing.pdf p1 (STAGE PLAN 1:100 — «20,600 / 15,400 / 2,600», 깊이 «12,800 / 9,900»)",
+  "aci_concert_drawing.pdf p2 (STAGE SECTION — «12800 | 4505», 높이 «16300», «3100·2200·5302·6298»)",
+  "aci_concert_drawing.pdf p3 (1층 PLAN 1:200 — «25,180 | 12,800 = 38,021», 90dpi 17.05px/m)",
+  "aci_concert_drawing.pdf p4 (SECTION — «27731», «12800», «4505»)",
+  "aci_concert_drawing.pdf p5 (LIGHTING CIRCUIT PLAN — Suspension Light 1-1~3-3, 15pt/m 보정)",
+  "aci_concert_drawing.pdf p6 (2·3층 객석 평면)"
+ ],
+ "build_log": [
+  "좌석 생성 1727석 (spec seats_total=1727)",
+  "라인셋 3개 (배튼 높이 [가정] 9.1m)",
+  "[가정] Suspension Light 1-1·1-2·1-3 (6.5m ×3) 높이 없음 → 9.1m",
+  "[가정] Suspension Light 2-1·2-2·2-3 (5.5m ×3) 높이 없음 → 9.1m",
+  "[가정] Suspension Light 3-1·3-2·3-3 (5.5m ×3) 높이 없음 → 9.1m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 271"
+ ],
+ "rig": [
+  {
+   "name": "Suspension Light 1-1·1-2·1-3 (6.5m ×3)",
+   "kind": "light",
+   "z": 4.4,
+   "y": 18.4,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Suspension Light 2-1·2-2·2-3 (5.5m ×3)",
+   "kind": "light",
+   "z": 7.8,
+   "y": 18.4,
+   "x0": -9.8,
+   "x1": 9.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Suspension Light 3-1·3-2·3-3 (5.5m ×3)",
+   "kind": "light",
+   "z": 10.53,
+   "y": 18.4,
+   "x0": -9.8,
+   "x1": 9.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -17.4,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Marumo 8\" 프레넬",
+   "c": 30,
+   "k": "fresnel"
+  },
+  {
+   "t": "Source Four PARnel",
+   "c": 20,
+   "k": "par"
+  },
+  {
+   "t": "Source Four 5°",
+   "c": 18,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 10°",
+   "c": 46,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 14°",
+   "c": 46,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 19°",
+   "c": 34,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 26°",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 36°",
+   "c": 5,
+   "k": "ers"
+  },
+  {
+   "t": "Robert Juliat HL 2.5kW 줌 프로파일",
+   "c": 24,
+   "k": ""
+  },
+  {
+   "t": "Vari-Lite VLZ Profile",
+   "c": 8,
+   "k": "mvp"
+  },
+  {
+   "t": "Martin MAC Aura XB",
+   "c": 12,
+   "k": "mvw"
+  },
+  {
+   "t": "Philips Showline SL660 스트립",
+   "c": 14,
+   "k": ""
+  }
+ ]
+}

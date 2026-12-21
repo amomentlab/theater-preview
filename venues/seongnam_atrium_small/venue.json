@@ -1,0 +1,185 @@
+{
+ "id": "seongnam_atrium_small",
+ "name": "성남아트리움 소극장 (Seongnam Atrium Small Theater)",
+ "glb": "venues/seongnam_atrium_small/seongnam_atrium_small.glb",
+ "region": "경기 성남시",
+ "kind": "blackbox",
+ "seats_spec": 218,
+ "seats_built": 232,
+ "fixtures_built": 0,
+ "info": "성남아트리움 소극장 (Seongnam Atrium Small Theater) — 조사(spec.json) 기반 자동 생성. 좌석 232석. ⚠️ 실측 아님. ⚠️ 공식 218석인데 도면은 232석(+6.4%) — 도면대로 놓음. 스캔 도면이라 치수 판독 근사. 조명 목록 없음. 마감색 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명 장비 목록이 refs 에 없음 → 걸이만 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 3.4,
+ "screen": [
+  0,
+  2.0,
+  -4.05
+ ],
+ "dims": {
+  "name": "성남아트리움 소극장 (Seongnam Atrium Small Theater)",
+  "stageW": 13.0,
+  "stageD": 8.1,
+  "stageH": 0.4,
+  "apronD": 0.0,
+  "proW": 13.0,
+  "proH": 4.2,
+  "houseW": 14.4,
+  "houseD": 15.0,
+  "ceilH": 4.2
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2c",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2e2e32",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#202022",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ab4f5b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 3.6,
+ "hang_h": 3.9,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 8,
+ "sources": [
+  "atrium_small_plan.pdf",
+  "atrium_small_section.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 232석 (spec seats_total=218)",
+  "라인셋 3개 (배튼 높이 [가정] 8.6m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "01 조명 배튼",
+   "kind": "light",
+   "z": -2.25,
+   "y": 4.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "02 조명 배튼(앞)",
+   "kind": "light",
+   "z": -2.8,
+   "y": 3.9,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "02 조명 배튼(뒤)",
+   "kind": "light",
+   "z": -4.75,
+   "y": 3.9,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "04 막 배튼(앞)",
+   "kind": "fly",
+   "z": -2.65,
+   "y": 5.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "04 막 배튼(뒤)",
+   "kind": "fly",
+   "z": -4.6,
+   "y": 5.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "03 배튼",
+   "kind": "fly",
+   "z": -5.65,
+   "y": 5.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -8.1,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

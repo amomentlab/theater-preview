@@ -1,0 +1,624 @@
+{
+ "id": "suwon_sk_grand",
+ "name": "수원SK아트리움 대공연장 (Suwon SK Atrium Grand Theater)",
+ "glb": "venues/suwon_sk_grand/suwon_sk_grand.glb",
+ "region": "경기 수원시",
+ "kind": "proscenium",
+ "seats_spec": 950,
+ "seats_built": 950,
+ "fixtures_built": 0,
+ "info": "수원SK아트리움 대공연장 (Suwon SK Atrium Grand Theater) — 조사(spec.json) 기반 자동 생성. 좌석 950석. ⚠️ 실측 아님. ⚠️ 2층 평면이 없어 2층 330석 배치는 가정. 배튼 높이·그리드 해석·좌석 폭은 가정. 무대는 측무대(하수) 포함 비대칭인데 대칭 상자로 둠. 마감색 가정",
+ "light_note": "조명: 보유 288대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.9,
+ "screen": [
+  0,
+  2.35,
+  -9.0
+ ],
+ "dims": {
+  "name": "수원SK아트리움 대공연장 (Suwon SK Atrium Grand Theater)",
+  "stageW": 48.9,
+  "stageD": 18.0,
+  "stageH": 0.75,
+  "apronD": 1.9,
+  "proW": 17.0,
+  "proH": 10.0,
+  "houseW": 24.0,
+  "houseD": 24.5,
+  "ceilH": 12.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#795e48",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 288,
+ "fit_depth": null,
+ "grid_h": 24.35,
+ "hang_h": 22.75,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 17,
+ "sources": [
+  "unzip/대공연장 장비리스트/대공연장_평면도(무대).pdf",
+  "unzip/대공연장 장비리스트/대공연장_평면도.pdf",
+  "unzip/대공연장 장비리스트/대공연장_측면도.pdf",
+  "unzip/대공연장 장비리스트/대공연장_측면도(무대).pdf",
+  "unzip/대공연장 장비리스트/대공연장_조명장비 리스트.pdf",
+  "unzip/대공연장 장비리스트/대공연장_조명회로도.pdf"
+ ],
+ "build_log": [
+  "피트 17.0×2.3 아래 2.5m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 950석 (spec seats_total=950)",
+  "라인셋 28개 (배튼 높이 [가정] 11.95m)",
+  "[가정] LX1 (SET 3) 높이 없음 → 11.95m",
+  "[가정] LX2 (SET 9) 높이 없음 → 11.95m",
+  "[가정] LX3 (SET 14) 높이 없음 → 11.95m",
+  "[가정] LX4 (SET 21) 높이 없음 → 11.95m",
+  "[가정] LX5 (SET 26) 높이 없음 → 11.95m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 288"
+ ],
+ "rig": [
+  {
+   "name": "LX1 (SET 3)",
+   "kind": "light",
+   "z": -1.5,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LX2 (SET 9)",
+   "kind": "light",
+   "z": -4.5,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LX3 (SET 14)",
+   "kind": "light",
+   "z": -7.38,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LX4 (SET 21)",
+   "kind": "light",
+   "z": -10.9,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LX5 (SET 26)",
+   "kind": "light",
+   "z": -13.9,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "에이프런 조명",
+   "kind": "light",
+   "z": 1.5,
+   "y": 11.0,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "메인막",
+   "kind": "fly",
+   "z": -0.65,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (01)",
+   "kind": "fly",
+   "z": -0.9,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (02)",
+   "kind": "fly",
+   "z": -1.2,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "반사판(01)",
+   "kind": "fly",
+   "z": -1.95,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (04)",
+   "kind": "fly",
+   "z": -2.32,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (05)",
+   "kind": "fly",
+   "z": -2.7,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (06)",
+   "kind": "fly",
+   "z": -3.08,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (07)",
+   "kind": "fly",
+   "z": -3.41,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (08)",
+   "kind": "fly",
+   "z": -3.74,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (10)",
+   "kind": "fly",
+   "z": -4.85,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "반사판(02)",
+   "kind": "fly",
+   "z": -5.31,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (11)",
+   "kind": "fly",
+   "z": -5.82,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (12)",
+   "kind": "fly",
+   "z": -6.34,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (13) + 스크린",
+   "kind": "fly",
+   "z": -6.86,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (15)",
+   "kind": "fly",
+   "z": -7.9,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (16)",
+   "kind": "fly",
+   "z": -8.35,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "반사판(03)",
+   "kind": "fly",
+   "z": -8.67,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (17)",
+   "kind": "fly",
+   "z": -9.5,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (18)",
+   "kind": "fly",
+   "z": -9.85,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (19)",
+   "kind": "fly",
+   "z": -10.2,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (20)",
+   "kind": "fly",
+   "z": -10.55,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (22)",
+   "kind": "fly",
+   "z": -11.35,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (23)",
+   "kind": "fly",
+   "z": -12.05,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (24)",
+   "kind": "fly",
+   "z": -12.75,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (25)",
+   "kind": "fly",
+   "z": -13.55,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "세트 바턴 (27)",
+   "kind": "fly",
+   "z": -14.4,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배경막(B)",
+   "kind": "fly",
+   "z": -15.0,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배경막(W)",
+   "kind": "fly",
+   "z": -15.25,
+   "y": 11.95,
+   "x0": -10.7,
+   "x1": 10.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -18.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 18.2,
+   "src": "하수 벽 26.7 − 프로시니엄 반폭 8.5 [계산] (하수 쪽이 측무대)",
+   "assumed": false
+  },
+  "R": {
+   "w": 13.7,
+   "src": "상수 벽 22.2 − 8.5 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Robert Juliat 329HF Fresnel",
+   "c": 36,
+   "k": "fresnel"
+  },
+  {
+   "t": "Robert Juliat 710SX2 Zoom Profile",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 15-30° Zoom",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 26°",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 19°",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four LED 19°",
+   "c": 1,
+   "k": "ers"
+  },
+  {
+   "t": "Ushio Supersol 2009SR follow",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "Robert Juliat Horus 2x2 CYC",
+   "c": 26,
+   "k": "cyc"
+  },
+  {
+   "t": "PAR 64 (대·소 공용)",
+   "c": 80,
+   "k": "par"
+  },
+  {
+   "t": "PAR 46 (대·소 공용)",
+   "c": 50,
+   "k": "par"
+  },
+  {
+   "t": "Vari-Lite VL4000 Spot",
+   "c": 9,
+   "k": ""
+  },
+  {
+   "t": "Martin MAC Aura Wash",
+   "c": 6,
+   "k": "mvw"
+  },
+  {
+   "t": "High End Solaspot 1500",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "SGM Q-7 LED Wash",
+   "c": 5,
+   "k": ""
+  },
+  {
+   "t": "Martin Atomic 3000 Strobe",
+   "c": 1,
+   "k": ""
+  },
+  {
+   "t": "Look Unique 2 Haze",
+   "c": 1,
+   "k": "haze"
+  },
+  {
+   "t": "Barco FQ-100 Fog",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

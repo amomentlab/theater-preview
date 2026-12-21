@@ -1,0 +1,577 @@
+{
+ "id": "hwaseong_banseok",
+ "name": "동탄복합문화센터 반석아트홀 (Banseok Art Hall)",
+ "glb": "venues/hwaseong_banseok/hwaseong_banseok.glb",
+ "region": "경기 화성시",
+ "kind": "proscenium",
+ "seats_spec": 545,
+ "seats_built": 537,
+ "fixtures_built": 0,
+ "info": "동탄복합문화센터 반석아트홀 (Banseok Art Hall) — 조사(spec.json) 기반 자동 생성. 좌석 537석. ⚠️ 실측 아님. ⚠️ 단면도는 축소본이라 축척을 공식 치수로 다시 맞췄다(±0.2m). 객석 열 높이는 단면 경사 직선 보간. 일반사항(542+6)과 좌석배치도(537+8) 좌석 수가 다르다 — 좌석배치도를 따름. 마감색 가정",
+ "light_note": "조명: 보유 346대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.4,
+ "screen": [
+  0,
+  2.5,
+  -5.9075
+ ],
+ "dims": {
+  "name": "동탄복합문화센터 반석아트홀 (Banseok Art Hall)",
+  "stageW": 30.4,
+  "stageD": 11.81,
+  "stageH": 0.9,
+  "apronD": 1.96,
+  "proW": 14.5,
+  "proH": 6.9,
+  "houseW": 20.5,
+  "houseD": 20.7,
+  "ceilH": 11.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3c3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3c34",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#26221f",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 346,
+ "fit_depth": null,
+ "grid_h": 17.7,
+ "hang_h": 16.55,
+ "assumed_keys": [],
+ "assumption_count": 7,
+ "sources": [
+  "2. 반석아트홀 무대 기술자료(2026.01).pdf",
+  "1. 반석아트홀 일반사항(2026.01).pdf",
+  "3. 반석아트홀 조명 기술자료(2026.01).pdf",
+  "banseok_seats.jpg",
+  "4. 반석아트홀 음향 기술자료(2026.10).pdf (안 읽음)",
+  "반석아트홀 무대 도면(2026.03).dwg (열 도구 없음)"
+ ],
+ "build_log": [
+  "좌석 생성 537석 (spec seats_total=545)",
+  "라인셋 30개 (배튼 높이 [가정] 9.0m)",
+  "[가정] NO.1 SUSPENSION LIGHT BATTEN 높이 없음 → 9.0m",
+  "[가정] NO.2 SUSPENSION LIGHT BATTEN 높이 없음 → 9.0m",
+  "[가정] NO.3 SUSPENSION LIGHT BATTEN 높이 없음 → 9.0m",
+  "[가정] NO.4 SUSPENSION LIGHT BATTEN 높이 없음 → 9.0m",
+  "[가정] UPPER HORIZONT LIGHT BATTEN 높이 없음 → 9.0m",
+  "[가정] APRON 높이 없음 → 9.0m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 346"
+ ],
+ "rig": [
+  {
+   "name": "NO.1 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -2.68,
+   "y": 9.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -4.83,
+   "y": 9.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -6.87,
+   "y": 9.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.4 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -9.32,
+   "y": 9.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "UPPER HORIZONT LIGHT BATTEN",
+   "kind": "light",
+   "z": -10.34,
+   "y": 9.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "APRON",
+   "kind": "light",
+   "z": 1.0,
+   "y": 9.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "03 #1 SET BATTEN",
+   "kind": "fly",
+   "z": -1.2,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "04 #1 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -1.49,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "05 #2 SET BATTEN",
+   "kind": "fly",
+   "z": -1.9,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "06 #3 SET BATTEN",
+   "kind": "fly",
+   "z": -2.28,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "08 #1 UPPER SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -3.15,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "09 #4 SET BATTEN",
+   "kind": "fly",
+   "z": -3.47,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "10 #5 SET BATTEN",
+   "kind": "fly",
+   "z": -3.76,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "11 #6 SET BATTEN",
+   "kind": "fly",
+   "z": -3.99,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "12 #2 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -4.41,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "14 #7 SET BATTEN",
+   "kind": "fly",
+   "z": -5.05,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "15 #8 SET BATTEN",
+   "kind": "fly",
+   "z": -5.41,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "16 #9 SET BATTEN",
+   "kind": "fly",
+   "z": -5.86,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "17 #2 UPPER SOUND REFLECTOR",
+   "kind": "fly",
+   "z": -6.47,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "19 #3 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -7.26,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "20 #10 SET BATTEN",
+   "kind": "fly",
+   "z": -7.48,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "21 #11 SET BATTEN",
+   "kind": "fly",
+   "z": -7.81,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "22 SCREEN",
+   "kind": "fly",
+   "z": -8.21,
+   "y": 9.0,
+   "x0": -7.085,
+   "x1": 7.085,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "23 #12 SET BATTEN",
+   "kind": "fly",
+   "z": -8.67,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "24 #13 SET BATTEN",
+   "kind": "fly",
+   "z": -9.02,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "26 #14 SET BATTEN",
+   "kind": "fly",
+   "z": -9.68,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "27 #15 SET BATTEN",
+   "kind": "fly",
+   "z": -9.92,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "29 #4 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -10.68,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  },
+  {
+   "name": "30 HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -10.95,
+   "y": 9.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 600
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.828,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 5.8,
+   "src": "2. 반석아트홀 무대 기술자료(2026.01).pdf p1 «하수 측무대 5,800»",
+   "assumed": false
+  },
+  "R": {
+   "w": 10.1,
+   "src": "2. 반석아트홀 무대 기술자료(2026.01).pdf p1 «상수 측무대 10,100»",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "사각덧마루 150T 300×900~1,200×2,700 여러 종·받침통·계단 (2. 반석아트홀 무대 기술자료(2026.01).pdf p2 — 수량 칸이 표에서 흩어져 종류별 수량은 판독 못 함)",
+  "stock_legs": "머리막·다리막 3,000×8,500·전장막 18,000×8,500·무대막 18,000×8,300, 흑색 (2. 반석아트홀 무대 기술자료(2026.01).pdf p2 — 표가 흩어져 수량 대응은 ⚠️ 확인 필요)"
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four 19° 750W",
+   "c": 7,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 26° 750W",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36° 750W",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 50° 750W",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 15~30° 750W",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "Selecon Pacific Zoom 5.5~13° 1kW (ERS)",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "Selecon Pacific Zoom 14~35° 1kW (ERS)",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "Selecon RAMA150 Fresnel 1.2kW",
+   "c": 87,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB C101 Fresnel 1.2kW",
+   "c": 6,
+   "k": "fresnel"
+  },
+  {
+   "t": "PAR 64 1kW",
+   "c": 40,
+   "k": "par"
+  },
+  {
+   "t": "PAR 46 250W",
+   "c": 40,
+   "k": "par"
+  },
+  {
+   "t": "FDL 500 Horizont CYC 500W",
+   "c": 43,
+   "k": "cyc"
+  },
+  {
+   "t": "ROBE Esprite (MOVING)",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "JB Lighting Variscan P6 HMI 575W (Follow)",
+   "c": 6,
+   "k": "follow"
+  },
+  {
+   "t": "Martin MAC Aura XB",
+   "c": 9,
+   "k": "mvw"
+  },
+  {
+   "t": "ROBE SPIIDER",
+   "c": 10,
+   "k": "mvw"
+  },
+  {
+   "t": "Martin Atomic 3000 LED (strobe)",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "Martin Atomic 3000 (strobe)",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "Antari HZ-400 haze",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

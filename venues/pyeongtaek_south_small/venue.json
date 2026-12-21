@@ -1,0 +1,259 @@
+{
+ "id": "pyeongtaek_south_small",
+ "name": "평택 남부문화예술회관 소공연장 (Pyeongtaek Southern Arts Center Small Hall)",
+ "glb": "venues/pyeongtaek_south_small/pyeongtaek_south_small.glb",
+ "region": "경기 평택시",
+ "kind": "proscenium",
+ "seats_spec": 198,
+ "seats_built": 198,
+ "fixtures_built": 0,
+ "info": "평택 남부문화예술회관 소공연장 (Pyeongtaek Southern Arts Center Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 198석. ⚠️ 실측 아님. ⚠️ 단면도 없음 → 무대 높이·그리드·객석 경사 전부 가정. 라인셋 위치 가정(순서만 자료). 평면도는 옛 256석 배치",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 남부_무대조명자료.pdf 는 대공연장 위주 → 소공연장 조명기 목록 못 찾음, inventory 비움",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 5.4,
+ "screen": [
+  0,
+  2.2,
+  -2.415
+ ],
+ "dims": {
+  "name": "평택 남부문화예술회관 소공연장 (Pyeongtaek Southern Arts Center Small Hall)",
+  "stageW": 14.0,
+  "stageD": 4.83,
+  "stageH": 0.6,
+  "apronD": 0.0,
+  "proW": 14.0,
+  "proH": 4.47,
+  "houseW": 14.0,
+  "houseD": 15.93,
+  "ceilH": 6.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6340",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6340",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#4f6ec9",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 6.5,
+ "hang_h": 6.6,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 25,
+ "sources": [
+  "남부_무대기계.xlsx",
+  "남부_소공연장_좌석배치도.xlsx",
+  "소공연장_무대_평면도.jpg",
+  "남부_무대조명자료.pdf",
+  "남부_부대장비.xlsx",
+  "남부_음향시설.xlsx"
+ ],
+ "build_log": [
+  "좌석 생성 198석 (spec seats_total=198)",
+  "라인셋 5개 (배튼 높이 [가정] 6.27m)",
+  "[가정] Top Light Batten 높이 없음 → 6.27m",
+  "[가정] Border Light Batten 높이 없음 → 6.27m",
+  "[가정] Suspension Light Batten 높이 없음 → 6.27m",
+  "[가정] Upper Horizont Light Batten 높이 없음 → 6.27m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "Top Light Batten",
+   "kind": "light",
+   "z": 0.8,
+   "y": 6.27,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Border Light Batten",
+   "kind": "light",
+   "z": -1.47,
+   "y": 6.27,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Suspension Light Batten",
+   "kind": "light",
+   "z": -2.64,
+   "y": 6.27,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper Horizont Light Batten",
+   "kind": "light",
+   "z": -4.4,
+   "y": 6.27,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Draw Curtain",
+   "kind": "fly",
+   "z": -0.3,
+   "y": 6.27,
+   "x0": -6.9,
+   "x1": 6.9,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Placard Batten",
+   "kind": "fly",
+   "z": -0.89,
+   "y": 6.27,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Flag Batten(태극기)",
+   "kind": "fly",
+   "z": -2.06,
+   "y": 6.27,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Screen Cover",
+   "kind": "fly",
+   "z": -3.23,
+   "y": 6.27,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Screen (고정식)",
+   "kind": "fly",
+   "z": -3.81,
+   "y": 6.27,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -4.83,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "날개 자료 없음 — 무대 폭 = 프로시니엄 폭 [판독]",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "위와 같음",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

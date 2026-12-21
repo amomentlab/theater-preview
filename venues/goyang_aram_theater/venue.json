@@ -1,0 +1,996 @@
+{
+ "id": "goyang_aram_theater",
+ "name": "고양아람누리 아람극장 (Goyang Aram Nuri Aram Theater)",
+ "glb": "venues/goyang_aram_theater/goyang_aram_theater.glb",
+ "region": "경기 고양시",
+ "kind": "proscenium",
+ "seats_spec": 1887,
+ "seats_built": 1887,
+ "fixtures_built": 0,
+ "info": "고양아람누리 아람극장 (Goyang Aram Nuri Aram Theater) — 조사(spec.json) 기반 자동 생성. 좌석 1887석. ⚠️ 실측 아님. ⚠️ 좌석배치도 해상도가 낮아 열당 의자 수·옆 박스·발코니 열 수는 층 합계에 맞춘 가정. 객석 폭 가정. 오케스트라 112석은 왜건 배치일 때만. FOH 조명 위치 안 그림",
+ "light_note": "조명: 보유 943대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이대: 브릿지 4·파노라마 8·발코니 2·에이프론 1·씰링 2·프론트 사이드 2·리어 일렉트릭 2 (Technical_data(25.2.7).pdf p11). 기구 배치는 자료 없음",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 16.2,
+ "screen": [
+  0,
+  2.4000000000000004,
+  -19.2
+ ],
+ "dims": {
+  "name": "고양아람누리 아람극장 (Goyang Aram Nuri Aram Theater)",
+  "stageW": 64.5,
+  "stageD": 38.4,
+  "stageH": 0.8,
+  "apronD": 1.5,
+  "proW": 18.0,
+  "proH": 11.8,
+  "houseW": 30.4,
+  "houseD": 36.0,
+  "ceilH": 16.8
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#6b4a30",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#6b4a30",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a3f30",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2420",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 943,
+ "fit_depth": null,
+ "grid_h": 28.6,
+ "hang_h": 27.8,
+ "assumed_keys": [],
+ "assumption_count": 15,
+ "sources": [
+  "Technical_data(25.2.7).pdf",
+  "Lineset.pdf",
+  "ground_plan(2025)-rotated.pdf",
+  "sectional(2025)-rotated.pdf",
+  "a_stage_setting(2025).pdf",
+  "floor_plan(2025).zip 안 dwg 5종 (못 엶)"
+ ],
+ "build_log": [
+  "좌석 생성 1887석 (spec seats_total=1887)",
+  "라인셋 65개 (배튼 높이 [가정] 13.8m)",
+  "[가정] LB1 높이 없음 → 13.8m",
+  "[가정] LB2 높이 없음 → 13.8m",
+  "[가정] LB3 높이 없음 → 13.8m",
+  "[가정] LB4 높이 없음 → 13.8m",
+  "[가정] UPPER HORIZANT LIGHT 높이 없음 → 13.8m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 943"
+ ],
+ "rig": [
+  {
+   "name": "LB1",
+   "kind": "light",
+   "z": -2.17,
+   "y": 13.8,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LB2",
+   "kind": "light",
+   "z": -6.25,
+   "y": 13.8,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LB3",
+   "kind": "light",
+   "z": -10.04,
+   "y": 13.8,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LB4",
+   "kind": "light",
+   "z": -14.36,
+   "y": 13.8,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "UPPER HORIZANT LIGHT",
+   "kind": "light",
+   "z": -19.26,
+   "y": 13.8,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "MAIN CURTAIN",
+   "kind": "fly",
+   "z": -0.75,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "OPERA CURTAIN",
+   "kind": "fly",
+   "z": -1.1,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET NO.1",
+   "kind": "fly",
+   "z": -1.44,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET NO.2",
+   "kind": "fly",
+   "z": -1.95,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.3",
+   "kind": "fly",
+   "z": -2.97,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.4",
+   "kind": "fly",
+   "z": -3.22,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.5",
+   "kind": "fly",
+   "z": -3.5,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.6",
+   "kind": "fly",
+   "z": -3.75,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.7",
+   "kind": "fly",
+   "z": -4.0,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.8",
+   "kind": "fly",
+   "z": -4.25,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.9",
+   "kind": "fly",
+   "z": -4.5,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.10",
+   "kind": "fly",
+   "z": -5.0,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.11",
+   "kind": "fly",
+   "z": -5.25,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.12",
+   "kind": "fly",
+   "z": -5.5,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.13",
+   "kind": "fly",
+   "z": -5.74,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.14",
+   "kind": "fly",
+   "z": -5.98,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.15",
+   "kind": "fly",
+   "z": -7.13,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.16",
+   "kind": "fly",
+   "z": -7.37,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.17",
+   "kind": "fly",
+   "z": -7.61,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.18",
+   "kind": "fly",
+   "z": -8.09,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SCREEN BATTEN",
+   "kind": "fly",
+   "z": -8.35,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET NO.19",
+   "kind": "fly",
+   "z": -8.61,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.20",
+   "kind": "fly",
+   "z": -8.85,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.21",
+   "kind": "fly",
+   "z": -9.09,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.22",
+   "kind": "fly",
+   "z": -9.33,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.23",
+   "kind": "fly",
+   "z": -9.57,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.24",
+   "kind": "fly",
+   "z": -9.81,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.25",
+   "kind": "fly",
+   "z": -11.28,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.26",
+   "kind": "fly",
+   "z": -11.56,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.27",
+   "kind": "fly",
+   "z": -11.83,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.28",
+   "kind": "fly",
+   "z": -12.1,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.29",
+   "kind": "fly",
+   "z": -12.34,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.30",
+   "kind": "fly",
+   "z": -12.58,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.31",
+   "kind": "fly",
+   "z": -12.82,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.32",
+   "kind": "fly",
+   "z": -13.06,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.33",
+   "kind": "fly",
+   "z": -13.3,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.34",
+   "kind": "fly",
+   "z": -13.55,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.35",
+   "kind": "fly",
+   "z": -13.79,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.36",
+   "kind": "fly",
+   "z": -15.17,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.37",
+   "kind": "fly",
+   "z": -15.39,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.38",
+   "kind": "fly",
+   "z": -15.6,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.39",
+   "kind": "fly",
+   "z": -15.82,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.40",
+   "kind": "fly",
+   "z": -16.03,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.41",
+   "kind": "fly",
+   "z": -16.25,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.42",
+   "kind": "fly",
+   "z": -16.46,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.43",
+   "kind": "fly",
+   "z": -16.68,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.44",
+   "kind": "fly",
+   "z": -16.89,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.45",
+   "kind": "fly",
+   "z": -17.46,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.46",
+   "kind": "fly",
+   "z": -17.69,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.47",
+   "kind": "fly",
+   "z": -17.92,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.48",
+   "kind": "fly",
+   "z": -18.15,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.49",
+   "kind": "fly",
+   "z": -18.38,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.50",
+   "kind": "fly",
+   "z": -18.62,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "REAR SCREEN",
+   "kind": "fly",
+   "z": -18.87,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET NO.51",
+   "kind": "fly",
+   "z": -19.66,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.52",
+   "kind": "fly",
+   "z": -19.86,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.53",
+   "kind": "fly",
+   "z": -20.12,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.54(WHITE HORI)",
+   "kind": "fly",
+   "z": -20.47,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.55(BLACK HORI)",
+   "kind": "fly",
+   "z": -20.84,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  },
+  {
+   "name": "SET NO.56",
+   "kind": "fly",
+   "z": -21.09,
+   "y": 13.8,
+   "x0": -11.25,
+   "x1": 11.25,
+   "assumed": true,
+   "count": null,
+   "load": 1000
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -20.7,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 23.3,
+   "src": "Technical_data(25.2.7).pdf p3 «하수 프로시니엄에서 하수 무대 벽면 23.3m»",
+   "assumed": false
+  },
+  "R": {
+   "w": 23.1,
+   "src": "Technical_data(25.2.7).pdf p3 «상수 … 23.1m»",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "덧마루 목록 Technical_data(25.2.7).pdf p4 (높이 150mm)",
+  "stock_legs": "Technical_data(25.2.7).pdf p5~ 참조"
+ },
+ "lights": [
+  {
+   "t": "Source Four 19˚ 750W",
+   "c": 18,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 26˚ 750W",
+   "c": 54,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 36˚ 750W",
+   "c": 42,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 50˚ 750W",
+   "c": 26,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 15 - 30˚ 750W",
+   "c": 27,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 25 - 50˚ 750W",
+   "c": 72,
+   "k": "ers"
+  },
+  {
+   "t": "DN205 10 - 22˚ 2KW",
+   "c": 62,
+   "k": ""
+  },
+  {
+   "t": "DN205 13 - 36˚ 2KW",
+   "c": 48,
+   "k": ""
+  },
+  {
+   "t": "XENON UFS 3000A 3KW",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "ADB Fresnel 8\" 2KW",
+   "c": 99,
+   "k": "fresnel"
+  },
+  {
+   "t": "MARUMO Fresnel 12\" 5KW",
+   "c": 10,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB PC 8\" 2KW",
+   "c": 50,
+   "k": ""
+  },
+  {
+   "t": "MAC700 HMI 700W",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "VL3500 HMI 1.2KW",
+   "c": 1,
+   "k": "mvp"
+  },
+  {
+   "t": "TOSHIBA RDS HMI 2.5KW",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "WAYBRON FORE RUNNER",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "ATOMIC 3000 DMX",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "KOLOR STREAM ML2 2.5KW",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "MR-16 ZIP STRIP ZS-3",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "KUPO PAR64 NSP, MFL 220V - 1KW",
+   "c": 120,
+   "k": "par"
+  },
+  {
+   "t": "KUPO PAR46 19SET 28V - 250W",
+   "c": 120,
+   "k": "par"
+  },
+  {
+   "t": "KUPO PAR16 220V - 50W",
+   "c": 20,
+   "k": "par"
+  },
+  {
+   "t": "Upper Horizon Light 500W (국내 제작)",
+   "c": 112,
+   "k": ""
+  },
+  {
+   "t": "Lower Horizon Light 4CH 500W (국내 제작)",
+   "c": 10,
+   "k": ""
+  }
+ ]
+}

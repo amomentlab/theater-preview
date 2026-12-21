@@ -1,0 +1,238 @@
+{
+ "id": "goyang_aram_concert",
+ "name": "고양아람누리 아람음악당",
+ "glb": "venues/goyang_aram_concert/goyang_aram_concert.glb",
+ "region": "경기 고양시",
+ "kind": "concert",
+ "seats_spec": 1449,
+ "seats_built": 1449,
+ "fixtures_built": 0,
+ "info": "고양아람누리 아람음악당 — 조사(spec.json) 기반 자동 생성. 좌석 1449석. ⚠️ 실측 아님. ⚠️ 슈박스 콘서트홀 — 2·3층 안 배분과 발코니·합창석 높이는 가정. 무대 앞선 꺾임 무시",
+ "light_note": "조명: 보유 118대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 15.2,
+ "screen": [
+  0,
+  2.4000000000000004,
+  -9.65
+ ],
+ "dims": {
+  "name": "고양아람누리 아람음악당",
+  "stageW": 21.5,
+  "stageD": 19.3,
+  "stageH": 0.8,
+  "apronD": 0.0,
+  "proW": 21.5,
+  "proH": 17.0,
+  "houseW": 28.4,
+  "houseD": 28.0,
+  "ceilH": 17.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#6a5038",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#6a5038",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#8a6a48",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a4a3a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 118,
+ "fit_depth": null,
+ "grid_h": 15.0,
+ "hang_h": 13.8,
+ "assumed_keys": [],
+ "assumption_count": 14,
+ "sources": [
+  "Technical_Data.pdf p23~28 (고양아람누리 무대기술자료 — 아람 음악당)",
+  "ground_plan.pdf (음악당 평면, 「100:1」 표기지만 무대 폭 21.5m ↔ 150dpi 655px 로 보정 29.4px/m)",
+  "sectional.pdf (음악당 단면 + 무대기계 SPECIFICATION 표)",
+  "c_stage_setting(2025).pdf"
+ ],
+ "build_log": [
+  "좌석 생성 1449석 (spec seats_total=1449)",
+  "라인셋 11개 (배튼 높이 [가정] 9.0m)",
+  "[가정] 3-5 조명봉 No.10·11 (8.7m ×2) 높이 없음 → 9.0m",
+  "[가정] 3-4/3-3 조명봉 No.7·8·9 높이 없음 → 9.0m",
+  "[가정] 3-4/3-3 조명봉 No.4·5·6 높이 없음 → 9.0m",
+  "[가정] 3-2 조명봉 No.1 (18m) 높이 없음 → 9.0m",
+  "[가정] 3-2 조명봉 No.2 (18m) 높이 없음 → 9.0m",
+  "[가정] 3-2 조명봉 No.3 (18m) 높이 없음 → 9.0m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 118"
+ ],
+ "rig": [
+  {
+   "name": "3-5 조명봉 No.10·11 (8.7m ×2)",
+   "kind": "light",
+   "z": -10.44,
+   "y": 19.0,
+   "x0": -8.7,
+   "x1": 8.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3-4/3-3 조명봉 No.7·8·9",
+   "kind": "light",
+   "z": -6.9,
+   "y": 19.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3-4/3-3 조명봉 No.4·5·6",
+   "kind": "light",
+   "z": -3.4,
+   "y": 19.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3-2 조명봉 No.1 (18m)",
+   "kind": "light",
+   "z": 0.24,
+   "y": 19.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3-2 조명봉 No.2 (18m)",
+   "kind": "light",
+   "z": 6.8,
+   "y": 19.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3-2 조명봉 No.3 (18m)",
+   "kind": "light",
+   "z": 10.71,
+   "y": 19.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -19.3,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Source Four 19° 750W",
+   "c": 28,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 26° 750W",
+   "c": 18,
+   "k": "ers"
+  },
+  {
+   "t": "XENON UFS 2000A 팔로우",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "MARUMO 8\" 프레넬 1.5kW",
+   "c": 64,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB 8\" 프레넬 2kW",
+   "c": 6,
+   "k": "fresnel"
+  }
+ ]
+}
