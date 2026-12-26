@@ -1,0 +1,459 @@
+{
+ "id": "gangnam_theater",
+ "name": "강남씨어터 (Gangnam Theater)",
+ "glb": "venues/gangnam_theater/gangnam_theater.glb",
+ "region": "서울 강남구",
+ "kind": "proscenium",
+ "seats_spec": 232,
+ "seats_built": 232,
+ "fixtures_built": 0,
+ "info": "강남씨어터 (Gangnam Theater) — 조사(spec.json) 기반 자동 생성. 좌석 232석. ⚠️ 실측 아님. ⚠️ 열당 좌석 수 [가정], 무대 사다리꼴을 직사각형으로 근사, 무대 조명봉 높이 없음. 마감색 사진 미확보",
+ "light_note": "조명: 보유 205대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 5.4,
+ "screen": [
+  0,
+  2.4000000000000004,
+  -3.486
+ ],
+ "dims": {
+  "name": "강남씨어터 (Gangnam Theater)",
+  "stageW": 13.95,
+  "stageD": 6.97,
+  "stageH": 0.8,
+  "apronD": 1.28,
+  "proW": 11.63,
+  "proH": 4.38,
+  "houseW": 14.3,
+  "houseD": 17.1,
+  "ceilH": 6.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#111111",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 205,
+ "fit_depth": null,
+ "grid_h": 6.49,
+ "hang_h": 6.4,
+ "assumed_keys": [],
+ "assumption_count": 5,
+ "sources": [
+  "refs/techinfo_2609.pdf(극장기술정보 2026.9)",
+  "refs/plan_2026.pdf(GNT-G-A3 1/100)",
+  "refs/section_2026.pdf(GNT-S-A3 1/100)",
+  "refs/plan.pdf",
+  "refs/section.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 232석 (spec seats_total=232)",
+  "라인셋 11개 (배튼 높이 [가정] 6.38m)",
+  "걸이 Apron Light 높이 6.4 → 5.8 (객석 천장 6.00m(spec house.ceiling_height)−0.2)",
+  "[가정] #1 Light Batten 높이 없음 → 6.38m",
+  "[가정] #2 Light Batten 높이 없음 → 6.38m",
+  "[가정] #3 Light Batten 높이 없음 → 6.38m",
+  "[가정] Upper CYC Light 높이 없음 → 6.38m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 205"
+ ],
+ "rig": [
+  {
+   "name": "Apron Light",
+   "kind": "light",
+   "z": 0.718,
+   "y": 5.8,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 6.4,
+   "clamp_by": "객석 천장 6.00m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "#1 Light Batten",
+   "kind": "light",
+   "z": -1.206,
+   "y": 6.375,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 Light Batten",
+   "kind": "light",
+   "z": -2.676,
+   "y": 6.375,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#3 Light Batten",
+   "kind": "light",
+   "z": -4.751,
+   "y": 6.375,
+   "x0": -4.25,
+   "x1": 4.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper CYC Light",
+   "kind": "light",
+   "z": -5.381,
+   "y": 6.375,
+   "x0": -4.25,
+   "x1": 4.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Ceiling Light Left",
+   "kind": "light",
+   "z": 3.24,
+   "y": 5.6,
+   "x0": -7.0,
+   "x1": -4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Ceiling Light Right",
+   "kind": "light",
+   "z": 3.494,
+   "y": 5.6,
+   "x0": 4.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Ceiling Light",
+   "kind": "light",
+   "z": 4.968,
+   "y": 5.6,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#1 Draw Curtain",
+   "kind": "fly",
+   "z": -0.129,
+   "y": 6.375,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "#1 House Border",
+   "kind": "fly",
+   "z": -1.837,
+   "y": 6.375,
+   "x0": -5.21,
+   "x1": 5.21,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "#1 Set Batten",
+   "kind": "fly",
+   "z": -2.375,
+   "y": 6.375,
+   "x0": -4.52,
+   "x1": 4.52,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "#2 Set Batten",
+   "kind": "fly",
+   "z": -3.009,
+   "y": 6.375,
+   "x0": -4.52,
+   "x1": 4.52,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "#2 House Border",
+   "kind": "fly",
+   "z": -3.4,
+   "y": 6.375,
+   "x0": -4.695,
+   "x1": 4.695,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "#2 Draw Curtain",
+   "kind": "fly",
+   "z": -3.652,
+   "y": 6.375,
+   "x0": -4.695,
+   "x1": 4.695,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "#3 Set Batten",
+   "kind": "fly",
+   "z": -3.939,
+   "y": 6.375,
+   "x0": -4.52,
+   "x1": 4.52,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "#4 Set Batten",
+   "kind": "fly",
+   "z": -5.862,
+   "y": 6.375,
+   "x0": -4.28,
+   "x1": 4.28,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "#5 Set Batten",
+   "kind": "fly",
+   "z": -6.345,
+   "y": 6.375,
+   "x0": -4.315,
+   "x1": 4.315,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "Cover Curtain",
+   "kind": "fly",
+   "z": -6.594,
+   "y": 6.375,
+   "x0": -4.5265,
+   "x1": 4.5265,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "Screen",
+   "kind": "fly",
+   "z": -6.83,
+   "y": 6.375,
+   "x0": -4.005,
+   "x1": 4.005,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -6.972,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 1.169,
+   "src": "refs/techinfo_2609.pdf(극장기술정보 2026.9) p6 SR 앞쪽 벽 6983 − 5814",
+   "assumed": false
+  },
+  "R": {
+   "w": 1.156,
+   "src": "refs/techinfo_2609.pdf(극장기술정보 2026.9) p6 SL 앞쪽 벽 6970 − 5814",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel SELECON Rama 1000W",
+   "c": 50,
+   "k": "fresnel"
+  },
+  {
+   "t": "LED Fresnel FREZNO 250",
+   "c": 10,
+   "k": "fresnel"
+  },
+  {
+   "t": "PC SELECON Rama PC",
+   "c": 20,
+   "k": ""
+  },
+  {
+   "t": "ERS Source Four 19°",
+   "c": 13,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 26°",
+   "c": 5,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 50°",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom 15~30",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64",
+   "c": 28,
+   "k": "par"
+  },
+  {
+   "t": "PAR46",
+   "c": 16,
+   "k": "par"
+  },
+  {
+   "t": "LED PAR VERSAPAR",
+   "c": 8,
+   "k": "par"
+  },
+  {
+   "t": "CYC Light Flood (사용불가)",
+   "c": 28,
+   "k": "cyc"
+  },
+  {
+   "t": "ETC ColorSource CYC",
+   "c": 5,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Diamond19 (Wash)",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Moving STARK400 (Wash)",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Moving Maverick Force S Profile",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Strobe",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "Hazer Antari HZ-500",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

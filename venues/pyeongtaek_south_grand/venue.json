@@ -25,7 +25,7 @@
   "apronD": 3.54,
   "proW": 14.1,
   "proH": 6.4,
-  "houseW": 31.0,
+  "houseW": 33.0,
   "houseD": 15.5,
   "ceilH": 12.0
  },
@@ -110,7 +110,7 @@
  "assumed_keys": [
   "hang"
  ],
- "assumption_count": 60,
+ "assumption_count": 62,
  "sources": [
   "남부_대공연장_무대_평면도.jpg (스캔, «14100»·«15274» 으로 축척 약 33.5px/m@1400px 축소본)",
   "남부_무대기계.xlsx 대공연장 시트 (44항 + 무대기본사양)",

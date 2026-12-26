@@ -120,6 +120,7 @@
  "build_log": [
   "좌석 생성 382석 (spec seats_total=382)",
   "라인셋 15개 (배튼 높이 [가정] 6.7m)",
+  "걸이 01 APRON TOP LIGHT BATTEN 높이 9.0 → 8.7 (객석 천장 8.90m(spec house.ceiling_height)−0.2)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
  ],
@@ -128,13 +129,15 @@
    "name": "01 APRON TOP LIGHT BATTEN",
    "kind": "light",
    "z": 1.84,
-   "y": 9.0,
+   "y": 8.7,
    "x0": -5.5,
    "x1": 5.5,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 9.0,
+   "clamp_by": "객석 천장 8.90m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "06 NO.4(?) SUSPENSION LIGHT BATTEN",

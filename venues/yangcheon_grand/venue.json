@@ -1,0 +1,477 @@
+{
+ "id": "yangcheon_grand",
+ "name": "양천문화회관 대극장 (Yangcheon Cultural Center Main Theater)",
+ "glb": "venues/yangcheon_grand/yangcheon_grand.glb",
+ "region": "서울 양천구",
+ "kind": "proscenium",
+ "seats_spec": 684,
+ "seats_built": 684,
+ "fixtures_built": 0,
+ "info": "양천문화회관 대극장 (Yangcheon Cultural Center Main Theater) — 조사(spec.json) 기반 자동 생성. 좌석 684석. ⚠️ 실측 아님. ⚠️ 좌석 총수 자료 셋이 다름(684/692/592) — 684 사용. 2층 높이·열당 좌석 [가정/판독]. 마감색 사진 미확보",
+ "light_note": "조명: 보유 213대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.4,
+ "screen": [
+  0,
+  2.6,
+  -4.34
+ ],
+ "dims": {
+  "name": "양천문화회관 대극장 (Yangcheon Cultural Center Main Theater)",
+  "stageW": 30.0,
+  "stageD": 8.68,
+  "stageH": 1.0,
+  "apronD": 3.32,
+  "proW": 14.38,
+  "proH": 7.5,
+  "houseW": 27.5,
+  "houseD": 19.5,
+  "ceilH": 12.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 213,
+ "fit_depth": null,
+ "grid_h": 20.3,
+ "hang_h": 21.3,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 5,
+ "sources": [
+  "refs/양천문화회관 대극장 기술정보.pdf(2025.8)",
+  "refs/대극장 무대 평면도.pdf(A3 1/140, 2025.08)",
+  "refs/대극장 상부무대 단면도.pdf(A3 1/140)",
+  "refs/대극장 상부무대 평면도.pdf",
+  "refs/대극장 음향반사판.pdf",
+  "refs/양천문화회관 대극장 조명장비리스트_2026.pdf",
+  "refs/양천문화회관 대극장 조명회로도_2026.pdf",
+  "refs/양천문화괴관 대극장 조명상부도면_2026.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 684석 (spec seats_total=684)",
+  "라인셋 16개 (배튼 높이 [가정] 9.7m)",
+  "[가정] Apron Light 높이 없음 → 6.0m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 213"
+ ],
+ "rig": [
+  {
+   "name": "Apron Light",
+   "kind": "light",
+   "z": 0.67,
+   "y": 6.0,
+   "x0": -6.4,
+   "x1": 6.4,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.1 SUS",
+   "kind": "light",
+   "z": -1.399,
+   "y": 10.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.2 SUS",
+   "kind": "light",
+   "z": -3.289,
+   "y": 10.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.3 SUS",
+   "kind": "light",
+   "z": -5.206,
+   "y": 10.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.4 SUS",
+   "kind": "light",
+   "z": -7.045,
+   "y": 10.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Balcony Light (Fixed)",
+   "kind": "light",
+   "z": 13.4,
+   "y": 5.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Ceiling Room",
+   "kind": "light",
+   "z": 15.9,
+   "y": 11.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Main Curtain",
+   "kind": "fly",
+   "z": -0.596,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.1 Set",
+   "kind": "fly",
+   "z": -0.984,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.2 Set",
+   "kind": "fly",
+   "z": -1.813,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.1 Acoustic Ceiling",
+   "kind": "fly",
+   "z": -2.176,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.3 Set",
+   "kind": "fly",
+   "z": -2.978,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.4 Set",
+   "kind": "fly",
+   "z": -3.574,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.5 Set",
+   "kind": "fly",
+   "z": -3.885,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.6 Set",
+   "kind": "fly",
+   "z": -4.196,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.7 Set",
+   "kind": "fly",
+   "z": -4.481,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.8 Set",
+   "kind": "fly",
+   "z": -4.792,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.2 Acoustic Ceiling",
+   "kind": "fly",
+   "z": -5.594,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.9 Set",
+   "kind": "fly",
+   "z": -6.397,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.10 Set",
+   "kind": "fly",
+   "z": -6.708,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Acoustic Back",
+   "kind": "fly",
+   "z": -7.381,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.11 Set Black",
+   "kind": "fly",
+   "z": -7.796,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.12 Set White",
+   "kind": "fly",
+   "z": -8.107,
+   "y": 9.7,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "lights": [
+  {
+   "t": "Martin Mac Quantum Profile",
+   "c": 20,
+   "k": ""
+  },
+  {
+   "t": "Martin Mac AURA XB (Wash)",
+   "c": 20,
+   "k": "mvw"
+  },
+  {
+   "t": "ELP WW Profile 50°",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "ELP WW Profile Zoom",
+   "c": 24,
+   "k": ""
+  },
+  {
+   "t": "Martin Rush Par2 CT Zoom (LED PAR)",
+   "c": 18,
+   "k": "par"
+  },
+  {
+   "t": "Selecon Fresnel 7°-55°",
+   "c": 68,
+   "k": "fresnel"
+  },
+  {
+   "t": "Selecon Fresnel 5°-60°",
+   "c": 17,
+   "k": "fresnel"
+  },
+  {
+   "t": "PAR64",
+   "c": 14,
+   "k": "par"
+  },
+  {
+   "t": "PAR46",
+   "c": 24,
+   "k": "par"
+  },
+  {
+   "t": "Follow Spot SANEI SXF-2000",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "Hazer Antari Hz-500",
+   "c": 2,
+   "k": "haze"
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.68,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 7.5,
+   "src": "refs/양천문화회관 대극장 기술정보.pdf(2025.8) p3 «실무대 하수→장비반입구 앞 7.5m»",
+   "assumed": false
+  },
+  "R": {
+   "w": 7.5,
+   "src": "refs/양천문화회관 대극장 기술정보.pdf(2025.8) p3 «실무대 상수→벽면 7.5m»",
+   "assumed": false
+  },
+  "legs": {
+   "w": 4.0,
+   "h": 8.5,
+   "pairs": 4,
+   "src": "refs/양천문화회관 대극장 기술정보.pdf(2025.8) p4 «다리막 4m(W)×8.5m(H) 4조»",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "메인커튼 16×8.5 · 머리막 16×3 4 · 흑·백 호리존트 16×8.5 · 샤막 흑·백 (p4)"
+ }
+}

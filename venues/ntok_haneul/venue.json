@@ -14,19 +14,20 @@
  "screen": [
   0,
   1.6,
-  -12.55
+  -9.0
  ],
  "dims": {
   "name": "국립극장 하늘극장 (NTOK Haneul Theater)",
   "stageW": 15.0,
-  "stageD": 25.1,
+  "stageD": 18.0,
   "stageH": 0.0,
   "apronD": 0.0,
   "proW": 15.0,
   "proH": 9.0,
   "houseW": 34.2,
   "houseD": 9.6,
-  "ceilH": 12.4
+  "ceilH": 12.4,
+  "roomD": 25.1
  },
  "textures": {
   "무대마루": {

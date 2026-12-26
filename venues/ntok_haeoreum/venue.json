@@ -173,6 +173,18 @@
    "tint": "#a87058",
    "seat": false
   },
+  "추가_단_1층박스앞하수1_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_1층박스앞상수1_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
   "추가_단_1층통로2하수": {
    "set": "wood_floor_light",
    "tile": 1.5,
@@ -581,6 +593,66 @@
    "tint": "#a87058",
    "seat": false
   },
+  "추가_단_2층하수1_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_2층하수2_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_2층하수3_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_2층하수4_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_2층하수5_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_2층상수1_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_2층상수2_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_2층상수3_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_2층상수4_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_2층상수5_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
   "추가_단_2층통로1하수": {
    "set": "wood_floor_light",
    "tile": 1.5,
@@ -809,6 +881,66 @@
    "tint": "#a87058",
    "seat": false
   },
+  "추가_단_3층하수1_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_3층하수2_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_3층하수3_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_3층하수4_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_3층하수5_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_3층상수1_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_3층상수2_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_3층상수3_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_3층상수4_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
+  "추가_단_3층상수5_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a87058",
+   "seat": false
+  },
   "추가_단_3층통로1하수": {
    "set": "wood_floor_light",
    "tile": 1.5,
@@ -1013,7 +1145,7 @@
  "grid_h": 34.1,
  "hang_h": 31.0,
  "assumed_keys": [],
- "assumption_count": 26,
+ "assumption_count": 52,
  "sources": [
   "국립극장 공식 해오름극장 페이지(ntok.go.kr cntntsId=2541, official_page.html, 2026-12-16 열람)",
   "hae_seat.pdf",
@@ -1024,6 +1156,7 @@
  ],
  "build_log": [
   "피트 17.56×3.99 아래 2.06m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좁은 열 의자: chair 폭 ×0.96 (간격 0.475m → 좌판 0.451m)",
   "좌석 생성 1221석 (spec seats_total=1221)",
   "라인셋 82개 (배튼 높이 [가정] 14.2m)",
   "[가정] 앞무대 조명봉(Apron Light Batten) 높이 없음 → 14.2m",

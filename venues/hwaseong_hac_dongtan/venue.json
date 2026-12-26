@@ -108,7 +108,7 @@
  "grid_h": 25.01,
  "hang_h": 24.0,
  "assumed_keys": [],
- "assumption_count": 11,
+ "assumption_count": 12,
  "sources": [
   "공연장기술정보(화성예술의전당 동탄아트홀).pdf (2026.1.15, 21쪽)",
   "Theater Technical Information(Hwaseong art center).pdf",
@@ -123,6 +123,8 @@
   "피트 14.512×3.9 아래 1.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
   "좌석 생성 1449석 (spec seats_total=1450)",
   "라인셋 51개 (배튼 높이 [가정] 12.2m)",
+  "걸이 객석 천장 브리지 2 높이 17.8 → 17.2 (객석 천장 17.40m(spec house.ceiling_height)−0.2)",
+  "걸이 객석 천장 브리지 3 (팔로우) 높이 18.1 → 17.2 (객석 천장 17.40m(spec house.ceiling_height)−0.2)",
   "[가정] #1 SUSPENSION LIGHT BATTEN 높이 없음 → 12.2m",
   "[가정] #2 SUSPENSION LIGHT BATTEN 높이 없음 → 12.2m",
   "[가정] #3 SUSPENSION LIGHT BATTEN 높이 없음 → 12.2m",
@@ -173,25 +175,29 @@
    "name": "객석 천장 브리지 2",
    "kind": "light",
    "z": 16.5,
-   "y": 17.8,
+   "y": 17.2,
    "x0": -8.0,
    "x1": 8.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 17.8,
+   "clamp_by": "객석 천장 17.40m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "객석 천장 브리지 3 (팔로우)",
    "kind": "light",
    "z": 25.8,
-   "y": 18.1,
+   "y": 17.2,
    "x0": -8.0,
    "x1": 8.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 18.1,
+   "clamp_by": "객석 천장 17.40m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "#1 SUSPENSION LIGHT BATTEN",

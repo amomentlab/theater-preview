@@ -1,0 +1,379 @@
+{
+ "id": "gangdong_dream",
+ "name": "강동아트센터 소극장 드림 (Gangdong Arts Center Dreem)",
+ "glb": "venues/gangdong_dream/gangdong_dream.glb",
+ "region": "서울 강동구",
+ "kind": "proscenium",
+ "seats_spec": 228,
+ "seats_built": 228,
+ "fixtures_built": 0,
+ "info": "강동아트센터 소극장 드림 (Gangdong Arts Center Dreem) — 조사(spec.json) 기반 자동 생성. 좌석 228석. ⚠️ 실측 아님. ⚠️ 열별 좌석 수·갤러리 좌석 배치·조명봉 높이·마감색은 가정이다. 옆 갤러리 아래는 빌더가 단을 바닥부터 채워 벽처럼 보인다",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 보유 목록 없음 → 걸이 위치만, 조명기 0대",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.8,
+ "screen": [
+  0,
+  1.6,
+  -2.6
+ ],
+ "dims": {
+  "name": "강동아트센터 소극장 드림 (Gangdong Arts Center Dreem)",
+  "stageW": 15.2,
+  "stageD": 5.2,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 15.2,
+  "proH": 6.4,
+  "houseW": 15.2,
+  "houseD": 17.5,
+  "ceilH": 9.4
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1b1b1c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1b1b1c",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e20",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#59aba1",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": 5.2,
+ "grid_h": 9.4,
+ "hang_h": 8.5,
+ "assumed_keys": [],
+ "assumption_count": 11,
+ "sources": [
+  "무대평면도.pdf (gdfac.or.kr/down/rent/소극장/)",
+  "무대단면도.pdf (2쪽, 1쪽은 빈 쪽)",
+  "무대일반정보_드림.pdf (9쪽)",
+  "공식 페이지 gdfac.or.kr 극장 드림 (232석 표기)"
+ ],
+ "build_log": [
+  "좌석 생성 228석 (spec seats_total=228)",
+  "라인셋 12개 (배튼 높이 [가정] 7.6m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "LB1",
+   "kind": "light",
+   "z": -1.17,
+   "y": 7.0,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LB2",
+   "kind": "light",
+   "z": -3.36,
+   "y": 7.0,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "LB3",
+   "kind": "light",
+   "z": -3.96,
+   "y": 7.0,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "AS1",
+   "kind": "light",
+   "z": 2.2,
+   "y": 8.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "AS2",
+   "kind": "light",
+   "z": 3.11,
+   "y": 8.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "AS3",
+   "kind": "light",
+   "z": 5.93,
+   "y": 8.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "AS4",
+   "kind": "light",
+   "z": 6.85,
+   "y": 8.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "AS5",
+   "kind": "light",
+   "z": 9.67,
+   "y": 8.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "AS6",
+   "kind": "light",
+   "z": 10.6,
+   "y": 8.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "AS7",
+   "kind": "light",
+   "z": 13.42,
+   "y": 8.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "AS8",
+   "kind": "light",
+   "z": 14.34,
+   "y": 8.6,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SB1",
+   "kind": "fly",
+   "z": -0.31,
+   "y": 7.6,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SB2",
+   "kind": "fly",
+   "z": -0.72,
+   "y": 7.6,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SB3",
+   "kind": "fly",
+   "z": -1.58,
+   "y": 7.6,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SB4",
+   "kind": "fly",
+   "z": -1.99,
+   "y": 7.6,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SB5",
+   "kind": "fly",
+   "z": -2.38,
+   "y": 7.6,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SB6",
+   "kind": "fly",
+   "z": -2.87,
+   "y": 7.6,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SB7",
+   "kind": "fly",
+   "z": -4.43,
+   "y": 7.6,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SB8",
+   "kind": "fly",
+   "z": -4.86,
+   "y": 7.6,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SB9",
+   "kind": "fly",
+   "z": -5.23,
+   "y": 7.6,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -5.2,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

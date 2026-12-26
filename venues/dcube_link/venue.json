@@ -1,0 +1,1093 @@
+{
+ "id": "dcube_link",
+ "name": "디큐브 링크아트센터 (D-CUBE LINK ARTS CENTER)",
+ "glb": "venues/dcube_link/dcube_link.glb",
+ "region": "서울 구로구",
+ "kind": "proscenium",
+ "seats_spec": 1234,
+ "seats_built": 1234,
+ "fixtures_built": 0,
+ "info": "디큐브 링크아트센터 (D-CUBE LINK ARTS CENTER) — 조사(spec.json) 기반 자동 생성. 좌석 1234석. ⚠️ 실측 아님. ⚠️ 층별 좌석 배분 [가정]. 배튼 z 는 고르게 편 근사",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 16.4,
+ "screen": [
+  0,
+  2.6,
+  -9.5
+ ],
+ "dims": {
+  "name": "디큐브 링크아트센터 (D-CUBE LINK ARTS CENTER)",
+  "stageW": 37.0,
+  "stageD": 19.0,
+  "stageH": 1.0,
+  "apronD": 0.0,
+  "proW": 15.5,
+  "proH": 11.0,
+  "houseW": 31.0,
+  "houseD": 27.7,
+  "ceilH": 17.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#684b4b",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#684b4b",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a2620",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": 18.5,
+ "grid_h": 24.0,
+ "hang_h": 23.0,
+ "assumed_keys": [],
+ "assumption_count": 5,
+ "sources": [
+  "list/1. 디큐브씨어터_무대정보 (2026.01 ver).pdf",
+  "drawing/무대평면도.pdf",
+  "drawing/무대측면도.pdf",
+  "drawing/무대단면도.pdf",
+  "list/3. 디큐브씨어터_기술파트 장비목록표(2026.1 ver).pdf"
+ ],
+ "build_log": [
+  "피트 12.6×2.2 아래 2.7m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 1234석 (spec seats_total=1234)",
+  "라인셋 84개 (배튼 높이 [가정] 13.2m)",
+  "[가정] Proscenium Bridge 높이 없음 → 21.4m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "Proscenium Bridge",
+   "kind": "light",
+   "z": -0.6,
+   "y": 21.4,
+   "x0": -7.1,
+   "x1": 7.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Set 1",
+   "kind": "fly",
+   "z": -1.5,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 2",
+   "kind": "fly",
+   "z": -1.705,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 3",
+   "kind": "fly",
+   "z": -1.91,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 4",
+   "kind": "fly",
+   "z": -2.114,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 5",
+   "kind": "fly",
+   "z": -2.319,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 6",
+   "kind": "fly",
+   "z": -2.524,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 7",
+   "kind": "fly",
+   "z": -2.729,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 8",
+   "kind": "fly",
+   "z": -2.934,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 9",
+   "kind": "fly",
+   "z": -3.139,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 10",
+   "kind": "fly",
+   "z": -3.343,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 11",
+   "kind": "fly",
+   "z": -3.548,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 12",
+   "kind": "fly",
+   "z": -3.753,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 13",
+   "kind": "fly",
+   "z": -3.958,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 14",
+   "kind": "fly",
+   "z": -4.163,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 15",
+   "kind": "fly",
+   "z": -4.367,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 16",
+   "kind": "fly",
+   "z": -4.572,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 17",
+   "kind": "fly",
+   "z": -4.777,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 18",
+   "kind": "fly",
+   "z": -4.982,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 19",
+   "kind": "fly",
+   "z": -5.187,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 20",
+   "kind": "fly",
+   "z": -5.392,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 21",
+   "kind": "fly",
+   "z": -5.596,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 22",
+   "kind": "fly",
+   "z": -5.801,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 23",
+   "kind": "fly",
+   "z": -6.006,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 24",
+   "kind": "fly",
+   "z": -6.211,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 25",
+   "kind": "fly",
+   "z": -6.416,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 26",
+   "kind": "fly",
+   "z": -6.62,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 27",
+   "kind": "fly",
+   "z": -6.825,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 28",
+   "kind": "fly",
+   "z": -7.03,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 29",
+   "kind": "fly",
+   "z": -7.235,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 30",
+   "kind": "fly",
+   "z": -7.44,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 31",
+   "kind": "fly",
+   "z": -7.645,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 32",
+   "kind": "fly",
+   "z": -7.849,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 33",
+   "kind": "fly",
+   "z": -8.054,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 34",
+   "kind": "fly",
+   "z": -8.259,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 35",
+   "kind": "fly",
+   "z": -8.464,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 36",
+   "kind": "fly",
+   "z": -8.669,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 37",
+   "kind": "fly",
+   "z": -8.873,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 38",
+   "kind": "fly",
+   "z": -9.078,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 39",
+   "kind": "fly",
+   "z": -9.283,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 40",
+   "kind": "fly",
+   "z": -9.488,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 41",
+   "kind": "fly",
+   "z": -9.693,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 42",
+   "kind": "fly",
+   "z": -9.898,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 43",
+   "kind": "fly",
+   "z": -10.102,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 44",
+   "kind": "fly",
+   "z": -10.307,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 45",
+   "kind": "fly",
+   "z": -10.512,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 46",
+   "kind": "fly",
+   "z": -10.717,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 47",
+   "kind": "fly",
+   "z": -10.922,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 48",
+   "kind": "fly",
+   "z": -11.127,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 49",
+   "kind": "fly",
+   "z": -11.331,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 50",
+   "kind": "fly",
+   "z": -11.536,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 51",
+   "kind": "fly",
+   "z": -11.741,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 52",
+   "kind": "fly",
+   "z": -11.946,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 53",
+   "kind": "fly",
+   "z": -12.151,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 54",
+   "kind": "fly",
+   "z": -12.355,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 55",
+   "kind": "fly",
+   "z": -12.56,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 56",
+   "kind": "fly",
+   "z": -12.765,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 57",
+   "kind": "fly",
+   "z": -12.97,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 58",
+   "kind": "fly",
+   "z": -13.175,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 59",
+   "kind": "fly",
+   "z": -13.38,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 60",
+   "kind": "fly",
+   "z": -13.584,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 61",
+   "kind": "fly",
+   "z": -13.789,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 62",
+   "kind": "fly",
+   "z": -13.994,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 63",
+   "kind": "fly",
+   "z": -14.199,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 64",
+   "kind": "fly",
+   "z": -14.404,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 65",
+   "kind": "fly",
+   "z": -14.608,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 66",
+   "kind": "fly",
+   "z": -14.813,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 67",
+   "kind": "fly",
+   "z": -15.018,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 68",
+   "kind": "fly",
+   "z": -15.223,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 69",
+   "kind": "fly",
+   "z": -15.428,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 70",
+   "kind": "fly",
+   "z": -15.633,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 71",
+   "kind": "fly",
+   "z": -15.837,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 72",
+   "kind": "fly",
+   "z": -16.042,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 73",
+   "kind": "fly",
+   "z": -16.247,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 74",
+   "kind": "fly",
+   "z": -16.452,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 75",
+   "kind": "fly",
+   "z": -16.657,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 76",
+   "kind": "fly",
+   "z": -16.861,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 77",
+   "kind": "fly",
+   "z": -17.066,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 78",
+   "kind": "fly",
+   "z": -17.271,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 79",
+   "kind": "fly",
+   "z": -17.476,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 80",
+   "kind": "fly",
+   "z": -17.681,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 81",
+   "kind": "fly",
+   "z": -17.886,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 82",
+   "kind": "fly",
+   "z": -18.09,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 83",
+   "kind": "fly",
+   "z": -18.295,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "Set 84",
+   "kind": "fly",
+   "z": -18.5,
+   "y": 13.2,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -18.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 10.75,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 10.75,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": {
+   "w": 4.0,
+   "h": 11.0,
+   "pairs": 5,
+   "src": "list/1. 디큐브씨어터_무대정보 (2026.01 ver).pdf p2 «흑색 다리막 4m×11m 5조»",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

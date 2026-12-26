@@ -19,7 +19,7 @@
  ],
  "dims": {
   "name": "하남문화예술회관 아랑홀 (Hanam Arts Center Arang Hall)",
-  "stageW": 22.3,
+  "stageW": 22.2,
   "stageD": 12.2,
   "stageH": 0.76,
   "apronD": 0.37,
@@ -27,7 +27,11 @@
   "proH": 7.5,
   "houseW": 15.1,
   "houseD": 14.85,
-  "ceilH": 8.0
+  "ceilH": 8.0,
+  "stageX": [
+   -12.4,
+   11.1
+  ]
  },
  "textures": {
   "무대마루": {
@@ -116,8 +120,10 @@
   "arang_plan_section.pdf (평면도·단면도 2019, 한국극장제도표준)"
  ],
  "build_log": [
+  "날개 따로 그림: 무대 폭 22.2 (spec) · 날개 바깥 x -12.4 ~ 11.1 (프로시니엄 12.0 + 날개 6.4/3.9)",
   "좌석 생성 355석 (spec seats_total=355)",
   "라인셋 23개 (배튼 높이 [가정] 9.46m)",
+  "걸이 앞무대조명(Apron Light) 높이 8.0 → 7.8 (객석 천장 8.00m(spec house.ceiling_height)−0.2)",
   "[가정] 조명봉1(#1 Light Batten) 높이 없음 → 9.46m",
   "[가정] 조명봉2(#2 Light Batten) 높이 없음 → 9.46m",
   "[가정] 조명봉3(#3 Light Batten) 높이 없음 → 9.46m",
@@ -130,13 +136,15 @@
    "name": "앞무대조명(Apron Light)",
    "kind": "light",
    "z": 0.805,
-   "y": 8.0,
+   "y": 7.8,
    "x0": -6.27,
    "x1": 6.27,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 8.0,
+   "clamp_by": "객석 천장 8.00m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "조명봉1(#1 Light Batten)",

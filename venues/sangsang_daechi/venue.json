@@ -1,0 +1,345 @@
+{
+ "id": "sangsang_daechi",
+ "name": "KT&G 상상마당 대치아트홀",
+ "glb": "venues/sangsang_daechi/sangsang_daechi.glb",
+ "region": "서울 강남구",
+ "kind": "proscenium",
+ "seats_spec": 422,
+ "seats_built": 416,
+ "fixtures_built": 0,
+ "info": "KT&G 상상마당 대치아트홀 — 조사(spec.json) 기반 자동 생성. 좌석 416석. ⚠️ 실측 아님. ⚠️ 평면 도면에 숫자가 없어 1/150 축척 가정으로 잼. 막·배튼 위치는 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 보유 목록 없음 → 걸이만, 조명기 0대",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.2,
+ "screen": [
+  0,
+  2.14,
+  -4.32
+ ],
+ "dims": {
+  "name": "KT&G 상상마당 대치아트홀",
+  "stageW": 24.5,
+  "stageD": 8.64,
+  "stageH": 0.54,
+  "apronD": 0.0,
+  "proW": 16.0,
+  "proH": 7.2,
+  "houseW": 31.3,
+  "houseD": 14.4,
+  "ceilH": 7.8
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 8.3,
+ "hang_h": 8.84,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 13,
+ "sources": [
+  "운영방침_안내사항.pdf(2026.11)",
+  "대치아트홀 무대객석2021-Model.pdf",
+  "무대단면도수정본2021-Model.pdf",
+  "무대평면도수정본2021",
+  "조명그리드수정본2021",
+  "조명상부·하부회로도2021",
+  "화물 엘레베이터 사이즈",
+  "DWG 4종(못 엶)"
+ ],
+ "build_log": [
+  "좌석 생성 416석 (spec seats_total=422)",
+  "라인셋 MAINCURTAIN 높이 8.94 → 8.54 (그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3)",
+  "라인셋 No.1SIDECURTAIN 높이 8.94 → 8.54 (그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3)",
+  "라인셋 No.2SIDECURTAIN 높이 8.94 → 8.54 (그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3)",
+  "라인셋 No.3SIDECURTAIN 높이 8.94 → 8.54 (그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3)",
+  "라인셋 No.1FLYSETBATTEN 높이 8.94 → 8.54 (그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3)",
+  "라인셋 No.2FLYSETBATTEN 높이 8.94 → 8.54 (그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3)",
+  "라인셋 6개 (배튼 높이 [가정] 8.94m)",
+  "걸이 Light Bridge (객석) 높이 8.5 → 7.6 (객석 천장 7.80m(spec house.ceiling_height)−0.2)",
+  "[가정] Light tower 하수 높이 없음 → 7.6m",
+  "[가정] Light tower 상수 높이 없음 → 7.6m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "Light Bridge (객석)",
+   "kind": "light",
+   "z": 4.2,
+   "y": 7.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 8.5,
+   "clamp_by": "객석 천장 7.80m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "Light tower 하수",
+   "kind": "boom",
+   "z": -1.0,
+   "y": 7.595,
+   "x0": -8.5,
+   "x1": -8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Light tower 상수",
+   "kind": "boom",
+   "z": -1.0,
+   "y": 7.595,
+   "x0": 8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "고정 그리드 1",
+   "kind": "light",
+   "z": -1.2,
+   "y": 8.84,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "고정 그리드 2",
+   "kind": "light",
+   "z": -2.7,
+   "y": 8.84,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "고정 그리드 3",
+   "kind": "light",
+   "z": -4.2,
+   "y": 8.84,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "고정 그리드 4",
+   "kind": "light",
+   "z": -5.7,
+   "y": 8.84,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "고정 그리드 5",
+   "kind": "light",
+   "z": -7.2,
+   "y": 8.84,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "MAIN CURTAIN",
+   "kind": "fly",
+   "z": -0.3,
+   "y": 8.54,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.94,
+   "clamp_by": "그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "No.1 SIDE CURTAIN",
+   "kind": "fly",
+   "z": -2.2,
+   "y": 8.54,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.94,
+   "clamp_by": "그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "No.2 SIDE CURTAIN",
+   "kind": "fly",
+   "z": -4.3,
+   "y": 8.54,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.94,
+   "clamp_by": "그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "No.3 SIDE CURTAIN",
+   "kind": "fly",
+   "z": -6.3,
+   "y": 8.54,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.94,
+   "clamp_by": "그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "No.1 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -7.6,
+   "y": 8.54,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.94,
+   "clamp_by": "그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "No.2 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -8.0,
+   "y": 8.54,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.94,
+   "clamp_by": "그리드 무대+8.30=8.84m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.64,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.25,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 4.25,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": {
+   "w": 6.0,
+   "h": 7.1,
+   "pairs": 3,
+   "src": "무대단면도수정본2021-Model.pdf SIDE CURTAIN No.1~3 6,000L×7,100H",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

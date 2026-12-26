@@ -120,6 +120,7 @@
   "좌석 생성 270석 (spec seats_total=270)",
   "라인셋 13개 (배튼 높이 [가정] 9.6m)",
   "[가정] APRON 높이 없음 → 9.6m",
+  "걸이 APRON 높이 9.6 → 8.8 (객석 천장 9.00m(spec house.ceiling_height)−0.2)",
   "[가정] Light #1 높이 없음 → 9.6m",
   "[가정] Light #2 높이 없음 → 9.6m",
   "[가정] Upper Hori 높이 없음 → 9.6m",
@@ -131,13 +132,15 @@
    "name": "APRON",
    "kind": "light",
    "z": 0.31,
-   "y": 9.6,
+   "y": 8.8,
    "x0": -5.5,
    "x1": 5.5,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 9.6,
+   "clamp_by": "객석 천장 9.00m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "Light #1",

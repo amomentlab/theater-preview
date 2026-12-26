@@ -107,7 +107,7 @@
  "grid_h": 8.85,
  "hang_h": 6.2,
  "assumed_keys": [],
- "assumption_count": 4,
+ "assumption_count": 10,
  "sources": [],
  "build_log": [
   "좌석 생성 231석 (spec seats_total=231)",
@@ -116,6 +116,8 @@
   "[가정] #1 Suspension Light Batten 높이 없음 → 8.1m",
   "[가정] #2 Suspension Light Batten 높이 없음 → 8.1m",
   "[가정] #3 Suspension Light Batten 높이 없음 → 8.1m",
+  "걸이 객석 천장 FOH 1 (3층 캣워크 앞) 높이 9.0 → 8.5 (객석 천장 8.70m(spec house.ceiling_height)−0.2)",
+  "걸이 객석 천장 FOH 2 (3층 캣워크 뒤) 높이 9.0 → 8.5 (객석 천장 8.70m(spec house.ceiling_height)−0.2)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 76"
  ],
@@ -184,25 +186,29 @@
    "name": "객석 천장 FOH 1 (3층 캣워크 앞)",
    "kind": "light",
    "z": 5.1,
-   "y": 9.0,
+   "y": 8.5,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 9.0,
+   "clamp_by": "객석 천장 8.70m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "객석 천장 FOH 2 (3층 캣워크 뒤)",
    "kind": "light",
    "z": 12.2,
-   "y": 9.0,
+   "y": 8.5,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 9.0,
+   "clamp_by": "객석 천장 8.70m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "장치봉1 #1 Set batten",

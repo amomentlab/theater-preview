@@ -114,6 +114,16 @@
  ],
  "build_log": [
   "좌석 생성 335석 (spec seats_total=335)",
+  "라인셋 #02NO.1SETBATTEN 높이 7.97 → 6.47 (그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3)",
+  "라인셋 #03NO.1SUSPENSIONLIGHT 높이 7.97 → 6.47 (그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3)",
+  "라인셋 #04NO.2SET 높이 7.97 → 6.47 (그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3)",
+  "라인셋 #05NO.2SUSPENSIONLIGHT 높이 7.97 → 6.47 (그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3)",
+  "라인셋 #06NO.3SET 높이 7.97 → 6.47 (그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3)",
+  "라인셋 #07NO.3SUSPENSIONLIGHT 높이 7.97 → 6.47 (그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3)",
+  "라인셋 #08NO.4SET 높이 7.97 → 6.47 (그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3)",
+  "라인셋 #09NO.4SUSPENSIONLIGHT 높이 7.97 → 6.47 (그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3)",
+  "라인셋 #10NO.5SET 높이 7.97 → 6.47 (그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3)",
+  "라인셋 HORIZONTFIXED 높이 7.97 → 6.47 (그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3)",
   "라인셋 10개 (배튼 높이 [가정] 7.97m)",
   "[가정] FRONT SIDE LIGHT FRAME (#15, 좌우) 높이 없음 → 5.84m",
   "조명기 0대 배치",
@@ -220,67 +230,79 @@
    "name": "#02 NO.1 SET BATTEN",
    "kind": "fly",
    "z": 0.46,
-   "y": 7.97,
+   "y": 6.47,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 7.97,
+   "clamp_by": "그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3"
   },
   {
    "name": "#04 NO.2 SET",
    "kind": "fly",
    "z": -1.75,
-   "y": 7.97,
+   "y": 6.47,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 7.97,
+   "clamp_by": "그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3"
   },
   {
    "name": "#06 NO.3 SET",
    "kind": "fly",
    "z": -3.19,
-   "y": 7.97,
+   "y": 6.47,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 7.97,
+   "clamp_by": "그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3"
   },
   {
    "name": "#08 NO.4 SET",
    "kind": "fly",
    "z": -4.75,
-   "y": 7.97,
+   "y": 6.47,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 7.97,
+   "clamp_by": "그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3"
   },
   {
    "name": "#10 NO.5 SET",
    "kind": "fly",
    "z": -6.65,
-   "y": 7.97,
+   "y": 6.47,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 7.97,
+   "clamp_by": "그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3"
   },
   {
    "name": "HORIZONT FIXED (사용 불가)",
    "kind": "fly",
    "z": -7.7,
-   "y": 7.97,
+   "y": 6.47,
    "x0": -5.8,
    "x1": 5.8,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 7.97,
+   "clamp_by": "그리드 무대+6.17=6.77m(spec stage.grid_height)−0.3"
   }
  ],
  "wings": {

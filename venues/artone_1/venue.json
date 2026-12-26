@@ -1,0 +1,359 @@
+{
+ "id": "artone_1",
+ "name": "예스24아트원 1관 (구 대학로아트원씨어터 1관)",
+ "glb": "venues/artone_1/artone_1.glb",
+ "region": "서울 종로구",
+ "kind": "proscenium",
+ "seats_spec": 393,
+ "seats_built": 345,
+ "fixtures_built": 0,
+ "info": "예스24아트원 1관 (구 대학로아트원씨어터 1관) — 조사(spec.json) 기반 자동 생성. 좌석 345석. ⚠️ 실측 아님. ⚠️ 단면도 없음: 무대·프로시니엄·객석 높이와 2층 위치는 가정. 좌석은 배치도 345석(공식 글 393석과 다름)",
+ "light_note": "조명: 보유 140대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명장비리스트(YES24_ARTONE_1관_조명장비리스트.pdf) 보유 수량. 걸이별 배분 자료 없음 → 조명기 0대 배치",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 6.9,
+ "screen": [
+  0,
+  2.2,
+  -3.663
+ ],
+ "dims": {
+  "name": "예스24아트원 1관 (구 대학로아트원씨어터 1관)",
+  "stageW": 17.3,
+  "stageD": 7.33,
+  "stageH": 0.6,
+  "apronD": 0.0,
+  "proW": 12.0,
+  "proH": 5.5,
+  "houseW": 12.4,
+  "houseD": 13.0,
+  "ceilH": 7.5,
+  "stageX": [
+   -8.65,
+   12.06
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 140,
+ "fit_depth": null,
+ "grid_h": 7.08,
+ "hang_h": 6.59,
+ "assumed_keys": [],
+ "assumption_count": 22,
+ "sources": [
+  "무대도면.pdf(평면도 1/100·배튼리스트·측면도 1/60)",
+  "좌석배치도.pdf",
+  "조명장비리스트.pdf",
+  "조명회로도.pdf",
+  "공식 소개 페이지 yes24stage.com/ko/about/yes24artone.php (2026-12-24 열람)"
+ ],
+ "build_log": [
+  "날개 따로 그림: 무대 폭 17.3 (spec) · 날개 바깥 x -8.65 ~ 12.06 (프로시니엄 12.0 + 날개 2.056/6.057)",
+  "좌석 생성 345석 (spec seats_total=393)",
+  "라인셋 6개 (배튼 높이 [가정] 7.3m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 140"
+ ],
+ "rig": [
+  {
+   "name": "1 SUS",
+   "kind": "light",
+   "z": -1.236,
+   "y": 6.595,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2 SUS",
+   "kind": "light",
+   "z": -2.501,
+   "y": 6.595,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3 SUS",
+   "kind": "light",
+   "z": -3.831,
+   "y": 6.595,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "4 SUS",
+   "kind": "light",
+   "z": -5.116,
+   "y": 6.595,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "5 SUS",
+   "kind": "light",
+   "z": -6.401,
+   "y": 6.595,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1 Ceiling",
+   "kind": "light",
+   "z": 2.5,
+   "y": 7.2,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2 Ceiling",
+   "kind": "light",
+   "z": 5.0,
+   "y": 7.2,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3 Ceiling",
+   "kind": "light",
+   "z": 7.5,
+   "y": 7.2,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Center balcony",
+   "kind": "light",
+   "z": 9.1,
+   "y": 4.6,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SET 1",
+   "kind": "fly",
+   "z": -0.426,
+   "y": 7.3,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 2",
+   "kind": "fly",
+   "z": -1.916,
+   "y": 7.3,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 3",
+   "kind": "fly",
+   "z": -3.166,
+   "y": 7.3,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 4",
+   "kind": "fly",
+   "z": -4.451,
+   "y": 7.3,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 5",
+   "kind": "fly",
+   "z": -5.841,
+   "y": 7.3,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 6",
+   "kind": "fly",
+   "z": -7.069,
+   "y": 7.3,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -7.326,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 2.056,
+   "src": "평면도 하수 벽→기둥 2,056",
+   "assumed": false
+  },
+  "R": {
+   "w": 6.057,
+   "src": "평면도 상수 기둥→벽 6,057 (뒤쪽 약 5m 구간만)",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four 19°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 26°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36°",
+   "c": 30,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 50°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "FQB 1.5kW S1 (MARUMO) Spot",
+   "c": 20,
+   "k": ""
+  },
+  {
+   "t": "PAR 64",
+   "c": 60,
+   "k": "par"
+  }
+ ]
+}

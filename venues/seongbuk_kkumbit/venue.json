@@ -1,0 +1,329 @@
+{
+ "id": "seongbuk_kkumbit",
+ "name": "성북 꿈빛극장 (Kkumbit Theatre)",
+ "glb": "venues/seongbuk_kkumbit/seongbuk_kkumbit.glb",
+ "region": "서울 성북구",
+ "kind": "proscenium",
+ "seats_spec": 324,
+ "seats_built": 324,
+ "fixtures_built": 0,
+ "info": "성북 꿈빛극장 (Kkumbit Theatre) — 조사(spec.json) 기반 자동 생성. 좌석 324석. ⚠️ 실측 아님. ⚠️ 객석 바닥 높이·그리드 높이·조명봉 작업 높이는 판독/가정이다. 무대는 실제로 상수 쪽이 넓은 비대칭",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 보유 목록 없음 → 걸이 위치만, 조명기 0대",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.4,
+ "screen": [
+  0,
+  2.3,
+  -3.93
+ ],
+ "dims": {
+  "name": "성북 꿈빛극장 (Kkumbit Theatre)",
+  "stageW": 21.2,
+  "stageD": 7.86,
+  "stageH": 0.7,
+  "apronD": 1.64,
+  "proW": 12.1,
+  "proH": 4.5,
+  "houseW": 18.8,
+  "houseD": 16.0,
+  "ceilH": 8.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": 6.39,
+ "grid_h": 11.6,
+ "hang_h": 11.4,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 7,
+ "sources": [
+  "꿈빛극장 무대도면(꿈빛극장_무대도면.pdf, 2026.08 실측판) (kbt.sbculture.or.kr, 3쪽)",
+  "공식 페이지 sbculture.or.kr menuNo=500289"
+ ],
+ "build_log": [
+  "좌석 생성 324석 (spec seats_total=324)",
+  "라인셋 14개 (배튼 높이 [가정] 6.4m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "APRON LIGHT BATTEN",
+   "kind": "light",
+   "z": 1.2,
+   "y": 7.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "CEILING",
+   "kind": "light",
+   "z": 7.0,
+   "y": 6.9,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "05 NO.1 SUS LIGHT BATTEN",
+   "kind": "light",
+   "z": -1.71,
+   "y": 7.7,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "08 NO.2 SUS LIGHT BATTEN",
+   "kind": "light",
+   "z": -2.92,
+   "y": 7.7,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "12 NO.3 SUS LIGHT BATTEN",
+   "kind": "light",
+   "z": -4.51,
+   "y": 7.7,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "02 DRAW CURTAIN(OP-CL)",
+   "kind": "fly",
+   "z": -0.49,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "03 NO.1 SET",
+   "kind": "fly",
+   "z": -0.91,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "04 NO.2 SET",
+   "kind": "fly",
+   "z": -1.31,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "06 NO.3 SET",
+   "kind": "fly",
+   "z": -2.12,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "07 NO.4 SET",
+   "kind": "fly",
+   "z": -2.52,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "09 NO.5 SET",
+   "kind": "fly",
+   "z": -3.32,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "10 NO.6 SET",
+   "kind": "fly",
+   "z": -3.72,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "11 NO.7 SET",
+   "kind": "fly",
+   "z": -4.11,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "13 NO.8 SET",
+   "kind": "fly",
+   "z": -4.91,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "14 NO.1 REAR SET",
+   "kind": "fly",
+   "z": -5.69,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "15 DRAW CURTAIN(수동)",
+   "kind": "fly",
+   "z": -6.37,
+   "y": 6.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -6.39,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.34,
+   "src": "꿈빛극장 무대도면(꿈빛극장_무대도면.pdf, 2026.08 실측판) p2 평면 1:100 프로시니엄 왼끝 −6.02 → 무대벽 −9.36 [판독] (갤러리 쪽 3,425)",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.76,
+   "src": "꿈빛극장 무대도면(꿈빛극장_무대도면.pdf, 2026.08 실측판) p2 평면 1:100 프로시니엄 오른끝 +6.09 → 무대벽 +11.85 [판독] (5,800)",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

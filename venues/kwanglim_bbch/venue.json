@@ -1,0 +1,678 @@
+{
+ "id": "kwanglim_bbch",
+ "name": "광림아트센터 BBCH홀 (Kwanglim Arts Center BBCH Hall)",
+ "glb": "venues/kwanglim_bbch/kwanglim_bbch.glb",
+ "region": "서울 강남구",
+ "kind": "proscenium",
+ "seats_spec": 998,
+ "seats_built": 998,
+ "fixtures_built": 0,
+ "info": "광림아트센터 BBCH홀 (Kwanglim Arts Center BBCH Hall) — 조사(spec.json) 기반 자동 생성. 좌석 998석. ⚠️ 실측 아님. ⚠️ 평면·단면 도면 없이 치수표만으로 세움 — 객석 형태·폭·깊이·열 배치 전부 [가정] (가정 많음)",
+ "light_note": "조명: 보유 345대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.4,
+ "screen": [
+  0,
+  2.6,
+  -6.0
+ ],
+ "dims": {
+  "name": "광림아트센터 BBCH홀 (Kwanglim Arts Center BBCH Hall)",
+  "stageW": 27.0,
+  "stageD": 12.0,
+  "stageH": 1.0,
+  "apronD": 0.0,
+  "proW": 15.0,
+  "proH": 8.5,
+  "houseW": 26.0,
+  "houseD": 25.0,
+  "ceilH": 14.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#684b4b",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#684b4b",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#4a3428",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 345,
+ "fit_depth": null,
+ "grid_h": 22.3,
+ "hang_h": 21.5,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 17,
+ "sources": [
+  "광림아트센터_BBCH홀_무대기술자료_ver2026.10.pdf",
+  "http://www.klarts.kr/facility"
+ ],
+ "build_log": [
+  "피트 15.2×2.6 아래 2.5m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좁은 열 의자: chair 폭 ×0.82 (간격 0.407m → 좌판 0.385m)",
+  "좁은 열 의자: chair 폭 ×0.86 (간격 0.427m → 좌판 0.404m)",
+  "좌석 생성 998석 (spec seats_total=998)",
+  "라인셋 38개 (배튼 높이 [가정] 10.7m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 345"
+ ],
+ "rig": [
+  {
+   "name": "Apron Light Batten",
+   "kind": "light",
+   "z": 0.6,
+   "y": 10.26,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Set Batten 1",
+   "kind": "fly",
+   "z": -0.515,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 2",
+   "kind": "fly",
+   "z": -0.809,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 3",
+   "kind": "fly",
+   "z": -1.103,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 4",
+   "kind": "fly",
+   "z": -1.397,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 5",
+   "kind": "fly",
+   "z": -1.691,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 6",
+   "kind": "fly",
+   "z": -1.985,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 7",
+   "kind": "fly",
+   "z": -2.279,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 8",
+   "kind": "fly",
+   "z": -2.572,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 9",
+   "kind": "fly",
+   "z": -2.866,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 10",
+   "kind": "fly",
+   "z": -3.16,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 11",
+   "kind": "fly",
+   "z": -3.454,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 12",
+   "kind": "fly",
+   "z": -3.748,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 13",
+   "kind": "fly",
+   "z": -4.042,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 14",
+   "kind": "fly",
+   "z": -4.336,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 15",
+   "kind": "fly",
+   "z": -4.63,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 16",
+   "kind": "fly",
+   "z": -4.924,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 17",
+   "kind": "fly",
+   "z": -5.218,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 18",
+   "kind": "fly",
+   "z": -5.512,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 19",
+   "kind": "fly",
+   "z": -5.806,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 20",
+   "kind": "fly",
+   "z": -6.099,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 21",
+   "kind": "fly",
+   "z": -6.393,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 22",
+   "kind": "fly",
+   "z": -6.687,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 23",
+   "kind": "fly",
+   "z": -6.981,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 24",
+   "kind": "fly",
+   "z": -7.275,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 25",
+   "kind": "fly",
+   "z": -7.569,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 26",
+   "kind": "fly",
+   "z": -7.863,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 27",
+   "kind": "fly",
+   "z": -8.157,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 28",
+   "kind": "fly",
+   "z": -8.451,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 29",
+   "kind": "fly",
+   "z": -8.745,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 30",
+   "kind": "fly",
+   "z": -9.039,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 31",
+   "kind": "fly",
+   "z": -9.333,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 32",
+   "kind": "fly",
+   "z": -9.626,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 33",
+   "kind": "fly",
+   "z": -9.92,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 34",
+   "kind": "fly",
+   "z": -10.214,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 35",
+   "kind": "fly",
+   "z": -10.508,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 36",
+   "kind": "fly",
+   "z": -10.802,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 37",
+   "kind": "fly",
+   "z": -11.096,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "Set Batten 38",
+   "kind": "fly",
+   "z": -11.39,
+   "y": 10.7,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.0,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 6.0,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": {
+   "w": 4.0,
+   "h": 11.0,
+   "pairs": 5,
+   "src": "광림아트센터_BBCH홀_무대기술자료_ver2026.10.pdf p3 «다리막 4m(L)×11m(H) 11»",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Robert Juliat 310 Fresnel 1.5kW",
+   "c": 56,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Fresnel",
+   "c": 7,
+   "k": "fresnel"
+  },
+  {
+   "t": "PAR64 CP62",
+   "c": 41,
+   "k": "par"
+  },
+  {
+   "t": "Upper Horizont 500W",
+   "c": 46,
+   "k": ""
+  },
+  {
+   "t": "Altman Zip Strip",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Robert Juliat 711SX2 Zoom profile",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 15–30°",
+   "c": 60,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 25–50°",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 19°",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 26°",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36°",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 50°",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "Coemar Infinity SPOT M",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Coemar Infinity WASH M",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "High End FQ-100 Fog",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Look Solutions Unique Hazer",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Coemar C4 Strobe",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "USHIO SUPERSOL Follow Spot",
+   "c": 3,
+   "k": "follow"
+  }
+ ]
+}

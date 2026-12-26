@@ -119,6 +119,7 @@
   "좌석 생성 481석 (spec seats_total=486)",
   "라인셋 25개 (배튼 높이 [가정] 8.44m)",
   "[가정] BOX BOOM (측면투광실 FRONT) 높이 없음 → 13.04m",
+  "걸이 BOX BOOM (측면투광실 FRONT) 높이 13.04 → 10.1 (객석 천장 10.30m(spec house.ceiling_height)−0.2)",
   "조명기 24대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 173"
  ],
@@ -211,13 +212,15 @@
    "name": "BOX BOOM (측면투광실 FRONT)",
    "kind": "boom",
    "z": 3.8,
-   "y": 13.035,
+   "y": 10.1,
    "x0": -10.0,
    "x1": 10.0,
    "assumed": true,
    "count": 6,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 13.035,
+   "clamp_by": "객석 천장 10.30m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "02 SAFETY CURTAIN",

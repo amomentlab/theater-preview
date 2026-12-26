@@ -118,6 +118,7 @@
   "좌석 생성 850석 (spec seats_total=850)",
   "라인셋 63개 (배튼 높이 [가정] 12.21m)",
   "[가정] 측벽 박스 조명(좌우) 높이 없음 → 22.13m",
+  "걸이 측벽 박스 조명(좌우) 높이 22.13 → 15.3 (객석 천장 15.50m(spec house.ceiling_height)−0.2)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
  ],
@@ -222,13 +223,15 @@
    "name": "측벽 박스 조명(좌우)",
    "kind": "boom",
    "z": 3.7,
-   "y": 22.133,
+   "y": 15.3,
    "x0": -9.5,
    "x1": 9.5,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 22.133,
+   "clamp_by": "객석 천장 15.50m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "PROSCENIUM HEAD [판독]",

@@ -1,0 +1,501 @@
+{
+ "id": "gwanak_arthall",
+ "name": "관악아트홀 공연장 (Gwanak Art Hall)",
+ "glb": "venues/gwanak_arthall/gwanak_arthall.glb",
+ "region": "서울 관악구",
+ "kind": "proscenium",
+ "seats_spec": 692,
+ "seats_built": 692,
+ "fixtures_built": 0,
+ "info": "관악아트홀 공연장 (Gwanak Art Hall) — 조사(spec.json) 기반 자동 생성. 좌석 692석. ⚠️ 실측 아님. ⚠️ 열당 좌석 수·2층 폭 [가정], 객석 치수는 A2 도면 A3 출력본 축척(1/141) 판독. 마감색 사진 미확보",
+ "light_note": "조명: 보유 221대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 14.4,
+ "screen": [
+  0,
+  2.524,
+  -5.455
+ ],
+ "dims": {
+  "name": "관악아트홀 공연장 (Gwanak Art Hall)",
+  "stageW": 27.77,
+  "stageD": 10.91,
+  "stageH": 0.92,
+  "apronD": 3.44,
+  "proW": 14.04,
+  "proH": 7.87,
+  "houseW": 19.5,
+  "houseD": 23.1,
+  "ceilH": 15.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 221,
+ "fit_depth": null,
+ "grid_h": 20.67,
+ "hang_h": 18.21,
+ "assumed_keys": [],
+ "assumption_count": 5,
+ "sources": [
+  "refs/2024_stage_info.pdf(극장기술정보 2024.01)",
+  "refs/2024_stage_drawing.pdf(GAH-G/S-A2, A3 출력 ≈1/141)",
+  "refs/2024_stage_info2.pdf",
+  "refs/floor_plan.pdf",
+  "refs/stage_info.pdf(구판)",
+  "refs/stage_drawing.pdf(구판)"
+ ],
+ "build_log": [
+  "좌석 생성 692석 (spec seats_total=692)",
+  "라인셋 15개 (배튼 높이 [가정] 10.0m)",
+  "[가정] Apron Light 높이 없음 → 6.0m",
+  "[가정] #1 Border Light 높이 없음 → 10.0m",
+  "[가정] #1 Light Batten 높이 없음 → 10.0m",
+  "[가정] #2 Border Light 높이 없음 → 10.0m",
+  "[가정] #2 Light Batten 높이 없음 → 10.0m",
+  "[가정] #3 Light Batten 높이 없음 → 10.0m",
+  "[가정] Upper CYC Light 높이 없음 → 10.0m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 221"
+ ],
+ "rig": [
+  {
+   "name": "Apron Light",
+   "kind": "light",
+   "z": 1.034,
+   "y": 6.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#1 Border Light",
+   "kind": "light",
+   "z": -1.079,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#1 Light Batten",
+   "kind": "light",
+   "z": -1.53,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 Border Light",
+   "kind": "light",
+   "z": -3.653,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 Light Batten",
+   "kind": "light",
+   "z": -4.12,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#3 Light Batten",
+   "kind": "light",
+   "z": -7.367,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper CYC Light",
+   "kind": "light",
+   "z": -7.745,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#1 Ceiling Room",
+   "kind": "light",
+   "z": 8.0,
+   "y": 12.2,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 Ceiling Room",
+   "kind": "light",
+   "z": 15.3,
+   "y": 12.6,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Safety Curtain",
+   "kind": "fly",
+   "z": -0.088,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "House Curtain",
+   "kind": "fly",
+   "z": -0.38,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#1 Draw Curtain",
+   "kind": "fly",
+   "z": -0.648,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#1 Set Batten",
+   "kind": "fly",
+   "z": -1.8,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#2 Draw Curtain",
+   "kind": "fly",
+   "z": -2.83,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "Screen",
+   "kind": "fly",
+   "z": -3.133,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#2 Set Batten",
+   "kind": "fly",
+   "z": -4.518,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#3 Set Batten",
+   "kind": "fly",
+   "z": -4.837,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#3 Draw Curtain",
+   "kind": "fly",
+   "z": -5.786,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#4 Set Batten",
+   "kind": "fly",
+   "z": -6.13,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#5 Set Batten",
+   "kind": "fly",
+   "z": -6.432,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#6 Set Batten",
+   "kind": "fly",
+   "z": -8.081,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#4 Draw Curtain",
+   "kind": "fly",
+   "z": -8.283,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "#7 Set Batten",
+   "kind": "fly",
+   "z": -8.561,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "Cyclorama",
+   "kind": "fly",
+   "z": -8.789,
+   "y": 9.996,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  }
+ ],
+ "lights": [
+  {
+   "t": "PC ADB C201 2kW",
+   "c": 25,
+   "k": ""
+  },
+  {
+   "t": "Fresnel ADB F201 2kW",
+   "c": 50,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Source Four 19°",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 36°",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom",
+   "c": 2,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64 CP61",
+   "c": 45,
+   "k": "par"
+  },
+  {
+   "t": "PAR46",
+   "c": 36,
+   "k": "par"
+  },
+  {
+   "t": "CYC Light Horizont 1800W",
+   "c": 8,
+   "k": "cyc"
+  },
+  {
+   "t": "MAC 575 Krypton (Profile)",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Robe LEDBeam 150 (빔 무빙)",
+   "c": 8,
+   "k": "mvb"
+  },
+  {
+   "t": "MQM LED1000",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "MAC Aura (Wash)",
+   "c": 4,
+   "k": "mvw"
+  },
+  {
+   "t": "Follow Spot Ushio Supersol",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Hazer Antari HZ-400",
+   "c": 1,
+   "k": "haze"
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.91,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.047,
+   "src": "refs/2024_stage_info.pdf(극장기술정보 2024.01) p6 SR 벽 13066 − 7019",
+   "assumed": false
+  },
+  "R": {
+   "w": 7.685,
+   "src": "refs/2024_stage_info.pdf(극장기술정보 2024.01) p6 SL 벽 14704 − 7019",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "머리막 W15069×H2000 2 · W15000×H1500 2 · 끌막 W16510×H9500 1 · W20520×H9500 3 (p10), 다리막 없음"
+ }
+}

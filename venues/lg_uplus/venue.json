@@ -91,6 +91,23 @@
  ],
  "build_log": [
   "좌석 생성 365석 (spec seats_total=365)",
+  "라인셋 배튼1 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼2 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼3 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼4 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼5 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼6 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼7 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼8 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼9 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼10 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼11 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼12 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼13 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼14 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼15 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼16 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
+  "라인셋 배튼17 높이 9.41 → 8.51 (그리드 8.81m(spec stage.grid_height)−0.3)",
   "라인셋 17개 (배튼 높이 [가정] 9.41m)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
@@ -100,188 +117,222 @@
    "name": "배튼 1",
    "kind": "fly",
    "z": -0.44,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 2",
    "kind": "fly",
    "z": -0.9,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 3",
    "kind": "fly",
    "z": -1.36,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 4",
    "kind": "fly",
    "z": -1.82,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 5",
    "kind": "fly",
    "z": -2.28,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 6",
    "kind": "fly",
    "z": -2.74,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 7",
    "kind": "fly",
    "z": -3.2,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 8",
    "kind": "fly",
    "z": -3.66,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 9",
    "kind": "fly",
    "z": -4.12,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 10",
    "kind": "fly",
    "z": -4.58,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 11",
    "kind": "fly",
    "z": -5.04,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 12",
    "kind": "fly",
    "z": -5.5,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 13",
    "kind": "fly",
    "z": -5.96,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 14",
    "kind": "fly",
    "z": -6.42,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 15",
    "kind": "fly",
    "z": -6.88,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 16",
    "kind": "fly",
    "z": -7.34,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   },
   {
    "name": "배튼 17 (파이널 블랙 드롭)",
    "kind": "fly",
    "z": -7.8,
-   "y": 13.12,
+   "y": 8.51,
    "x0": -7.25,
    "x1": 7.25,
    "assumed": true,
    "count": null,
-   "load": 500
+   "load": 500,
+   "clamped": 9.41,
+   "clamp_by": "그리드 8.81m(spec stage.grid_height)−0.3"
   }
  ],
  "wings": {

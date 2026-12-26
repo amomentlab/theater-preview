@@ -19,7 +19,7 @@
  ],
  "dims": {
   "name": "경기아트센터 대극장 (Gyeonggi Arts Center Grand Theater)",
-  "stageW": 42.5,
+  "stageW": 36.0,
   "stageD": 18.53,
   "stageH": 0.93,
   "apronD": 2.35,
@@ -27,7 +27,11 @@
   "proH": 8.4,
   "houseW": 37.0,
   "houseD": 38.6,
-  "ceilH": 17.9
+  "ceilH": 17.9,
+  "stageX": [
+   -18.0,
+   24.5
+  ]
  },
  "textures": {
   "무대마루": {
@@ -122,6 +126,7 @@
   "공식 시설정보 https://www.ggac.or.kr/ggac/M0000189/content/view.do (좌석 1,544 = 983+537+24)"
  ],
  "build_log": [
+  "날개 따로 그림: 무대 폭 36.0 (spec) · 날개 바깥 x -18.0 ~ 24.5 (프로시니엄 17.9 + 날개 9.05/15.55)",
   "피트 23.0×4.5 아래 2.8m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
   "좌석 생성 1539석 (spec seats_total=1544)",
   "라인셋 57개 (배튼 높이 [가정] 10.53m)",

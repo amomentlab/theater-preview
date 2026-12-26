@@ -25,7 +25,7 @@
   "apronD": 2.06,
   "proW": 9.83,
   "proH": 5.94,
-  "houseW": 16.6,
+  "houseW": 17.6,
   "houseD": 17.3,
   "ceilH": 9.5
  },
@@ -108,7 +108,7 @@
  "grid_h": 13.12,
  "hang_h": 12.44,
  "assumed_keys": [],
- "assumption_count": 50,
+ "assumption_count": 51,
  "sources": [
   "sejong_gugak_techinfo_2610.pdf",
   "sejong_gugak_machinery_drawing.pdf",

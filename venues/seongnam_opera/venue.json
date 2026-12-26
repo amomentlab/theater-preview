@@ -25,7 +25,7 @@
   "apronD": 6.02,
   "proW": 16.0,
   "proH": 11.0,
-  "houseW": 32.0,
+  "houseW": 34.0,
   "houseD": 34.0,
   "ceilH": 22.0
  },
@@ -110,7 +110,7 @@
  "assumed_keys": [
   "hang"
  ],
- "assumption_count": 19,
+ "assumption_count": 20,
  "sources": [
   "opera_full_plan_2014.pdf (전체 평면 2017.09 개정, 1/100 표기 — 하단 «14980» 615pt 로 0.0244m/pt)",
   "opera_full_section_2014.pdf (전체 단면, «42545» 412px@18dpi 로 0.1033m/px)",

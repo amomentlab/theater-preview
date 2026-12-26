@@ -14,19 +14,20 @@
  "screen": [
   0,
   2.2,
-  -2.505
+  -2.5
  ],
  "dims": {
   "name": "마포아트센터 플레이맥 (Mapo Arts Center PlayMac)",
   "stageW": 10.0,
-  "stageD": 5.01,
+  "stageD": 5.0,
   "stageH": 0.6,
   "apronD": 0.0,
   "proW": 10.0,
   "proH": 6.14,
   "houseW": 10.0,
   "houseD": 14.18,
-  "ceilH": 6.14
+  "ceilH": 6.14,
+  "roomD": 5.01
  },
  "textures": {
   "무대마루": {

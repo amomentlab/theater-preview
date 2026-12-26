@@ -19,7 +19,7 @@
  ],
  "dims": {
   "name": "구리아트홀 코스모스대극장 (Guri Art Hall Cosmos Grand Theater)",
-  "stageW": 23.04,
+  "stageW": 23.0,
   "stageD": 15.0,
   "stageH": 1.0,
   "apronD": 3.5,
@@ -127,6 +127,7 @@
   "[가정] SUSPENSION LIGHT B 4 높이 없음 → 10.2m",
   "[가정] CYCLORAMA LIGHT B 높이 없음 → 10.2m",
   "[가정] BACKSTAGE LIGHT B (×2) 높이 없음 → 10.2m",
+  "걸이 CATWALK 높이 13.0 → 12.8 (객석 천장 13.00m(spec house.ceiling_height)−0.2)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
  ],
@@ -243,13 +244,15 @@
    "name": "CATWALK",
    "kind": "light",
    "z": 12.0,
-   "y": 13.0,
+   "y": 12.8,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 13.0,
+   "clamp_by": "객석 천장 13.00m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "SAFETY CURTAIN",

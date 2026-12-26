@@ -1,0 +1,795 @@
+{
+ "id": "coex_artium",
+ "name": "코엑스아티움 우리은행홀",
+ "glb": "venues/coex_artium/coex_artium.glb",
+ "region": "서울 강남구",
+ "kind": "proscenium",
+ "seats_spec": 1004,
+ "seats_built": 994,
+ "fixtures_built": 0,
+ "info": "코엑스아티움 우리은행홀 — 조사(spec.json) 기반 자동 생성. 좌석 994석. ⚠️ 실측 아님. ⚠️ 열별 좌석 배분·객석 폭은 가정(배치도 축척 없음). 무대 높이 650 판독 불확실",
+ "light_note": "조명: 보유 255대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · stage_description_data.pdf(무대기술자료 Ver.2026.06.17) 7쪽 Light Equipment 보유 수량. 걸이별 배분 없음 → 조명기 0대",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.9,
+ "screen": [
+  0,
+  2.25,
+  -5.5
+ ],
+ "dims": {
+  "name": "코엑스아티움 우리은행홀",
+  "stageW": 27.6,
+  "stageD": 11.0,
+  "stageH": 0.65,
+  "apronD": 0.0,
+  "proW": 14.0,
+  "proH": 7.5,
+  "houseW": 25.0,
+  "houseD": 26.8,
+  "ceilH": 13.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 255,
+ "fit_depth": null,
+ "grid_h": 16.3,
+ "hang_h": 16.95,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 10,
+ "sources": [
+  "stage_description_data.pdf(무대기술자료 Ver.2026.06.17)",
+  "무대도면_261002.pdf(단면·2층 평면·무대 바닥·좌석배치도)",
+  "조명도면_260211.pdf",
+  "음향도면_260211.pdf",
+  "3층분장실도면_260211.pdf",
+  "DWG 2종(못 엶)"
+ ],
+ "build_log": [
+  "피트 8.42×2.49 아래 2.495m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 994석 (spec seats_total=1004)",
+  "라인셋 46개 (배튼 높이 [가정] 9.35m)",
+  "걸이 Ceiling 2 높이 14.0 → 13.3 (객석 천장 13.50m(spec house.ceiling_height)−0.2)",
+  "[가정] Apron SR/SL Ladder 높이 없음 → 14.51m",
+  "걸이 Apron SR/SL Ladder 높이 14.51 → 13.3 (객석 천장 13.50m(spec house.ceiling_height)−0.2)",
+  "[가정] Right/Left Gallery 높이 없음 → 14.51m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 255"
+ ],
+ "rig": [
+  {
+   "name": "Ceiling 1",
+   "kind": "light",
+   "z": 13.3,
+   "y": 12.6,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Ceiling 2",
+   "kind": "light",
+   "z": 22.4,
+   "y": 13.3,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 14.0,
+   "clamp_by": "객석 천장 13.50m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "Balcony 1",
+   "kind": "light",
+   "z": 19.0,
+   "y": 7.4,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Front Side SR/SL Box",
+   "kind": "light",
+   "z": 4.6,
+   "y": 5.0,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Apron SR/SL Ladder",
+   "kind": "boom",
+   "z": 1.2,
+   "y": 13.3,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 14.505,
+   "clamp_by": "객석 천장 13.50m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "Right/Left Gallery",
+   "kind": "boom",
+   "z": -5.0,
+   "y": 14.505,
+   "x0": -13.0,
+   "x1": 13.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SET BATTEN 1",
+   "kind": "fly",
+   "z": -0.65,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 300
+  },
+  {
+   "name": "SET BATTEN 2",
+   "kind": "fly",
+   "z": -0.867,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 3",
+   "kind": "fly",
+   "z": -1.083,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 4",
+   "kind": "fly",
+   "z": -1.3,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 5",
+   "kind": "fly",
+   "z": -1.517,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 6",
+   "kind": "fly",
+   "z": -1.733,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 7",
+   "kind": "fly",
+   "z": -1.95,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 8",
+   "kind": "fly",
+   "z": -2.167,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 9",
+   "kind": "fly",
+   "z": -2.384,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 10",
+   "kind": "fly",
+   "z": -2.6,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 11",
+   "kind": "fly",
+   "z": -2.817,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 12",
+   "kind": "fly",
+   "z": -3.034,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 13",
+   "kind": "fly",
+   "z": -3.25,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 14",
+   "kind": "fly",
+   "z": -3.467,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 15",
+   "kind": "fly",
+   "z": -3.684,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 16",
+   "kind": "fly",
+   "z": -3.901,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 17",
+   "kind": "fly",
+   "z": -4.117,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 18",
+   "kind": "fly",
+   "z": -4.334,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 19",
+   "kind": "fly",
+   "z": -4.551,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 20",
+   "kind": "fly",
+   "z": -4.767,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 22",
+   "kind": "fly",
+   "z": -5.201,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 23",
+   "kind": "fly",
+   "z": -5.417,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 24",
+   "kind": "fly",
+   "z": -5.634,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 25",
+   "kind": "fly",
+   "z": -5.851,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 26",
+   "kind": "fly",
+   "z": -6.068,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 27",
+   "kind": "fly",
+   "z": -6.284,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 28",
+   "kind": "fly",
+   "z": -6.501,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 29",
+   "kind": "fly",
+   "z": -6.718,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 30",
+   "kind": "fly",
+   "z": -6.934,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 31",
+   "kind": "fly",
+   "z": -7.151,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 32",
+   "kind": "fly",
+   "z": -7.368,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 33",
+   "kind": "fly",
+   "z": -7.584,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 34",
+   "kind": "fly",
+   "z": -7.801,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 35",
+   "kind": "fly",
+   "z": -8.018,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 36",
+   "kind": "fly",
+   "z": -8.235,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 37",
+   "kind": "fly",
+   "z": -8.451,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 38",
+   "kind": "fly",
+   "z": -8.668,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 39",
+   "kind": "fly",
+   "z": -8.885,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 40",
+   "kind": "fly",
+   "z": -9.101,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 41",
+   "kind": "fly",
+   "z": -9.318,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 42",
+   "kind": "fly",
+   "z": -9.535,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 43",
+   "kind": "fly",
+   "z": -9.751,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 44",
+   "kind": "fly",
+   "z": -9.968,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 45",
+   "kind": "fly",
+   "z": -10.185,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SET BATTEN 46",
+   "kind": "fly",
+   "z": -10.402,
+   "y": 9.35,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -11.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.8,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 6.8,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": {
+   "w": 3.0,
+   "h": 10.0,
+   "pairs": 2,
+   "src": "stage_description_data.pdf(무대기술자료 Ver.2026.06.17) 다리막 3,000W×10,000H 5장",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "머리막 18,000×3,000 5 · 다리막 3,000×10,000 5 · 배경막 18,000×9,000 1 · 샤막 18,000×8,500 1"
+ },
+ "lights": [
+  {
+   "t": "Fresnel ADB F101 1.2kW",
+   "c": 46,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel ADB F201 2kW",
+   "c": 4,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB DS105 Zoom Profile 15-31°",
+   "c": 18,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 19°",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 26°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36°",
+   "c": 32,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 50°",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 15-30°",
+   "c": 54,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 25-50°",
+   "c": 18,
+   "k": "ers"
+  },
+  {
+   "t": "PAR 64 (Kupo)",
+   "c": 36,
+   "k": "par"
+  },
+  {
+   "t": "Cyclorama Lights HL 500w",
+   "c": 24,
+   "k": "cyc"
+  },
+  {
+   "t": "Follow Spot XPS-2008SR1 2kW",
+   "c": 3,
+   "k": "follow"
+  }
+ ]
+}

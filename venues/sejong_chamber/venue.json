@@ -1,0 +1,162 @@
+{
+ "id": "sejong_chamber",
+ "name": "세종체임버홀 (Sejong Chamber Hall)",
+ "glb": "venues/sejong_chamber/sejong_chamber.glb",
+ "region": "서울 종로구",
+ "kind": "proscenium",
+ "seats_spec": 443,
+ "seats_built": 443,
+ "fixtures_built": 0,
+ "info": "세종체임버홀 (Sejong Chamber Hall) — 조사(spec.json) 기반 자동 생성. 좌석 443석. ⚠️ 실측 아님. ⚠️ 단면도 비공개 — 천장·무대 높이 위 공간·객석 경사·2층 위치 [가정]. 마감색 사진 미확보",
+ "light_note": "조명: 보유 36대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.93,
+ "screen": [
+  0,
+  2.1340000000000003,
+  -3.3
+ ],
+ "dims": {
+  "name": "세종체임버홀 (Sejong Chamber Hall)",
+  "stageW": 12.83,
+  "stageD": 6.6,
+  "stageH": 0.53,
+  "apronD": 0.0,
+  "proW": 12.83,
+  "proH": 9.0,
+  "houseW": 14.6,
+  "houseD": 18.3,
+  "ceilH": 11.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#79634e",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#79634e",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ba8f61",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#6a5a48",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 36,
+ "fit_depth": null,
+ "grid_h": 9.0,
+ "hang_h": 9.53,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 11,
+ "sources": [
+  "refs/hall_plan.pdf(체임버홀 극장평면)",
+  "refs/stage_plan.pdf(무대평면)",
+  "refs/stage_info.pdf(무대종합정보)",
+  "https://www.sejongpac.or.kr/portal/main/contents.do?menuNo=200419"
+ ],
+ "build_log": [
+  "좌석 생성 443석 (spec seats_total=443)",
+  "라인셋 0개 (배튼 높이 [가정] 10.73m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 36"
+ ],
+ "rig": [],
+ "lights": [
+  {
+   "t": "ETC Source Four Zoom 25~50°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 19°",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 26°",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36°",
+   "c": 8,
+   "k": "ers"
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.6,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ }
+}

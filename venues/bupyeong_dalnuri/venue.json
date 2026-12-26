@@ -19,7 +19,7 @@
  ],
  "dims": {
   "name": "부평아트센터 달누리극장 (Bupyeong Art Center Dalnuri Theater)",
-  "stageW": 16.13,
+  "stageW": 16.0,
   "stageD": 9.57,
   "stageH": 1.0,
   "apronD": 0.55,
@@ -27,7 +27,11 @@
   "proH": 5.5,
   "houseW": 16.2,
   "houseD": 15.9,
-  "ceilH": 8.5
+  "ceilH": 8.5,
+  "stageX": [
+   -8.0,
+   8.15
+  ]
  },
  "textures": {
   "무대마루": {
@@ -116,7 +120,7 @@
  "assumed_keys": [
   "hang"
  ],
- "assumption_count": 12,
+ "assumption_count": 14,
  "sources": [
   "달누리극장 평면도.pdf (객석층·상부 평면, 2010)",
   "달누리극장 단면도.pdf (단면 + STAGE MACHINERY SPECIFICATION)",
@@ -130,7 +134,26 @@
   "dwg 3종(평면도·단면도·무대기계평면도) — 맥에서 열 도구 없음, 안 읽음"
  ],
  "build_log": [
+  "날개 따로 그림: 무대 폭 16.0 (spec) · 날개 바깥 x -8.0 ~ 8.15 (프로시니엄 12.2 + 날개 1.88/2.05)",
   "좌석 생성 323석 (spec seats_total=323)",
+  "라인셋 ⑮FLYSETBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑭DRAWCURTAIN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑭FLYSETBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑬FLYSETBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑫UPPERHORIZONTLIGHTBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑪SUSPENSIONLIGHTBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ①SIDECURTAIN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑩FLYSETBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑨FLYSETBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑧SUSPENSIONLIGHTBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑥DRAWCURTAIN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑥FLYSETBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑤SUSPENSIONLIGHTBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ⑦ROLLSCREEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ①SIDECURTAIN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ④FLYSETBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ③SUSPENSIONLIGHTBATTEN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 ②DRAWCURTAIN 높이 7.7 → 7.6 (그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3)",
   "라인셋 20개 (배튼 높이 [가정] 7.7m)",
   "조명기 108대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 221"
@@ -224,144 +247,170 @@
    "name": "⑮ FLY SET BATTEN (7) + HORIZONT CURTAIN",
    "kind": "fly",
    "z": -9.08,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -6.5,
    "x1": 6.5,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "⑭ DRAW CURTAIN (2)",
    "kind": "fly",
    "z": -8.85,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -7.8,
    "x1": 7.8,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "⑭ FLY SET BATTEN (6)",
    "kind": "fly",
    "z": -8.68,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -6.5,
    "x1": 6.5,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "⑬ FLY SET BATTEN (5)",
    "kind": "fly",
    "z": -8.28,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -6.5,
    "x1": 6.5,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "① SIDE CURTAIN (뒤)",
    "kind": "fly",
    "z": -6.77,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -7.1,
    "x1": 7.1,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "⑩ FLY SET BATTEN (4)",
    "kind": "fly",
    "z": -6.33,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -6.5,
    "x1": 6.5,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "⑨ FLY SET BATTEN (3)",
    "kind": "fly",
    "z": -5.88,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -6.5,
    "x1": 6.5,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "⑥ DRAW CURTAIN (1)",
    "kind": "fly",
    "z": -4.5,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -7.8,
    "x1": 7.8,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "⑥ FLY SET BATTEN (2)",
    "kind": "fly",
    "z": -4.27,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -6.5,
    "x1": 6.5,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "⑦ ROLL SCREEN",
    "kind": "fly",
    "z": -2.57,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -3.0,
    "x1": 3.0,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "① SIDE CURTAIN (앞)",
    "kind": "fly",
    "z": -2.3,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -7.1,
    "x1": 7.1,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "④ FLY SET BATTEN (1)",
    "kind": "fly",
    "z": -1.97,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -6.5,
    "x1": 6.5,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   },
   {
    "name": "② DRAW CURTAIN (하우스)",
    "kind": "fly",
    "z": -0.44,
-   "y": 7.7,
+   "y": 7.6,
    "x0": -7.8,
    "x1": 7.8,
    "assumed": true,
    "count": null,
-   "load": 300
+   "load": 300,
+   "clamped": 7.7,
+   "clamp_by": "그리드 무대+6.90=7.90m(spec stage.grid_height)−0.3"
   }
  ],
  "wings": {

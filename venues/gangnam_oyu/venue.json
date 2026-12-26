@@ -1,0 +1,323 @@
+{
+ "id": "gangnam_oyu",
+ "name": "강남 오유아트홀 (OU Art Hall)",
+ "glb": "venues/gangnam_oyu/gangnam_oyu.glb",
+ "region": "서울 강남구",
+ "kind": "proscenium",
+ "seats_spec": 138,
+ "seats_built": 138,
+ "fixtures_built": 0,
+ "info": "강남 오유아트홀 (OU Art Hall) — 조사(spec.json) 기반 자동 생성. 좌석 138석. ⚠️ 실측 아님. ⚠️ 3열 이후 열당 좌석 수 [가정](단면 단 수와 합만 맞춤). 마감색 사진 미확보",
+ "light_note": "조명: 보유 103대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 5.16,
+ "screen": [
+  0,
+  1.6,
+  -2.187
+ ],
+ "dims": {
+  "name": "강남 오유아트홀 (OU Art Hall)",
+  "stageW": 9.7,
+  "stageD": 4.37,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 7.04,
+  "proH": 5.75,
+  "houseW": 8.9,
+  "houseD": 12.8,
+  "ceilH": 6.7
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ba8f61",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 103,
+ "fit_depth": null,
+ "grid_h": 5.75,
+ "hang_h": 5.52,
+ "assumed_keys": [],
+ "assumption_count": 4,
+ "sources": [
+  "refs/techinfo.pdf(극장기술정보 2024.01)",
+  "refs/plan.pdf(OA-G-A3 1/100)",
+  "refs/section.pdf(OA-S-A3 1/100)",
+  "refs/oyu_v106.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 138석 (spec seats_total=138)",
+  "라인셋 #1SetBatten 높이 6.96 → 5.455 (그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3)",
+  "라인셋 DrawCurtain 높이 6.96 → 5.455 (그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3)",
+  "라인셋 #2SetBatten 높이 6.96 → 5.455 (그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3)",
+  "라인셋 RollScreen 높이 6.96 → 5.455 (그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3)",
+  "라인셋 FlagBatten 높이 6.96 → 5.455 (그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3)",
+  "라인셋 CoverCurtain 높이 6.96 → 5.455 (그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3)",
+  "라인셋 6개 (배튼 높이 [가정] 6.96m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 103"
+ ],
+ "rig": [
+  {
+   "name": "#1 Light Batten",
+   "kind": "light",
+   "z": -0.485,
+   "y": 5.523,
+   "x0": -3.5,
+   "x1": 3.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 Light Batten",
+   "kind": "light",
+   "z": -2.135,
+   "y": 5.523,
+   "x0": -3.5,
+   "x1": 3.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper CYC Light",
+   "kind": "light",
+   "z": -2.98,
+   "y": 5.523,
+   "x0": -3.5,
+   "x1": 3.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#1 Ceiling Light",
+   "kind": "light",
+   "z": 2.2,
+   "y": 5.5,
+   "x0": -3.5,
+   "x1": 3.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 Ceiling Light",
+   "kind": "light",
+   "z": 4.475,
+   "y": 5.5,
+   "x0": -3.5,
+   "x1": 3.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#1 Set Batten",
+   "kind": "fly",
+   "z": -0.099,
+   "y": 5.455,
+   "x0": -3.51,
+   "x1": 3.51,
+   "assumed": true,
+   "count": null,
+   "load": 80,
+   "clamped": 6.955,
+   "clamp_by": "그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "Draw Curtain",
+   "kind": "fly",
+   "z": -1.027,
+   "y": 5.455,
+   "x0": -4.322,
+   "x1": 4.322,
+   "assumed": true,
+   "count": null,
+   "load": 80,
+   "clamped": 6.955,
+   "clamp_by": "그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "#2 Set Batten",
+   "kind": "fly",
+   "z": -1.295,
+   "y": 5.455,
+   "x0": -3.51,
+   "x1": 3.51,
+   "assumed": true,
+   "count": null,
+   "load": 80,
+   "clamped": 6.955,
+   "clamp_by": "그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "Roll Screen",
+   "kind": "fly",
+   "z": -1.795,
+   "y": 5.455,
+   "x0": -3.0805,
+   "x1": 3.0805,
+   "assumed": true,
+   "count": null,
+   "load": 80,
+   "clamped": 6.955,
+   "clamp_by": "그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "Flag Batten",
+   "kind": "fly",
+   "z": -2.544,
+   "y": 5.455,
+   "x0": -3.518,
+   "x1": 3.518,
+   "assumed": true,
+   "count": null,
+   "load": 80,
+   "clamped": 6.955,
+   "clamp_by": "그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "Cover Curtain",
+   "kind": "fly",
+   "z": -3.285,
+   "y": 5.455,
+   "x0": -4.1935,
+   "x1": 4.1935,
+   "assumed": true,
+   "count": null,
+   "load": 80,
+   "clamped": 6.955,
+   "clamp_by": "그리드 무대+5.75=5.75m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -4.374,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 1.522,
+   "src": "refs/techinfo.pdf(극장기술정보 2024.01) p6 무대 우측(SR=객석에서 왼쪽) 벽 5040 − 프로시니엄 반폭 3518",
+   "assumed": false
+  },
+  "R": {
+   "w": 1.143,
+   "src": "refs/techinfo.pdf(극장기술정보 2024.01) p6 무대 좌측(SL) 벽 4661 − 3518",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "덧마루 없음 (p10)",
+  "stock_legs": "머리막 W6892×H1262 1(고정) · 끌막 W8644×H5173 1 · 가림막 W8387×H4633 1 (p10)"
+ },
+ "lights": [
+  {
+   "t": "Fresnel Spotlight 650W",
+   "c": 27,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS ETC Source Four 26°",
+   "c": 28,
+   "k": "ers"
+  },
+  {
+   "t": "LED PAR ETC Source 4WRD II",
+   "c": 14,
+   "k": "par"
+  },
+  {
+   "t": "PAR64 CP62",
+   "c": 8,
+   "k": "par"
+  },
+  {
+   "t": "CYC. Light Horizont 500W",
+   "c": 20,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Light JB-Lighting Varyscan P6 (무빙)",
+   "c": 6,
+   "k": ""
+  }
+ ]
+}

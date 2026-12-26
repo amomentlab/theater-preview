@@ -95,7 +95,19 @@
   "평택아트센터 공연장 좌석배치도(대관 홈페이지 게시용).xlsx «소공연장(307석)» 시트"
  ],
  "build_log": [
+  "좁은 열 의자: chair 폭 ×0.94 (간격 0.462m → 좌판 0.442m)",
   "좌석 생성 301석 (spec seats_total=305)",
+  "라인셋 NO.9SETBATTEN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
+  "라인셋 NO.8SETBATTEN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
+  "라인셋 NO.7SETBATTEN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
+  "라인셋 NO.6SETBATTEN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
+  "라인셋 NO.5SETBATTEN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
+  "라인셋 NO.4SETBATTEN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
+  "라인셋 NO.3SETBATTEN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
+  "라인셋 NO.2SETBATTEN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
+  "라인셋 NO.1SETBATTEN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
+  "라인셋 NO.1APRONBATTEN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
+  "라인셋 SIDECURTAIN 높이 10.2 → 9.7 (그리드 10.00m(spec stage.grid_height)−0.3)",
   "라인셋 16개 (배튼 높이 [가정] 10.2m)",
   "조명기 20대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 75"
@@ -129,122 +141,144 @@
    "name": "NO.9 SET BATTEN (전동 스크린/CYC·흑막)",
    "kind": "fly",
    "z": -6.514,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
-   "load": 700
+   "load": 700,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   },
   {
    "name": "NO.8 SET BATTEN",
    "kind": "fly",
    "z": -5.614,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
-   "load": 700
+   "load": 700,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   },
   {
    "name": "NO.7 SET BATTEN",
    "kind": "fly",
    "z": -4.914,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
-   "load": 700
+   "load": 700,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   },
   {
    "name": "NO.6 SET BATTEN",
    "kind": "fly",
    "z": -4.564,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
-   "load": 700
+   "load": 700,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   },
   {
    "name": "NO.5 SET BATTEN",
    "kind": "fly",
    "z": -3.964,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
-   "load": 700
+   "load": 700,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   },
   {
    "name": "NO.4 SET BATTEN",
    "kind": "fly",
    "z": -3.364,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
-   "load": 700
+   "load": 700,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   },
   {
    "name": "NO.3 SET BATTEN",
    "kind": "fly",
    "z": -2.764,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
-   "load": 700
+   "load": 700,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   },
   {
    "name": "NO.2 SET BATTEN",
    "kind": "fly",
    "z": -2.164,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
-   "load": 700
+   "load": 700,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   },
   {
    "name": "NO.1 SET BATTEN",
    "kind": "fly",
    "z": -0.189,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
-   "load": 700
+   "load": 700,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   },
   {
    "name": "NO.1 APRON BATTEN",
    "kind": "fly",
    "z": 0.311,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -6.2,
    "x1": 6.2,
    "assumed": true,
    "count": null,
-   "load": 600
+   "load": 600,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   },
   {
    "name": "SIDE CURTAIN (L,R)",
    "kind": "fly",
    "z": 0.0,
-   "y": 10.2,
+   "y": 9.7,
    "x0": -7.0,
    "x1": 7.0,
    "assumed": true,
    "count": null,
-   "load": 700
+   "load": 700,
+   "clamped": 10.2,
+   "clamp_by": "그리드 10.00m(spec stage.grid_height)−0.3"
   }
  ],
  "wings": {

@@ -116,6 +116,8 @@
  "build_log": [
   "좌석 생성 214석 (spec seats_total=217)",
   "라인셋 20개 (배튼 높이 [가정] 7.74m)",
+  "걸이 ㉑ NO.1 CEILING LIGHT BATTEN 높이 10.4 → 8.8 (객석 천장 9.00m(spec house.ceiling_height)−0.2)",
+  "걸이 ㉓ NO.2 CEILING LIGHT BATTEN 높이 11.3 → 8.8 (객석 천장 9.00m(spec house.ceiling_height)−0.2)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 100"
  ],
@@ -184,25 +186,29 @@
    "name": "㉑ NO.1 CEILING LIGHT BATTEN",
    "kind": "light",
    "z": 5.5,
-   "y": 10.4,
+   "y": 8.8,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": false,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 10.4,
+   "clamp_by": "객석 천장 9.00m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "㉓ NO.2 CEILING LIGHT BATTEN",
    "kind": "light",
    "z": 13.0,
-   "y": 11.3,
+   "y": 8.8,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": false,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 11.3,
+   "clamp_by": "객석 천장 9.00m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "② PLACARD BATTEN",

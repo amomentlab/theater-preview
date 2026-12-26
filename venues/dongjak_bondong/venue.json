@@ -1,0 +1,115 @@
+{
+ "id": "dongjak_bondong",
+ "name": "동작 본동어울마당 아트홀 (Bondong Eoulmadang Art Hall)",
+ "glb": "venues/dongjak_bondong/dongjak_bondong.glb",
+ "region": "서울 동작구",
+ "kind": "blackbox",
+ "seats_spec": 66,
+ "seats_built": 66,
+ "fixtures_built": 0,
+ "info": "동작 본동어울마당 아트홀 (Bondong Eoulmadang Art Hall) — 조사(spec.json) 기반 자동 생성. 좌석 66석. ⚠️ 실측 아님. ⚠️ 공식 객석 수 없음(도면 의자 수), 천장고 판독 불확실, 단면 없음, 조명·그리드 [가정]",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 2.4,
+ "screen": [
+  0,
+  1.6,
+  -1.25
+ ],
+ "dims": {
+  "name": "동작 본동어울마당 아트홀 (Bondong Eoulmadang Art Hall)",
+  "stageW": 10.27,
+  "stageD": 2.5,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 10.27,
+  "proH": 3.2,
+  "houseW": 10.27,
+  "houseD": 8.25,
+  "ceilH": 3.2
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2c",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1c1c1e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1a1a1c",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 3.0,
+ "hang_h": 3.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 10,
+ "sources": [
+  "refs/drawing.png(지하1층 평면도 I-101 1/100, 2025.04, 1191×842px)",
+  "https://www.idfac.or.kr/sub_new/menu02_07_01.php"
+ ],
+ "build_log": [
+  "좌석 생성 66석 (spec seats_total=66)",
+  "라인셋 0개 (배튼 높이 [가정] 8.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [],
+ "lights": [],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -2.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ }
+}

@@ -1,0 +1,494 @@
+{
+ "id": "mapo_mac",
+ "name": "마포아트센터 아트홀맥 (Mapo Art Center Art Hall Mac)",
+ "glb": "venues/mapo_mac/mapo_mac.glb",
+ "region": "서울 마포구",
+ "kind": "proscenium",
+ "seats_spec": 1004,
+ "seats_built": 1004,
+ "fixtures_built": 0,
+ "info": "마포아트센터 아트홀맥 (Mapo Art Center Art Hall Mac) — 조사(spec.json) 기반 자동 생성. 좌석 1004석. ⚠️ 실측 아님. ⚠️ 객석 도면이 없어 객석 폭·깊이·층별 좌석이 [가정] (가정 많음)",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.4,
+ "screen": [
+  0,
+  2.5,
+  -5.205
+ ],
+ "dims": {
+  "name": "마포아트센터 아트홀맥 (Mapo Art Center Art Hall Mac)",
+  "stageW": 31.0,
+  "stageD": 10.41,
+  "stageH": 0.9,
+  "apronD": 0.0,
+  "proW": 15.25,
+  "proH": 8.1,
+  "houseW": 26.0,
+  "houseD": 30.0,
+  "ceilH": 14.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#684b48",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#684b48",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#794e36",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": 10.41,
+ "grid_h": 18.3,
+ "hang_h": 19.2,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 13,
+ "sources": [
+  "평면도.pdf",
+  "측면도.pdf",
+  "종합도면.pdf",
+  "https://www.mfac.or.kr/rental/rental_info.jsp"
+ ],
+ "build_log": [
+  "피트 12.94×3.71 아래 2.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 1004석 (spec seats_total=1004)",
+  "라인셋 30개 (배튼 높이 [가정] 10.2m)",
+  "[가정] APRON LIGHT 높이 없음 → 6.0m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "APRON LIGHT",
+   "kind": "light",
+   "z": 1.3,
+   "y": 6.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SET 1",
+   "kind": "fly",
+   "z": -1.46,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 2",
+   "kind": "fly",
+   "z": -1.773,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 3",
+   "kind": "fly",
+   "z": -2.086,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 4",
+   "kind": "fly",
+   "z": -2.398,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 5",
+   "kind": "fly",
+   "z": -2.711,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 6",
+   "kind": "fly",
+   "z": -3.024,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 7",
+   "kind": "fly",
+   "z": -3.337,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 8",
+   "kind": "fly",
+   "z": -3.649,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 9",
+   "kind": "fly",
+   "z": -3.962,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 10",
+   "kind": "fly",
+   "z": -4.275,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 11",
+   "kind": "fly",
+   "z": -4.588,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 12",
+   "kind": "fly",
+   "z": -4.9,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 13",
+   "kind": "fly",
+   "z": -5.213,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 14",
+   "kind": "fly",
+   "z": -5.526,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 15",
+   "kind": "fly",
+   "z": -5.839,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 16",
+   "kind": "fly",
+   "z": -6.151,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 17",
+   "kind": "fly",
+   "z": -6.464,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 18",
+   "kind": "fly",
+   "z": -6.777,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 19",
+   "kind": "fly",
+   "z": -7.09,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 20",
+   "kind": "fly",
+   "z": -7.402,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 21",
+   "kind": "fly",
+   "z": -7.715,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 22",
+   "kind": "fly",
+   "z": -8.028,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 23",
+   "kind": "fly",
+   "z": -8.341,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 24",
+   "kind": "fly",
+   "z": -8.653,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 25",
+   "kind": "fly",
+   "z": -8.966,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 26",
+   "kind": "fly",
+   "z": -9.279,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 27",
+   "kind": "fly",
+   "z": -9.592,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 28",
+   "kind": "fly",
+   "z": -9.904,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 29",
+   "kind": "fly",
+   "z": -10.217,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET 30",
+   "kind": "fly",
+   "z": -10.53,
+   "y": 10.2,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.41,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 7.875,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 7.875,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

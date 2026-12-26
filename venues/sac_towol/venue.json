@@ -473,6 +473,78 @@
    "tint": "#a8743c",
    "seat": false
   },
+  "추가_단_2층하수1_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층하수2_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층하수3_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층하수4_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층하수5_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층하수6_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층상수1_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층상수2_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층상수3_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층상수4_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층상수5_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층상수6_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
   "추가_단_2층통로5하수": {
    "set": "wood_floor_light",
    "tile": 1.5,
@@ -677,6 +749,66 @@
    "tint": "#a8743c",
    "seat": false
   },
+  "추가_단_3층하수1_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층하수2_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층하수3_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층하수4_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층하수5_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층상수1_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층상수2_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층상수3_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층상수4_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층상수5_바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
   "추가_단_3층통로3하수": {
    "set": "wood_floor_light",
    "tile": 1.5,
@@ -863,7 +995,7 @@
  "grid_h": 24.6,
  "hang_h": 21.5,
  "assumed_keys": [],
- "assumption_count": 34,
+ "assumption_count": 56,
  "sources": [
   "예술의전당 공식 CJ 토월극장 페이지(sac.or.kr cjTowolTheater, official_page.html, 2026-12-16 열람)",
   "817355_Towol_Stage_Plan_2026-2.pdf",
@@ -875,6 +1007,7 @@
  ],
  "build_log": [
   "피트 13.5×3.9 아래 2.5m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좁은 열 의자: chair 폭 ×0.96 (간격 0.471m → 좌판 0.451m)",
   "좌석 생성 1004석 (spec seats_total=1004)",
   "라인셋 57개 (배튼 높이 [가정] 10.1m)",
   "조명기 130대 배치",

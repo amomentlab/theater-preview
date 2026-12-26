@@ -132,6 +132,7 @@
   #home{position:fixed;inset:0;z-index:20;display:none;align-items:flex-end;background:linear-gradient(90deg,#0c0d10f5 0,#0c0d10d9 34%,#0c0d1000 64%)}
   #home>div{width:min(620px,100%);padding:0 24px 7vh clamp(24px,6vw,96px);max-height:100%;overflow:auto}
   #home h1{font-size:clamp(38px,5.2vw,68px);line-height:1.12;letter-spacing:-.04em;font-weight:800;margin:0 0 18px;text-wrap:balance}
+  #home .hmTag{font-size:17px;color:#ffe066;margin:0 0 12px;letter-spacing:-.01em} #home .hmTag b,#home .hmTag span{white-space:nowrap} #home .hmTag span{color:#b9b4a8;font-weight:400}   /* 연출가 12-24: 시작 화면에 «서울·경기·인천»과 극장 수를 밝힌다 */
   #home .lead{font-size:17px;line-height:1.6;color:#d6d1c4;margin:0 0 26px;max-width:27em;text-wrap:pretty}
   #home dl{margin:0 0 28px;display:grid;gap:12px;border-left:3px solid var(--acc);padding-left:16px} #home dt{font-weight:700;font-size:16px} #home dd{margin:1px 0 0;color:#b4afa3;font-size:14px;text-wrap:pretty}
   #home .act{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px} #home .act .b{font-size:16px;padding:13px 20px;border-radius:9px} #home .act .p{background:var(--acc);color:#111;border-color:var(--acc);font-weight:800}
@@ -158,7 +159,7 @@
   #vo{display:none;position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:19;background:var(--text);color:#111;border-radius:10px;padding:10px 14px;gap:14px;align-items:center;max-width:calc(100vw - 24px)} #vo .b{background:#111;color:#fff}
   #home button:focus-visible,#wiz :focus-visible,#chk :focus-visible,#shr :focus-visible,header :focus-visible{outline:2px solid #fff;outline-offset:2px}
   @media print{ body:has(#rid[style*="block"])>#rid{display:block!important;position:static;overflow:visible;background:#fff} body:has(#rid[style*="block"])>#sheet{display:none!important} #rid .bar{display:none} #ridB{margin:0;padding:0;max-width:none} .bl{border:0} .bl.mt{background:none;border-bottom:1px solid #999} .bl.mt:empty::before{content:' '} }
-  @media (max-width:800px){ #home{background:linear-gradient(0deg,#0c0d10f7 0,#0c0d10d9 62%,#0c0d1000 100%)} #home>div{padding:0 20px 28px} #home h1{margin-bottom:12px} #home .lead{font-size:15px;margin-bottom:18px} #home dl{margin-bottom:20px;gap:8px} #wiz .body{grid-template-columns:1fr;overflow:auto;display:block} #wzForm{border-right:0;border-bottom:1px solid var(--line);overflow:visible} #wzList{overflow:visible;padding:4px 16px 16px;grid-template-columns:1fr} #wzR .hd{padding:14px 16px 8px} #wiz .top span{display:none} #wzArea{flex-wrap:wrap}
+  @media (max-width:800px){ #home{background:linear-gradient(0deg,#0c0d10f7 0,#0c0d10d9 62%,#0c0d1000 100%)} #home>div{padding:0 20px 28px} #home h1{margin-bottom:12px} #home .lead{font-size:15px;margin-bottom:18px} #home .hmTag{font-size:15px} #home dl{margin-bottom:20px;gap:8px} #wiz .body{grid-template-columns:1fr;overflow:auto;display:block} #wzForm{border-right:0;border-bottom:1px solid var(--line);overflow:visible} #wzList{overflow:visible;padding:4px 16px 16px;grid-template-columns:1fr} #wzR .hd{padding:14px 16px 8px} #wiz .top span{display:none} #wzArea{flex-wrap:wrap}
     #chk{position:fixed;left:0;width:auto;top:38vh;border-left:0;border-top:1px solid var(--line);z-index:18} .chkon #insp{right:6px} #ridB{padding:22px 16px;margin:0} #ridB .figs{grid-template-columns:1fr} #ridB table{font-size:12px} .menu>div{top:auto} #logo{font-size:14px} }
   /* r31b 다섯 단계 */
   body{grid-template-columns:330px 1fr;grid-template-rows:56px 1fr}
@@ -566,15 +567,18 @@ const VENUES = {
   param:{name:'직접 입력 (치수로 세우기)'},
 };
 // venues/index.json → 각 venue.json (빌더가 만든 매니페스트). file:// 로 열면 못 읽어 «직접 입력»만 남는다
+function hmCount(){ const el=document.getElementById('hmTag'); if(!el) return; const K=Object.keys(VENUES).filter(k=>k!=='param'); if(!K.length) return; const ed=K.filter(k=>/^해외/.test(regionOf(k,VENUES[k]))).length, kr=K.length-ed;   /* 글자 고정값(141·3·144)은 극장을 더할 때 낡는다 → 받은 목록으로 센다 */
+  el.innerHTML=`<b>서울·경기·인천 극장 ${kr}곳</b> `+(ed?`<span>+ 에든버러 프린지 ${ed}곳 · 모두 ${K.length}곳</span>`:''); }
 async function loadVenueIndex(){
   try{
     const ids = await (await fetch('venues/index.json',{cache:'no-store'})).json();
-    for(const d of ids){
-      const v = await (await fetch(`venues/${d}/venue.json`,{cache:'no-store'})).json();
+    const all = await Promise.all(ids.map(d=>fetch(`venues/${d}/venue.json`,{cache:'no-cache'}).then(r=>r.json()).catch(()=>null)));   /* 검증 r7: 109개를 한 개씩 차례로 받아(no-store) 공개판 첫 목록이 6~9초 비었다 → 한꺼번에 받고, 바뀐 것만 다시 받는다(no-cache) */
+    for(const [i,d] of ids.entries()){
+      const v = all[i]; if(!v) continue;
       v.floor = new RegExp(v.floor); v.seat = new RegExp(v.seat); v.dir = d; VENUES[v.id] = v;   /* 폴더 이름 ≠ id 인 극장(cgv_daehakro_6 ↔ cgv6) — 검증 12-18 H1 */
     }
   }catch(e){ console.warn('극장 목록을 못 읽음 (file:// 로 열었으면 정상):', e.message); }
-  fillVenueSel();
+  fillVenueSel(); hmCount();
   if(!VENUES[S.venue]) S.venue='param';   moveUI();
   const first=Object.keys(VENUES).find(k=>k!=='param');
   if(firstVisit && S.venue==='param' && first){ venueSel.value=first; venueSel.dispatchEvent(new Event('change')); firstVisit=false; return; }   // 원인(UX진단 2-9): 첫 화면이 치수 13칸 → 실제 극장부터
@@ -1408,7 +1412,7 @@ function buildRig(){
   for(const r of rigList()){
     if(!(S.lt.rig||showAllRig) || (r.kind==='fly' && !(S.lt.fly||showAllRig))) continue;
     const col = r.kind==='fly'?'#5b8fd6':'#e8a33c', m=pipeM(col);
-    const tag = `${rigKo(r.name)} · 무대 위 ${fmt(r.y-st)}m${r.assumed?' (가정)':''}${r.count?(r.count_assumed?` · ${r.count}대(배분 가정)`:` · 공식 ${r.count}대`):''}`;
+    const tag = `${rigKo(r.name)} · 무대 위 ${fmt(r.y-st)}m${r.assumed?' (가정)':''}${r.clamped!=null?` (자료 ${fmt(r.clamped-st)}m → 천장·그리드 아래로 낮춤)`:''}${r.count?(r.count_assumed?` · ${r.count}대(배분 가정)`:` · 공식 ${r.count}대`):''}` /* 원인(r8): 그리드·천장 위로 나간 걸이를 잘랐을 때 근거(원래 값)가 화면에 없으면 자료와 다른 숫자로 보임 */;
     if(r.kind==='boom' || /L\/R|boom/i.test(r.name)){   // 원인(시험 12-13): «Box Boom L/R» 가 객석을 가로지르는 가로 파이프로 그려짐 → 좌우 세로 붐 한 쌍
       for(const x of [r.x0,r.x1]){ const y0=floorAt(x,r.z,Math.min(r.y,8)), y1=r.y<y0+8? Math.max(r.y,y0+2) : y0+4;   // 높이 자료가 있으면 그 높이까지, 없으면 4m [가정]
         const p=new THREE.Mesh(new THREE.CylinderGeometry(.03,.03,y1-y0,8), m); p.position.set(x,(y0+y1)/2,r.z); rigG.add(p);
@@ -1979,7 +1983,8 @@ function setMode(m){
   if(m==='plan'){ cam=ortho; }
   else if(m==='3d'){ cam=persp; persp.fov=50; persp.updateProjectionMatrix();
     const t=D(); if(venueOn()){ const d=VENUES[S.venue].dims||{};   // 원인(검증 r7): 고정 (9,9,12) 가 작은 극장(소극장) 벽 밖 → 어두움. 치수로 방 안에
-      const hw=(d.houseW||d.stageW||12)/2, hd=(d.apronD||0)+(d.houseD||8), cy=Math.min((d.stageH||0)+5,(d.ceilH||8)-0.6);   // 원인(검증 r8): 높이 9m 가 대극장 2층과 겹쳐 무대가 가려짐 → 2층 앞, 무대 위 5m
+      const VV=VENUES[S.venue], gridY=VV.kind==='blackbox'&&VV.grid_h? VV.grid_h-0.3 : Infinity /* 원인(r8 점검2 chungmu_black): 블랙박스 파이프 그리드(방 전체, 높이 grid_h)보다 카메라가 위(5.24>4.84)라 격자 사이로만 무대가 보임 → 그리드 0.3m 아래에서 시작 */;
+      const hw=(d.houseW||d.stageW||12)/2, hd=(d.apronD||0)+(d.houseD||8), cy=Math.min((d.stageH||0)+5,(d.ceilH||8)-0.6,gridY);   // 원인(검증 r8): 높이 9m 가 대극장 2층과 겹쳐 무대가 가려짐 → 2층 앞, 무대 위 5m
       persp.position.set(hw*0.55, cy, Math.min(hd*0.85,(d.apronD||0)+6)); pCtl.target.set(0,(d.stageH||0)+1,-(d.stageD||6)*0.25); pullIn(); } else { persp.position.set(t.stageW*.55, 8, t.apronD+t.houseD*.75); pCtl.target.set(0,t.stageH,-t.stageD/2); } pCtl.update(); }
   else if(m==='walk'){ cam=persp; persp.fov=70; persp.updateProjectionMatrix(); enterWalk(); }
   else { cam=persp; seatCam(); }
@@ -2414,7 +2419,7 @@ function hangClr(o){
     <span>배튼</span><span class="v">${fly?'오르내림':'고정 (줄 길이로 높이 조절)'}</span>
     <span>폭 / 배튼 길이</span><span class="v">${fmt(hangSpan(o))} / ${r?fmt(r.x1-r.x0):'—'}m</span>
     <span>무게 (대략)</span><span class="v">${fmt(hangKg(o))}kg (가정)</span>${r?.load?`<span>배튼 하중 한도 (kg)</span><span class="v">${String(r.load).replace(/[<>&]/g,'')}</span>`:''}
-    <span>파이프 높이 (무대 위)</span><span class="v">${fmt(pipe)}m${r?.assumed?' (가정)':''}</span>
+    <span>파이프 높이 (무대 위)</span><span class="v">${fmt(pipe)}m${r?.assumed?' (가정)':''}${r?.clamped!=null?` · 자료 ${fmt(r.clamped-st)}m는 천장·그리드 위라 낮춤 (${String(r.clamp_by||'').replace(/[<>&]/g,'')})`:''}</span>
     <span>막 하단 (트림)</span><span class="v">${fmt(+o.trim||0)}m</span>
     <span>가장 높이 올리면</span><span class="v">${fmt(tm)}m${fly&&!Array.isArray(r?.y_range)?' (가정)':''}</span>
     <span>지금 객석에서</span><span class="v">${say(now,false)}</span>
@@ -4054,6 +4059,7 @@ window.__tp = {CHARS, meshById, TBOX, custC, ytById, ytId, placeChar:(gi,ci,x,z,
 <div id="sheet"><div id="sheetBody"></div></div>
 <div id="ovl" role="dialog" aria-labelledby="ovT"><div class="hd"><h2 id="ovT"></h2><span id="ovS"></span><div id="ovA"></div><button class="b" id="ovX">닫기</button></div><div id="ovB"></div></div>
 <div id="home"><div>
+  <p class="hmTag" id="hmTag"><b>서울·경기·인천 극장 141곳</b> <span>+ 에든버러 프린지 3곳 · 모두 144곳</span></p>
   <h1>그 극장,<br>우리 공연에 맞을까?</h1>
   <p class="lead">대관하기 전에 무대를 올리고, 조명을 켜고, 객석에 앉아 본다.<br>본 그대로 팀과 극장에 보낸다.</p>
   <dl>

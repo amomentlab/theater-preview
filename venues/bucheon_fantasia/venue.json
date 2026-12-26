@@ -92,7 +92,14 @@
   "2. 20211110_판타지아평면도.pdf (무대장치 평면도, 2021.11.10)"
  ],
  "build_log": [
+  "좁은 열 의자: chair 폭 ×0.80 (간격 0.400m → 좌판 0.376m)",
   "좌석 생성 202석 (spec seats_total=181)",
+  "라인셋 1.No.1DRAWCURTAIN 높이 8.2 → 4.5 (그리드 4.80m(spec stage.grid_height)−0.3)",
+  "라인셋 2.No.1SIDECURTAIN 높이 8.2 → 4.5 (그리드 4.80m(spec stage.grid_height)−0.3)",
+  "라인셋 3.No.2SIDECURTAIN 높이 8.2 → 4.5 (그리드 4.80m(spec stage.grid_height)−0.3)",
+  "라인셋 4.SETBATTEN 높이 8.2 → 4.5 (그리드 4.80m(spec stage.grid_height)−0.3)",
+  "라인셋 5.COVERCURTAIN 높이 8.2 → 4.5 (그리드 4.80m(spec stage.grid_height)−0.3)",
+  "라인셋 6.HORIZONTCURTAIN 높이 8.2 → 4.5 (그리드 4.80m(spec stage.grid_height)−0.3)",
   "라인셋 7개 (배튼 높이 [가정] 8.2m)",
   "조명기 14대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 86"
@@ -114,67 +121,79 @@
    "name": "1. No.1 DRAW CURTAIN",
    "kind": "fly",
    "z": -2.44,
-   "y": 6.7,
+   "y": 4.5,
    "x0": -4.0,
    "x1": 4.0,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 8.2,
+   "clamp_by": "그리드 4.80m(spec stage.grid_height)−0.3"
   },
   {
    "name": "2. No.1 SIDE CURTAIN",
    "kind": "fly",
    "z": -4.69,
-   "y": 6.7,
+   "y": 4.5,
    "x0": -6.25,
    "x1": 6.25,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 8.2,
+   "clamp_by": "그리드 4.80m(spec stage.grid_height)−0.3"
   },
   {
    "name": "3. No.2 SIDE CURTAIN",
    "kind": "fly",
    "z": -6.49,
-   "y": 6.7,
+   "y": 4.5,
    "x0": -6.25,
    "x1": 6.25,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 8.2,
+   "clamp_by": "그리드 4.80m(spec stage.grid_height)−0.3"
   },
   {
    "name": "4. SET BATTEN (NO.1 셋 바튼)",
    "kind": "fly",
    "z": -8.46,
-   "y": 6.7,
+   "y": 4.5,
    "x0": -4.0,
    "x1": 4.0,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 8.2,
+   "clamp_by": "그리드 4.80m(spec stage.grid_height)−0.3"
   },
   {
    "name": "5. COVER CURTAIN",
    "kind": "fly",
    "z": -8.7,
-   "y": 6.7,
+   "y": 4.5,
    "x0": -4.0,
    "x1": 4.0,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 8.2,
+   "clamp_by": "그리드 4.80m(spec stage.grid_height)−0.3"
   },
   {
    "name": "6. HORIZONT CURTAIN",
    "kind": "fly",
    "z": -8.94,
-   "y": 6.7,
+   "y": 4.5,
    "x0": -4.0,
    "x1": 4.0,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 8.2,
+   "clamp_by": "그리드 4.80m(spec stage.grid_height)−0.3"
   }
  ],
  "wings": {

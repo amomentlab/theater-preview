@@ -1,0 +1,148 @@
+{
+ "id": "smu_arthall1",
+ "name": "상명아트홀 1관 (Sangmyung Art Hall 1)",
+ "glb": "venues/smu_arthall1/smu_arthall1.glb",
+ "region": "서울 종로구",
+ "kind": "proscenium",
+ "seats_spec": 176,
+ "seats_built": 176,
+ "fixtures_built": 0,
+ "info": "상명아트홀 1관 (Sangmyung Art Hall 1) — 조사(spec.json) 기반 자동 생성. 좌석 176석. ⚠️ 실측 아님. ⚠️ 열당 좌석 수·좌석 간격 [가정], 조명·라인셋 자료 없음, 2005년 도면",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.94,
+ "screen": [
+  0,
+  2.125,
+  -4.8915
+ ],
+ "dims": {
+  "name": "상명아트홀 1관 (Sangmyung Art Hall 1)",
+  "stageW": 9.03,
+  "stageD": 9.78,
+  "stageH": 0.53,
+  "apronD": 0.0,
+  "proW": 7.53,
+  "proH": 5.02,
+  "houseW": 7.53,
+  "houseD": 9.52,
+  "ceilH": 6.48
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 5.02,
+ "hang_h": 5.54,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 6,
+ "sources": [
+  "refs/drawing.pdf(한국극장제도표준 2005-01, 1/100, 2005.10)",
+  "https://www.smu.ac.kr/smarts/space/space03.do"
+ ],
+ "build_log": [
+  "좁은 열 의자: chair 폭 ×0.90 (간격 0.450m → 좌판 0.423m)",
+  "좌석 생성 176석 (spec seats_total=176)",
+  "라인셋 0개 (배튼 높이 [가정] 6.74m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.783,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "refs/drawing.pdf(한국극장제도표준 2005-01, 1/100, 2005.10) p1 객석 쪽 벽과 무대 벽이 한 줄 [판독]",
+   "assumed": false
+  },
+  "R": {
+   "w": 1.505,
+   "src": "refs/drawing.pdf(한국극장제도표준 2005-01, 1/100, 2005.10) p1 치수 1505(무대가 객석보다 오른쪽으로 넓음)",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

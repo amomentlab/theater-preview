@@ -120,7 +120,9 @@
   "[가정] SUS 4 높이 없음 → 7.32m",
   "[가정] UPPER HORIZONT 높이 없음 → 7.32m",
   "[가정] R.FRONT (프론트 사이드) 높이 없음 → 15.77m",
+  "걸이 R.FRONT (프론트 사이드) 높이 15.77 → 7.3 (객석 천장 7.50m(spec house.ceiling_height)−0.2)",
   "[가정] L.FRONT (프론트 사이드) 높이 없음 → 15.77m",
+  "걸이 L.FRONT (프론트 사이드) 높이 15.77 → 7.3 (객석 천장 7.50m(spec house.ceiling_height)−0.2)",
   "[가정] GALLERY 높이 없음 → 7.0m",
   "조명기 6대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 334"
@@ -226,25 +228,29 @@
    "name": "R.FRONT (프론트 사이드)",
    "kind": "boom",
    "z": 3.0,
-   "y": 15.768,
+   "y": 7.3,
    "x0": -6.8,
    "x1": 6.8,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 15.768,
+   "clamp_by": "객석 천장 7.50m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "L.FRONT (프론트 사이드)",
    "kind": "boom",
    "z": 3.0,
-   "y": 15.768,
+   "y": 7.3,
    "x0": -6.8,
    "x1": 6.8,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 15.768,
+   "clamp_by": "객석 천장 7.50m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "GALLERY",

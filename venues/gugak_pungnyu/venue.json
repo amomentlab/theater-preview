@@ -210,7 +210,7 @@
    "name": "07 NO4 FLY SET BATTEN",
    "kind": "light",
    "z": -11.3,
-   "y": 5.51,
+   "y": 5.515,
    "x0": -4.67,
    "x1": 4.67,
    "assumed": true,

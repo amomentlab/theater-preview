@@ -118,6 +118,7 @@
   "ensemble_machinery_list.pdf"
  ],
  "build_log": [
+  "좁은 열 의자: chair 폭 ×0.96 (간격 0.475m → 좌판 0.451m)",
   "좌석 생성 384석 (spec seats_total=378)",
   "라인셋 22개 (배튼 높이 [가정] 7.8m)",
   "[가정] NO.1 BORDER LIGHT BATTEN 높이 없음 → 7.8m",

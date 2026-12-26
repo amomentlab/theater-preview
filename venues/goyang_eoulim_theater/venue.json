@@ -19,7 +19,7 @@
  ],
  "dims": {
   "name": "고양어울림누리 어울림극장 (Goyang Oulim Nuri Oulim Theater)",
-  "stageW": 59.2,
+  "stageW": 54.0,
   "stageD": 34.3,
   "stageH": 0.5,
   "apronD": 1.3,
@@ -108,7 +108,7 @@
  "grid_h": 31.6,
  "hang_h": 24.5,
  "assumed_keys": [],
- "assumption_count": 55,
+ "assumption_count": 59,
  "sources": [
   "stage_Knowledge_BaseKR_202306.pdf",
   "stage_Machinery_List(25v2).pdf",
@@ -681,12 +681,12 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 20.0,
+   "w": 17.4,
    "src": "spec stage.wing_left",
    "assumed": false
   },
   "R": {
-   "w": 20.0,
+   "w": 17.4,
    "src": "spec stage.wing_right",
    "assumed": false
   },

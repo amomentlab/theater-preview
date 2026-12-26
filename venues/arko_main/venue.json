@@ -310,6 +310,198 @@
    "tile": 1.5,
    "tint": "#ffffff",
    "seat": false
+  },
+  "추가_단_2층앞통로_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_3": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_4": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_5": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_6": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_7": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_8": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_9": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_10": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_11": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_12": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_13": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_14": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_15": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_16": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_17": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_18": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_19": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_20": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_21": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_22": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_23": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_24": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_25": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_26": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_27": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_28": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_29": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_30": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_31": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_단_2층앞통로_32": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
   }
  },
  "fixtures_spec": 630,
@@ -319,7 +511,7 @@
  "assumed_keys": [
   "stageW"
  ],
- "assumption_count": 15,
+ "assumption_count": 81,
  "sources": [],
  "build_log": [
   "[가정] 무대 폭 없음 → 23.25",
@@ -341,6 +533,8 @@
   "조명 위치 좌표 없음, 건너뜀: Movable Side Tower ×8",
   "[가정] Box Boom L/R 높이 없음 → 6.0m",
   "조명 위치 좌표 없음, 건너뜀: Side Slot SL/SR (1·2)",
+  "걸이 1 Ceiling 높이 13.9 → 12.8 (객석 천장 13.00m(spec house.ceiling_height)−0.2)",
+  "걸이 2 Ceiling 높이 14.4 → 12.8 (객석 천장 13.00m(spec house.ceiling_height)−0.2)",
   "조명 위치 좌표 없음, 건너뜀: Rear stage fixed battens 1~5 / movable 1~3",
   "조명기 102대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 630"
@@ -464,30 +658,34 @@
    "name": "1 Ceiling",
    "kind": "light",
    "z": 7.5,
-   "y": 13.9,
+   "y": 12.8,
    "x0": -9.0,
    "x1": 9.0,
    "assumed": true,
    "count": 36,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 13.9,
+   "clamp_by": "객석 천장 13.00m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "2 Ceiling",
    "kind": "light",
    "z": 12.4,
-   "y": 14.4,
+   "y": 12.8,
    "x0": -10.0,
    "x1": 10.0,
    "assumed": true,
    "count": 14,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 14.4,
+   "clamp_by": "객석 천장 13.00m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "Balcony (2층 난간)",
    "kind": "light",
-   "z": 10.0,
+   "z": 9.7,
    "y": 7.8,
    "x0": -6.825,
    "x1": 6.825,

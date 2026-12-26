@@ -1,0 +1,371 @@
+{
+ "id": "nowon_small",
+ "name": "노원문화예술회관 소공연장 (Nowon Arts Center Small Hall)",
+ "glb": "venues/nowon_small/nowon_small.glb",
+ "region": "서울 노원구",
+ "kind": "proscenium",
+ "seats_spec": 292,
+ "seats_built": 290,
+ "fixtures_built": 0,
+ "info": "노원문화예술회관 소공연장 (Nowon Arts Center Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 290석. ⚠️ 실측 아님. ⚠️ 도면 치수 글자 일부(11,266.68 등)가 축척과 안 맞아 배튼 길이 18m 로 축척을 정했다. 객석 경사·좌석 위치는 판독, 조명봉 높이는 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 보유 목록 없음 → 걸이 위치만, 조명기 0대",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 5.1,
+ "screen": [
+  0,
+  2.0700000000000003,
+  -3.165
+ ],
+ "dims": {
+  "name": "노원문화예술회관 소공연장 (Nowon Arts Center Small Hall)",
+  "stageW": 22.7,
+  "stageD": 6.33,
+  "stageH": 0.47,
+  "apronD": 1.5,
+  "proW": 13.46,
+  "proH": 4.9,
+  "houseW": 22.7,
+  "houseD": 15.0,
+  "ceilH": 5.7
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 6.0,
+ "hang_h": 6.47,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 2,
+ "sources": [
+  "노원문화예술회관 소공연장 평면도.pdf",
+  "노원문화예술회관 소공연장 단면도.pdf",
+  "small_theater_stage.zip 안 «무대기계설비 내역(소공연장).pdf»·DWG 3종(미추출)",
+  "공식 페이지 nowonarts.kr/culture-arts-center"
+ ],
+ "build_log": [
+  "좌석 생성 290석 (spec seats_total=292)",
+  "라인셋 01PLACARDBATTEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 02CONTOURCURTAIN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 03NO.1SUSPENSIONLIGHTBATTEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 04NO.1FLYSETBATTEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 05ROLLSCREEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 06NO.2SUSPENSIONLIGHTBATTEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 07NO.2FLYSETBATTEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 08DRAWCURTAIN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 09NO.3FLYSETBATTEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 10NO.3SUSPENSIONLIGHTBATTEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 11UPPERHORIZONTLIGHTBATTEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 12NO.4FLYSETBATTEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 13FLAGBATTEN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 14HORIZONTCOVERCURTAIN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 15HORIZONTCURTAIN 높이 6.57 → 6.17 (그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3)",
+  "라인셋 15개 (배튼 높이 [가정] 6.57m)",
+  "걸이 16 APRON STAGE LIGHT BATTEN 높이 6.8 → 5.5 (객석 천장 5.70m(spec house.ceiling_height)−0.2)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "16 APRON STAGE LIGHT BATTEN",
+   "kind": "light",
+   "z": 6.15,
+   "y": 5.5,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 6.8,
+   "clamp_by": "객석 천장 5.70m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "03 NO.1 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -1.05,
+   "y": 5.5,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "06 NO.2 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -2.49,
+   "y": 5.5,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "10 NO.3 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -3.99,
+   "y": 5.5,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "11 UPPER HORIZONT LIGHT BATTEN",
+   "kind": "light",
+   "z": -4.69,
+   "y": 5.5,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "01 PLACARD BATTEN",
+   "kind": "fly",
+   "z": -0.3,
+   "y": 6.17,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 200,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "02 CONTOUR CURTAIN",
+   "kind": "fly",
+   "z": -0.58,
+   "y": 6.17,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 170,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "04 NO.1 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -1.56,
+   "y": 6.17,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 250,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "05 ROLL SCREEN",
+   "kind": "fly",
+   "z": -2.0,
+   "y": 6.17,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "load": 150,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "07 NO.2 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -2.96,
+   "y": 6.17,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 250,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "08 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -3.24,
+   "y": 6.17,
+   "x0": -9.4,
+   "x1": 9.4,
+   "assumed": true,
+   "count": null,
+   "load": 190,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "09 NO.3 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -3.54,
+   "y": 6.17,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 250,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "12 NO.4 FLY SET BATTEN",
+   "kind": "fly",
+   "z": -5.04,
+   "y": 6.17,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 250,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "13 FLAG BATTEN",
+   "kind": "fly",
+   "z": -5.38,
+   "y": 6.17,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 250,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "14 HORIZONT COVER CURTAIN",
+   "kind": "fly",
+   "z": -5.66,
+   "y": 6.17,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 190,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "15 HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -5.9,
+   "y": 6.17,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 450,
+   "clamped": 6.57,
+   "clamp_by": "그리드 무대+6.00=6.47m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -6.33,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.62,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 4.62,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

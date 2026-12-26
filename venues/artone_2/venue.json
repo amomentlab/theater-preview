@@ -1,0 +1,312 @@
+{
+ "id": "artone_2",
+ "name": "예스24아트원 2관",
+ "glb": "venues/artone_2/artone_2.glb",
+ "region": "서울 종로구",
+ "kind": "proscenium",
+ "seats_spec": 293,
+ "seats_built": 250,
+ "fixtures_built": 0,
+ "info": "예스24아트원 2관 — 조사(spec.json) 기반 자동 생성. 좌석 250석. ⚠️ 실측 아님. ⚠️ 좌석은 배치도 250석(공식 글 293석과 다름). 2층 열 높이는 측면도 판독",
+ "light_note": "조명: 보유 100대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명장비리스트 보유 수량. 배분 자료 없음 → 조명기 0대 배치",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 5.05,
+ "screen": [
+  0,
+  2.2,
+  -3.05
+ ],
+ "dims": {
+  "name": "예스24아트원 2관",
+  "stageW": 12.3,
+  "stageD": 6.1,
+  "stageH": 0.6,
+  "apronD": 0.0,
+  "proW": 12.3,
+  "proH": 5.05,
+  "houseW": 12.1,
+  "houseD": 9.2,
+  "ceilH": 6.37
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 100,
+ "fit_depth": null,
+ "grid_h": 5.05,
+ "hang_h": 5.65,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 1,
+ "sources": [
+  "무대도면.pdf(평면도 1/100 3·4층, 그리드, 정면도·측면도 1/60)",
+  "좌석배치도.pdf",
+  "조명장비리스트.pdf",
+  "조명회로도.pdf",
+  "공식 소개 페이지 yes24artone (2026-12-24)"
+ ],
+ "build_log": [
+  "좌석 생성 250석 (spec seats_total=293)",
+  "라인셋 0개 (배튼 높이 [가정] 6.85m)",
+  "걸이 No.1 Duct 높이 5.95 → 5.65 (그리드 무대+5.05=5.65m(spec stage.grid_height)−0.0)",
+  "걸이 No.2 Duct 높이 5.95 → 5.65 (그리드 무대+5.05=5.65m(spec stage.grid_height)−0.0)",
+  "걸이 No.3 Duct 높이 5.95 → 5.65 (그리드 무대+5.05=5.65m(spec stage.grid_height)−0.0)",
+  "걸이 No.4 Duct 높이 5.95 → 5.65 (그리드 무대+5.05=5.65m(spec stage.grid_height)−0.0)",
+  "걸이 No.5 Duct 높이 5.95 → 5.65 (그리드 무대+5.05=5.65m(spec stage.grid_height)−0.0)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 100"
+ ],
+ "rig": [
+  {
+   "name": "No.1 Duct",
+   "kind": "light",
+   "z": -4.63,
+   "y": 5.65,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 5.95,
+   "clamp_by": "그리드 무대+5.05=5.65m(spec stage.grid_height)−0.0"
+  },
+  {
+   "name": "No.2 Duct",
+   "kind": "light",
+   "z": -3.61,
+   "y": 5.65,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 5.95,
+   "clamp_by": "그리드 무대+5.05=5.65m(spec stage.grid_height)−0.0"
+  },
+  {
+   "name": "No.3 Duct",
+   "kind": "light",
+   "z": -2.43,
+   "y": 5.65,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 5.95,
+   "clamp_by": "그리드 무대+5.05=5.65m(spec stage.grid_height)−0.0"
+  },
+  {
+   "name": "No.4 Duct",
+   "kind": "light",
+   "z": -1.22,
+   "y": 5.65,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 5.95,
+   "clamp_by": "그리드 무대+5.05=5.65m(spec stage.grid_height)−0.0"
+  },
+  {
+   "name": "No.5 Duct",
+   "kind": "light",
+   "z": 0.0,
+   "y": 5.65,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 5.95,
+   "clamp_by": "그리드 무대+5.05=5.65m(spec stage.grid_height)−0.0"
+  },
+  {
+   "name": "No.6 Duct",
+   "kind": "light",
+   "z": 1.22,
+   "y": 5.95,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.7 Duct",
+   "kind": "light",
+   "z": 2.38,
+   "y": 5.95,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.8 Duct",
+   "kind": "light",
+   "z": 3.58,
+   "y": 5.95,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.9 Duct",
+   "kind": "light",
+   "z": 4.76,
+   "y": 5.95,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.10 Duct",
+   "kind": "light",
+   "z": 5.95,
+   "y": 5.95,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.1,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Risalto 650 1kW (COEMAR)",
+   "c": 20,
+   "k": ""
+  },
+  {
+   "t": "ETC Source Four 26°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36°",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 50°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "PAR 64",
+   "c": 40,
+   "k": "par"
+  }
+ ]
+}

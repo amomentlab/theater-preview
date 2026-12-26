@@ -14,19 +14,20 @@
  "screen": [
   0,
   1.62,
-  -2.51
+  -2.25
  ],
  "dims": {
   "name": "더스페이스 니드리 로어 (theSpace @ Niddry St, Lower Theatre)",
   "stageW": 8.0,
-  "stageD": 5.02,
+  "stageD": 4.5,
   "stageH": 0.02,
   "apronD": 0.0,
   "proW": 8.0,
   "proH": 2.5,
   "houseW": 22.64,
   "houseD": 4.87,
-  "ceilH": 3.0
+  "ceilH": 3.0,
+  "roomD": 5.02
  },
  "textures": {
   "무대마루": {
@@ -198,6 +199,7 @@
   "https://www.edfringe.com/for-artists-and-industry/venue-search/spaces/425/thespace-niddry-st"
  ],
  "build_log": [
+  "좁은 열 의자: chair 폭 ×0.90 (간격 0.450m → 좌판 0.423m)",
   "좌석 생성 121석 (spec seats_total=120)",
   "라인셋 0개 (배튼 높이 [가정] 8.22m)",
   "조명기 32대 배치",

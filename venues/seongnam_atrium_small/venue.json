@@ -93,7 +93,13 @@
  ],
  "build_log": [
   "좌석 생성 232석 (spec seats_total=218)",
+  "라인셋 04막배튼 높이 8.6 → 3.3 (그리드 3.60m(spec stage.grid_height)−0.3)",
+  "라인셋 04막배튼 높이 8.6 → 3.3 (그리드 3.60m(spec stage.grid_height)−0.3)",
+  "라인셋 03배튼 높이 8.6 → 3.3 (그리드 3.60m(spec stage.grid_height)−0.3)",
   "라인셋 3개 (배튼 높이 [가정] 8.6m)",
+  "걸이 01 조명 배튼 높이 4.0 → 3.3 (그리드 3.60m(spec stage.grid_height)−0.3)",
+  "걸이 02 조명 배튼(앞) 높이 3.9 → 3.3 (그리드 3.60m(spec stage.grid_height)−0.3)",
+  "걸이 02 조명 배튼(뒤) 높이 3.9 → 3.3 (그리드 3.60m(spec stage.grid_height)−0.3)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
  ],
@@ -102,70 +108,82 @@
    "name": "01 조명 배튼",
    "kind": "light",
    "z": -2.25,
-   "y": 4.0,
+   "y": 3.3,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 4.0,
+   "clamp_by": "그리드 3.60m(spec stage.grid_height)−0.3"
   },
   {
    "name": "02 조명 배튼(앞)",
    "kind": "light",
    "z": -2.8,
-   "y": 3.9,
+   "y": 3.3,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 3.9,
+   "clamp_by": "그리드 3.60m(spec stage.grid_height)−0.3"
   },
   {
    "name": "02 조명 배튼(뒤)",
    "kind": "light",
    "z": -4.75,
-   "y": 3.9,
+   "y": 3.3,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 3.9,
+   "clamp_by": "그리드 3.60m(spec stage.grid_height)−0.3"
   },
   {
    "name": "04 막 배튼(앞)",
    "kind": "fly",
    "z": -2.65,
-   "y": 5.8,
+   "y": 3.3,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 8.6,
+   "clamp_by": "그리드 3.60m(spec stage.grid_height)−0.3"
   },
   {
    "name": "04 막 배튼(뒤)",
    "kind": "fly",
    "z": -4.6,
-   "y": 5.8,
+   "y": 3.3,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 8.6,
+   "clamp_by": "그리드 3.60m(spec stage.grid_height)−0.3"
   },
   {
    "name": "03 배튼",
    "kind": "fly",
    "z": -5.65,
-   "y": 5.8,
+   "y": 3.3,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 8.6,
+   "clamp_by": "그리드 3.60m(spec stage.grid_height)−0.3"
   }
  ],
  "wings": {

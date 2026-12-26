@@ -19,7 +19,7 @@
  ],
  "dims": {
   "name": "평택 서부문화예술회관 대공연장 (Pyeongtaek Seobu Arts Center Grand Hall)",
-  "stageW": 22.2,
+  "stageW": 15.7,
   "stageD": 11.0,
   "stageH": 0.9,
   "apronD": 1.0,
@@ -27,7 +27,11 @@
   "proH": 8.0,
   "houseW": 21.0,
   "houseD": 19.0,
-  "ceilH": 10.0
+  "ceilH": 10.0,
+  "stageX": [
+   -11.35,
+   10.85
+  ]
  },
  "textures": {
   "무대마루": {
@@ -121,6 +125,7 @@
   "서부_음향시설.xlsx"
  ],
  "build_log": [
+  "날개 따로 그림: 무대 폭 15.7 (spec) · 날개 바깥 x -11.35 ~ 10.85 (프로시니엄 15.7 + 날개 3.5/3.0)",
   "좌석 생성 776석 (spec seats_total=776)",
   "라인셋 14개 (배튼 높이 [가정] 10.1m)",
   "[가정] 조명봉 1 높이 없음 → 10.1m",

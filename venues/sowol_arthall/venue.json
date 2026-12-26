@@ -1,0 +1,412 @@
+{
+ "id": "sowol_arthall",
+ "name": "소월아트홀 (Sowol Art Hall)",
+ "glb": "venues/sowol_arthall/sowol_arthall.glb",
+ "region": "서울 성동구",
+ "kind": "proscenium",
+ "seats_spec": 520,
+ "seats_built": 520,
+ "fixtures_built": 0,
+ "info": "소월아트홀 (Sowol Art Hall) — 조사(spec.json) 기반 자동 생성. 좌석 520석. ⚠️ 실측 아님. ⚠️ 열당 좌석 수 [가정], 무대·객석 폭 판독, 무대 양옆 구역 미상. 마감색 사진 미확보",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.9,
+ "screen": [
+  0,
+  1.9500000000000002,
+  -5.895
+ ],
+ "dims": {
+  "name": "소월아트홀 (Sowol Art Hall)",
+  "stageW": 12.4,
+  "stageD": 11.79,
+  "stageH": 0.35,
+  "apronD": 0.0,
+  "proW": 12.4,
+  "proH": 6.1,
+  "houseW": 20.4,
+  "houseD": 22.5,
+  "ceilH": 8.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 15.7,
+ "hang_h": 12.15,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 6,
+ "sources": [
+  "refs/plan.pdf(HL-103 무대장치 평면도 A3 1/140, 2024.04)",
+  "refs/section.pdf(HL-102 무대장치 단면도 A3 1/120, 2024.04)"
+ ],
+ "build_log": [
+  "좌석 생성 520석 (spec seats_total=520)",
+  "라인셋 16개 (배튼 높이 [가정] 7.65m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "No.1 SUS",
+   "kind": "light",
+   "z": -2.587,
+   "y": 6.35,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.2 SUS",
+   "kind": "light",
+   "z": -4.657,
+   "y": 6.35,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.3 SUS",
+   "kind": "light",
+   "z": -6.862,
+   "y": 6.35,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.4 SUS",
+   "kind": "light",
+   "z": -9.0,
+   "y": 6.35,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper Horizont",
+   "kind": "light",
+   "z": -9.742,
+   "y": 6.35,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Apron Light",
+   "kind": "light",
+   "z": -0.9,
+   "y": 6.35,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.1 Ceiling Light",
+   "kind": "light",
+   "z": 2.59,
+   "y": 6.3,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.2 Ceiling Light",
+   "kind": "light",
+   "z": 7.72,
+   "y": 6.3,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.1 Set",
+   "kind": "fly",
+   "z": -1.238,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Contour Curtain",
+   "kind": "fly",
+   "z": -1.575,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.2 Set",
+   "kind": "fly",
+   "z": -2.205,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.1 Sound Reflection",
+   "kind": "fly",
+   "z": -3.893,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.3 Set",
+   "kind": "fly",
+   "z": -4.32,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.4 Set",
+   "kind": "fly",
+   "z": -5.13,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Draw Curtain",
+   "kind": "fly",
+   "z": -5.67,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.5 Set",
+   "kind": "fly",
+   "z": -6.007,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.6 Set",
+   "kind": "fly",
+   "z": -6.48,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.7 Set",
+   "kind": "fly",
+   "z": -7.425,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.8 Set",
+   "kind": "fly",
+   "z": -7.987,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.2 Sound Reflection",
+   "kind": "fly",
+   "z": -8.55,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.9 Set",
+   "kind": "fly",
+   "z": -9.383,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.10 Set",
+   "kind": "fly",
+   "z": -10.057,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.11 Set",
+   "kind": "fly",
+   "z": -10.305,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Horizont Curtain",
+   "kind": "fly",
+   "z": -10.62,
+   "y": 7.65,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "lights": [],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -11.79,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ }
+}

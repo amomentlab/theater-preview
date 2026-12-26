@@ -119,6 +119,8 @@
  "build_log": [
   "좌석 생성 626석 (spec seats_total=626)",
   "라인셋 23개 (배튼 높이 [가정] 9.13m)",
+  "걸이 천장 조명 브리지 2 높이 11.4 → 10.8 (객석 천장 11.00m(spec house.ceiling_height)−0.2)",
+  "걸이 천장 조명 브리지 4 높이 12.4 → 10.8 (객석 천장 11.00m(spec house.ceiling_height)−0.2)",
   "[가정] 조명봉 1 (No.1 Light Batten) 높이 없음 → 9.13m",
   "[가정] 조명봉 2 (No.2 Light Batten) 높이 없음 → 9.13m",
   "[가정] 조명봉 3 (No.3 Light Batten) 높이 없음 → 9.13m",
@@ -144,13 +146,15 @@
    "name": "천장 조명 브리지 2",
    "kind": "light",
    "z": 6.12,
-   "y": 11.4,
+   "y": 10.8,
    "x0": -8.0,
    "x1": 8.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 11.4,
+   "clamp_by": "객석 천장 11.00m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "천장 조명 브리지 3",
@@ -168,13 +172,15 @@
    "name": "천장 조명 브리지 4",
    "kind": "light",
    "z": 18.3,
-   "y": 12.4,
+   "y": 10.8,
    "x0": -8.0,
    "x1": 8.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 12.4,
+   "clamp_by": "객석 천장 11.00m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "측면 투광 (Box Boom)",

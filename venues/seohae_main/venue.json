@@ -25,7 +25,7 @@
   "apronD": 2.5,
   "proW": 11.9,
   "proH": 6.9,
-  "houseW": 24.0,
+  "houseW": 27.0,
   "houseD": 19.0,
   "ceilH": 15.0
  },
@@ -110,7 +110,7 @@
  "assumed_keys": [
   "hang"
  ],
- "assumption_count": 10,
+ "assumption_count": 15,
  "sources": [
   "centerIntro01_down01_03.pdf p1 (KOCACA 평면도 1/100, 2025.11.25 — 1층 좌석 폭 0.476m 로 축척 확인)",
   "centerIntro01_down01_03.pdf p2 (KOCACA 단면도 — 200dpi 렌더, 배튼 01~32 폭 405px 를 iscf 9.53m 에 맞춰 0.0235m/px)",
@@ -437,29 +437,6 @@
    "load": null
   }
  ],
- "wings": {
-  "pro": true,
-  "z0": 0.0,
-  "z1": -10.7,
-  "wall_z": 0.0,
-  "note": "",
-  "L": {
-   "w": 3.65,
-   "src": "(19.2 − 11.9) ÷ 2 [계산]",
-   "assumed": false
-  },
-  "R": {
-   "w": 3.65,
-   "src": "같음",
-   "assumed": false
-  },
-  "legs": null,
-  "leg_rigs": [
-   "6 다리막 1,2"
-  ],
-  "stock": "",
-  "stock_legs": ""
- },
  "lights": [
   {
    "t": "Rama Spot 1kW (Fresnel)",
@@ -496,5 +473,28 @@
    "c": 2,
    "k": "follow"
   }
- ]
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.7,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.65,
+   "src": "(19.2 − 11.9) ÷ 2 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.65,
+   "src": "같음",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [
+   "6 다리막 1,2"
+  ],
+  "stock": "",
+  "stock_legs": ""
+ }
 }

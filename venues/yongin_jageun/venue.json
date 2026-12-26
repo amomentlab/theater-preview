@@ -121,7 +121,13 @@
  ],
  "build_log": [
   "좌석 생성 162석 (spec seats_total=162)",
+  "라인셋 2PLACARDBATTEN 높이 4.65 → 3.845 (그리드 무대+3.72=4.15m(spec stage.grid_height)−0.3)",
+  "라인셋 3HEADCURTAINBATTEN 높이 4.65 → 3.845 (그리드 무대+3.72=4.15m(spec stage.grid_height)−0.3)",
+  "라인셋 4FLYSETBATTEN 높이 4.65 → 3.845 (그리드 무대+3.72=4.15m(spec stage.grid_height)−0.3)",
+  "라인셋 6FLAGBATTEN 높이 4.65 → 3.845 (그리드 무대+3.72=4.15m(spec stage.grid_height)−0.3)",
+  "라인셋 7ROLLSCREEN 높이 4.65 → 3.845 (그리드 무대+3.72=4.15m(spec stage.grid_height)−0.3)",
   "라인셋 5개 (배튼 높이 [가정] 4.65m)",
+  "걸이 CEILING (APRON STAGE LIGHT BATTEN) 높이 4.14 → 3.95 (객석 천장 4.15m(spec house.ceiling_height)−0.2)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 27"
  ],
@@ -130,13 +136,15 @@
    "name": "CEILING (APRON STAGE LIGHT BATTEN)",
    "kind": "light",
    "z": 2.15,
-   "y": 4.14,
+   "y": 3.95,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 4.14,
+   "clamp_by": "객석 천장 4.15m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "SUSPENSION LIGHT BATTEN",
@@ -154,56 +162,66 @@
    "name": "2 PLACARD BATTEN",
    "kind": "fly",
    "z": -0.62,
-   "y": 4.64,
+   "y": 3.845,
    "x0": -4.9,
    "x1": 4.9,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 4.65,
+   "clamp_by": "그리드 무대+3.72=4.15m(spec stage.grid_height)−0.3"
   },
   {
    "name": "3 HEAD CURTAIN BATTEN",
    "kind": "fly",
    "z": -1.13,
-   "y": 4.64,
+   "y": 3.845,
    "x0": -4.9,
    "x1": 4.9,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 4.65,
+   "clamp_by": "그리드 무대+3.72=4.15m(spec stage.grid_height)−0.3"
   },
   {
    "name": "4 FLY SET BATTEN",
    "kind": "fly",
    "z": -1.53,
-   "y": 4.64,
+   "y": 3.845,
    "x0": -4.9,
    "x1": 4.9,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 4.65,
+   "clamp_by": "그리드 무대+3.72=4.15m(spec stage.grid_height)−0.3"
   },
   {
    "name": "6 FLAG BATTEN",
    "kind": "fly",
    "z": -2.95,
-   "y": 4.64,
+   "y": 3.845,
    "x0": -4.65,
    "x1": 4.65,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 4.65,
+   "clamp_by": "그리드 무대+3.72=4.15m(spec stage.grid_height)−0.3"
   },
   {
    "name": "7 ROLL SCREEN",
    "kind": "fly",
    "z": -3.23,
-   "y": 4.64,
+   "y": 3.845,
    "x0": -4.65,
    "x1": 4.65,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "clamped": 4.65,
+   "clamp_by": "그리드 무대+3.72=4.15m(spec stage.grid_height)−0.3"
   }
  ],
  "wings": {

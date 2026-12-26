@@ -119,8 +119,10 @@
   "피트 17.0×7.0 아래 2.6m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
   "좌석 생성 1335석 (spec seats_total=1335)",
   "라인셋 81개 (배튼 높이 [가정] 14.5m)",
+  "걸이 FOH 1 천장 브릿지 높이 19.3 → 17.0 (객석 천장 17.20m(spec house.ceiling_height)−0.2)",
   "[가정] TORMENTOR (세로) 높이 없음 → 23.61m",
   "[가정] 측면 박스 아래 조명 높이 없음 → 23.61m",
+  "걸이 측면 박스 아래 조명 높이 23.61 → 17.0 (객석 천장 17.20m(spec house.ceiling_height)−0.2)",
   "조명 위치 좌표 없음, 건너뜀: 전면 무대 트러스(런웨이 3열)",
   "조명 위치 좌표 없음, 건너뜀: 무대 측면 사이드 트러스·래더",
   "조명기 0대 배치",
@@ -131,13 +133,15 @@
    "name": "FOH 1 천장 브릿지",
    "kind": "light",
    "z": 5.1,
-   "y": 19.3,
+   "y": 17.0,
    "x0": -8.0,
    "x1": 8.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 19.3,
+   "clamp_by": "객석 천장 17.20m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "FOH 2 천장 슬롯",
@@ -191,13 +195,15 @@
    "name": "측면 박스 아래 조명",
    "kind": "boom",
    "z": 11.0,
-   "y": 23.61,
+   "y": 17.0,
    "x0": -11.0,
    "x1": 11.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false
+   "count_assumed": false,
+   "clamped": 23.61,
+   "clamp_by": "객석 천장 17.20m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "FB01 (하우스커튼)",

@@ -1,0 +1,538 @@
+{
+ "id": "nowon_main",
+ "name": "노원문화예술회관 대공연장 은행나무홀 (Nowon Arts Center Main Hall)",
+ "glb": "venues/nowon_main/nowon_main.glb",
+ "region": "서울 노원구",
+ "kind": "proscenium",
+ "seats_spec": 550,
+ "seats_built": 550,
+ "fixtures_built": 0,
+ "info": "노원문화예술회관 대공연장 은행나무홀 (Nowon Arts Center Main Hall) — 조사(spec.json) 기반 자동 생성. 좌석 550석. ⚠️ 실측 아님. ⚠️ 가정 많음: 좌석배치도가 없어 객석 열·좌석 수·객석 폭은 층별 공식 수에 맞춘 가정이다. 무대·배튼은 도면 수치",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 보유 목록 없음 → 걸이 위치만, 조명기 0대",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 16.4,
+ "screen": [
+  0,
+  2.7,
+  -6.48
+ ],
+ "dims": {
+  "name": "노원문화예술회관 대공연장 은행나무홀 (Nowon Arts Center Main Hall)",
+  "stageW": 22.4,
+  "stageD": 12.96,
+  "stageH": 1.1,
+  "apronD": 0.0,
+  "proW": 16.2,
+  "proH": 8.54,
+  "houseW": 28.0,
+  "houseD": 22.0,
+  "ceilH": 17.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": 12.0,
+ "grid_h": 21.34,
+ "hang_h": 21.1,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 35,
+ "sources": [
+  "grand_theater_stage_info.pdf (13쪽 Ver.2025.6)",
+  "대공연장 평면도.pdf",
+  "대공연장 단면도.pdf",
+  "무대기계설비(대공연장) 내역(2025.01.02.).pdf",
+  "grand_theater_stage.zip 안 DWG·JPG (DWG 미추출)",
+  "nowonarts.kr/culture-arts-center"
+ ],
+ "build_log": [
+  "피트 14.5×3.7 아래 2.46m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 550석 (spec seats_total=550)",
+  "라인셋 33개 (배튼 높이 [가정] 10.84m)",
+  "걸이 조명실-2(천장) 높이 17.6 → 16.8 (객석 천장 17.00m(spec house.ceiling_height)−0.2)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "APRON LIGHT",
+   "kind": "light",
+   "z": 0.3,
+   "y": 10.0,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명실-1(천장)",
+   "kind": "light",
+   "z": 7.6,
+   "y": 16.6,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명실-2(천장)",
+   "kind": "light",
+   "z": 16.0,
+   "y": 16.8,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 17.6,
+   "clamp_by": "객석 천장 17.00m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "No.01 1SUS",
+   "kind": "light",
+   "z": -2.4,
+   "y": 11.0,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.02 2SUS",
+   "kind": "light",
+   "z": -5.1,
+   "y": 11.0,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.03 3SUS",
+   "kind": "light",
+   "z": -7.85,
+   "y": 11.0,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.04 4SUS",
+   "kind": "light",
+   "z": -10.5,
+   "y": 11.0,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "UPPER LIGHT 배튼",
+   "kind": "light",
+   "z": -11.0,
+   "y": 11.0,
+   "x0": -9.25,
+   "x1": 9.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "방화막",
+   "kind": "fly",
+   "z": -0.95,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "메인막",
+   "kind": "fly",
+   "z": -1.2,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "모형막",
+   "kind": "fly",
+   "z": -1.525,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.01 머리막",
+   "kind": "fly",
+   "z": -1.95,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.02 세트 바튼",
+   "kind": "fly",
+   "z": -2.8,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.01 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -3.3,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.01 천정 음향반사판",
+   "kind": "fly",
+   "z": -3.65,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.03 세트 바튼",
+   "kind": "fly",
+   "z": -4.01,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.04 세트 바튼",
+   "kind": "fly",
+   "z": -4.25,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.05 세트 바튼",
+   "kind": "fly",
+   "z": -4.49,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.06 머리막",
+   "kind": "fly",
+   "z": -4.73,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.07 세트 바튼",
+   "kind": "fly",
+   "z": -5.5,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.08 세트 바튼",
+   "kind": "fly",
+   "z": -5.8,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.09 세트 바튼",
+   "kind": "fly",
+   "z": -6.1,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.02 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -6.5,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.02 천정 음향반사판",
+   "kind": "fly",
+   "z": -6.98,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.10 머리막",
+   "kind": "fly",
+   "z": -7.34,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.11 머리막 예비",
+   "kind": "fly",
+   "z": -8.25,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "정면 음향반사판",
+   "kind": "fly",
+   "z": -8.78,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.12 세트 바튼(FRONT SCREEN)",
+   "kind": "fly",
+   "z": -9.33,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.03 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -9.7,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.13 머리막",
+   "kind": "fly",
+   "z": -10.05,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.14 세트 바튼",
+   "kind": "fly",
+   "z": -11.4,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "No.15 세트 바튼",
+   "kind": "fly",
+   "z": -11.7,
+   "y": 10.84,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": 950
+  },
+  {
+   "name": "배경막(BLACK HORI)",
+   "kind": "fly",
+   "z": -12.0,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배경막(WHITE HORI)",
+   "kind": "fly",
+   "z": -12.25,
+   "y": 10.84,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.1,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.1,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "무대 기술 정보(grand_theater_stage_info.pdf, Ver.2025.6) p11 덧마루(높이 15cm): 60×90 10, 60×180 10, 90×90 10, 90×180 20, 120×90 10, 120×180 20, 180×180 10, 받침통 80",
+  "stock_legs": ""
+ },
+ "lights": []
+}
