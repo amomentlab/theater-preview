@@ -117,6 +117,7 @@
   "hwaseong_arthall_seats.jpg"
  ],
  "build_log": [
+  "앞무대 무대 높이 부분 3.63m 까지(apron_raised_depth) · 3.63~4.08 은 객석 높이(피트 내린 상태)",
   "좌석 생성 678석 (spec seats_total=678)",
   "라인셋 30개 (배튼 높이 [가정] 10.6m)",
   "[가정] UPPER HORIZONT LIGHT BATTEN 높이 없음 → 10.6m",

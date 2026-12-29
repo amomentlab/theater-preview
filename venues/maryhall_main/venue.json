@@ -107,8 +107,10 @@
  "fit_depth": 10.18,
  "grid_h": 12.72,
  "hang_h": 13.26,
- "assumed_keys": [],
- "assumption_count": 11,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 13,
  "sources": [
   "무대기술자료집(메리홀-대극장-무대기술자료집.pdf)",
   "무대평면도.pdf(한국극장제도표준 2005, 1/100, 26.11.12 객석 수납선 개정)",
@@ -119,6 +121,7 @@
   "좌석 생성 428석 (spec seats_total=428)",
   "라인셋 25개 (배튼 높이 [가정] 7.78m)",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
  ],
  "rig": [

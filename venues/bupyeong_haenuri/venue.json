@@ -27,7 +27,11 @@
   "proH": 8.5,
   "houseW": 23.0,
   "houseD": 25.5,
-  "ceilH": 14.0
+  "ceilH": 14.0,
+  "stageX": [
+   -25.25,
+   12.25
+  ]
  },
  "textures": {
   "무대마루": {
@@ -108,7 +112,7 @@
  "grid_h": 20.0,
  "hang_h": 19.29,
  "assumed_keys": [],
- "assumption_count": 14,
+ "assumption_count": 15,
  "sources": [
   "unzip/machinery/해누리공연장 단면도(한문연ver).pdf",
   "unzip/machinery/해누리공연장 평면도(한문연ver).pdf",
@@ -118,6 +122,8 @@
   "cad.zip dwg (못 엶)"
  ],
  "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -25.25 ~ 12.25 (프로시니엄 14.5 + 하수 18.0 / 상수 5.0)",
+  "앞무대 무대 높이 부분 0.15m 까지(apron_raised_depth) · 0.15~0.55 은 객석 높이(피트 내린 상태)",
   "좌석 생성 868석 (spec seats_total=868)",
   "라인셋 37개 (배튼 높이 [가정] 10.49m)",
   "[가정] 앞무대조명 1 (#1 APRON LIGHT) 높이 없음 → 6.0m",
@@ -577,13 +583,13 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 5.0,
-   "src": "unzip/machinery/부평아트센터 무대제원.xlsx «SL - 5(W)x14.8(D)»",
+   "w": 18.0,
+   "src": "unzip/machinery/부평아트센터 무대제원.xlsx «SR - 18(W)x14.8(D)»",
    "assumed": false
   },
   "R": {
-   "w": 18.0,
-   "src": "unzip/machinery/부평아트센터 무대제원.xlsx «SR - 18(W)x14.8(D)»",
+   "w": 5.0,
+   "src": "unzip/machinery/부평아트센터 무대제원.xlsx «SL - 5(W)x14.8(D)»",
    "assumed": false
   },
   "legs": null,

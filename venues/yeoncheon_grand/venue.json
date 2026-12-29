@@ -344,7 +344,6 @@
    "load": null
   }
  ],
- "lights": [],
  "wings": {
   "pro": true,
   "z0": 0.0,
@@ -365,5 +364,6 @@
   "leg_rigs": [],
   "stock": "",
   "stock_legs": ""
- }
+ },
+ "lights": []
 }

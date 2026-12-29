@@ -110,7 +110,7 @@
   "ceilH",
   "hang"
  ],
- "assumption_count": 27,
+ "assumption_count": 28,
  "sources": [],
  "build_log": [
   "[가정] 객석 천장 높이 없음 → 10.0",
@@ -118,7 +118,7 @@
   "라인셋 42개 (배튼 높이 [가정] 8.55m)",
   "[가정] No.41 앞무대 조명배튼 높이 없음 → 8.55m",
   "걸이 CEILING.1 높이 11.6 → 9.8 (객석 천장 10.00m([가정] 객석 천장 기본값 10m)−0.2)",
-  "[가정] CEILING.2 (2CL) 높이 없음 → 6.0m",
+  "걸이 CEILING.2 (2CL) 높이 10.5 → 9.8 (객석 천장 10.00m([가정] 객석 천장 기본값 10m)−0.2)",
   "[가정] 조명배튼 LB01 (No.05) 높이 없음 → 8.55m",
   "[가정] 조명배튼 LB02 (No.12) 높이 없음 → 8.55m",
   "[가정] 조명배튼 LB03 (No.17) 높이 없음 → 8.55m",
@@ -166,13 +166,15 @@
    "name": "CEILING.2 (2CL)",
    "kind": "light",
    "z": 10.85,
-   "y": 6.0,
+   "y": 9.8,
    "x0": -5.455,
    "x1": 5.455,
    "assumed": true,
    "count": 28,
    "y_range": null,
-   "count_assumed": true
+   "count_assumed": true,
+   "clamped": 10.5,
+   "clamp_by": "객석 천장 10.00m([가정] 객석 천장 기본값 10m)−0.2"
   },
   {
    "name": "CEILING.3 (3CL, 투광실)",

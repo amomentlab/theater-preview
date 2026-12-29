@@ -10,7 +10,7 @@
  "light_note": "조명: 보유 386대 · 모델에 47대 작도",
  "floor": "^(바닥|단_)",
  "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
- "planCut": 9.4,
+ "planCut": 12.1,
  "screen": [
   0,
   2.24,
@@ -26,7 +26,7 @@
   "proH": 7.0,
   "houseW": 20.6,
   "houseD": 19.2,
-  "ceilH": 10.0
+  "ceilH": 12.7
  },
  "textures": {
   "무대마루": {
@@ -106,25 +106,22 @@
  "fit_depth": null,
  "grid_h": 17.25,
  "hang_h": 16.64,
- "assumed_keys": [
-  "ceilH"
- ],
- "assumption_count": 17,
+ "assumed_keys": [],
+ "assumption_count": 16,
  "sources": [],
  "build_log": [
-  "[가정] 객석 천장 높이 없음 → 10.0",
   "[가정] 피트 깊이(아래) 없음 → 2.0",
   "피트 11.48×2.4 아래 2.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
   "좁은 열 의자: chair 폭 ×0.96 (간격 0.473m → 좌판 0.451m)",
   "좌석 생성 545석 (spec seats_total=547)",
   "라인셋 38개 (배튼 높이 [가정] 8.84m)",
   "[가정] −1 일렉트릭 높이 없음 → 8.84m",
-  "[가정] Catwalk 1 높이 없음 → 9.5m",
-  "[가정] Catwalk 2 높이 없음 → 9.5m",
+  "[가정] Catwalk 1 높이 없음 → 12.2m",
+  "[가정] Catwalk 2 높이 없음 → 12.2m",
   "[가정] 1층 박스 붐 L 높이 없음 → 15.3m",
-  "걸이 1층 박스 붐 L 높이 15.3 → 9.8 (객석 천장 10.00m([가정] 객석 천장 기본값 10m)−0.2)",
+  "걸이 1층 박스 붐 L 높이 15.3 → 12.5 (객석 천장 12.70m(spec house.ceiling_height)−0.2)",
   "[가정] 1층 박스 붐 R 높이 없음 → 15.3m",
-  "걸이 1층 박스 붐 R 높이 15.3 → 9.8 (객석 천장 10.00m([가정] 객석 천장 기본값 10m)−0.2)",
+  "걸이 1층 박스 붐 R 높이 15.3 → 12.5 (객석 천장 12.70m(spec house.ceiling_height)−0.2)",
   "[가정] No.05 일렉트릭 높이 없음 → 8.84m",
   "[가정] No.12 일렉트릭 높이 없음 → 8.84m",
   "[가정] No.19 일렉트릭 높이 없음 → 8.84m",
@@ -150,7 +147,7 @@
    "name": "Catwalk 1",
    "kind": "light",
    "z": 4.5,
-   "y": 9.5,
+   "y": 12.2,
    "x0": -5.25,
    "x1": 5.25,
    "assumed": true,
@@ -162,7 +159,7 @@
    "name": "Catwalk 2",
    "kind": "light",
    "z": 7.2,
-   "y": 9.5,
+   "y": 12.2,
    "x0": -5.25,
    "x1": 5.25,
    "assumed": true,
@@ -198,7 +195,7 @@
    "name": "1층 박스 붐 L",
    "kind": "boom",
    "z": 6.0,
-   "y": 9.8,
+   "y": 12.5,
    "x0": -5.25,
    "x1": 5.25,
    "assumed": true,
@@ -206,13 +203,13 @@
    "y_range": null,
    "count_assumed": false,
    "clamped": 15.304,
-   "clamp_by": "객석 천장 10.00m([가정] 객석 천장 기본값 10m)−0.2"
+   "clamp_by": "객석 천장 12.70m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "1층 박스 붐 R",
    "kind": "boom",
    "z": 6.0,
-   "y": 9.8,
+   "y": 12.5,
    "x0": -5.25,
    "x1": 5.25,
    "assumed": true,
@@ -220,7 +217,7 @@
    "y_range": null,
    "count_assumed": false,
    "clamped": 15.304,
-   "clamp_by": "객석 천장 10.00m([가정] 객석 천장 기본값 10m)−0.2"
+   "clamp_by": "객석 천장 12.70m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "2층 박스 붐 L",

@@ -192,7 +192,7 @@
  "grid_h": 2.5,
  "hang_h": 2.52,
  "assumed_keys": [],
- "assumption_count": 28,
+ "assumption_count": 29,
  "sources": [
   "https://www.thespaceuk.com/venue-specifications/thespace-niddry-st-lower-theatre",
   "https://www.thespaceuk.com/edinburgh/thespace-on-niddry-st",
@@ -201,7 +201,7 @@
  "build_log": [
   "좁은 열 의자: chair 폭 ×0.90 (간격 0.450m → 좌판 0.423m)",
   "좌석 생성 121석 (spec seats_total=120)",
-  "라인셋 0개 (배튼 높이 [가정] 8.22m)",
+  "라인셋 0개 (배튼 높이 [가정] 2.52m)",
   "조명기 32대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 36"
  ],

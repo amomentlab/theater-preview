@@ -107,8 +107,10 @@
  "fit_depth": null,
  "grid_h": 6.49,
  "hang_h": 6.4,
- "assumed_keys": [],
- "assumption_count": 5,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 7,
  "sources": [
   "refs/techinfo_2609.pdf(극장기술정보 2026.9)",
   "refs/plan_2026.pdf(GNT-G-A3 1/100)",
@@ -125,6 +127,7 @@
   "[가정] #3 Light Batten 높이 없음 → 6.38m",
   "[가정] Upper CYC Light 높이 없음 → 6.38m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 205"
  ],
  "rig": [

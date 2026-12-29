@@ -195,12 +195,12 @@
   "hang",
   "proH"
  ],
- "assumption_count": 13,
+ "assumption_count": 17,
  "sources": [],
  "build_log": [
   "[가정] 그리드 높이 없음 → 6.0",
   "좌석 생성 130석 (spec seats_total=130)",
-  "라인셋 0개 (배튼 높이 [가정] 8.62m)",
+  "라인셋 0개 (배튼 높이 [가정] 6.51m)",
   "[가정] 07 NO4 FLY SET BATTEN 높이 없음 → 5.51m",
   "조명기 40대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 40"
@@ -225,7 +225,7 @@
    "y": 6.7,
    "x0": -4.67,
    "x1": 4.67,
-   "assumed": false,
+   "assumed": true,
    "count": null,
    "y_range": null,
    "count_assumed": false
@@ -249,7 +249,7 @@
    "y": 6.7,
    "x0": -4.67,
    "x1": 4.67,
-   "assumed": false,
+   "assumed": true,
    "count": null,
    "y_range": null,
    "count_assumed": false
@@ -273,7 +273,7 @@
    "y": 6.7,
    "x0": -4.67,
    "x1": 4.67,
-   "assumed": false,
+   "assumed": true,
    "count": null,
    "y_range": null,
    "count_assumed": false
@@ -297,7 +297,7 @@
    "y": 7.7,
    "x0": -4.67,
    "x1": 4.67,
-   "assumed": false,
+   "assumed": true,
    "count": null,
    "y_range": null,
    "count_assumed": false

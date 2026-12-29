@@ -27,7 +27,11 @@
   "proH": 10.0,
   "houseW": 32.7,
   "houseD": 35.75,
-  "ceilH": 17.4
+  "ceilH": 17.4,
+  "stageX": [
+   -18.25,
+   25.15
+  ]
  },
  "textures": {
   "무대마루": {
@@ -107,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 25.01,
  "hang_h": 24.0,
- "assumed_keys": [],
- "assumption_count": 12,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 17,
  "sources": [
   "공연장기술정보(화성예술의전당 동탄아트홀).pdf (2026.1.15, 21쪽)",
   "Theater Technical Information(Hwaseong art center).pdf",
@@ -120,6 +126,7 @@
   "공식 좌석배치도 refs/hac_seatmap_grand.png (https://hac.hcf.or.kr/resource/www/img/content/sub01/sub010201-img01.png, 공연장 소개 https://hac.hcf.or.kr/content.do?key=2512170003, 2026-12-21 받음)"
  ],
  "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -18.25 ~ 25.15 (프로시니엄 16.0 + 하수 10.25 / 상수 17.15)",
   "피트 14.512×3.9 아래 1.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
   "좌석 생성 1449석 (spec seats_total=1450)",
   "라인셋 51개 (배튼 높이 [가정] 12.2m)",
@@ -132,6 +139,7 @@
   "[가정] #5 SUSPENSION LIGHT BATTEN 높이 없음 → 12.2m",
   "[가정] UPPER HORIZONT LIGHT BATTEN 높이 없음 → 12.2m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 376"
  ],
  "rig": [

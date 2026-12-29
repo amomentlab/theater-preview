@@ -124,6 +124,7 @@
  ],
  "build_log": [
   "좌석 생성 398석 (spec seats_total=404)",
+  "라인셋 9DRAWCURTAIN x ±9.3 → -9.18~9.18 (무대 벽 안에서 끊음)",
   "라인셋 15개 (배튼 높이 [가정] 10.55m)",
   "[가정] 3 NO.1 BORDER LIGHT 높이 없음 → 10.55m",
   "[가정] 4 NO.1 SUS 높이 없음 → 10.55m",
@@ -271,11 +272,15 @@
    "kind": "fly",
    "z": -4.96,
    "y": 10.55,
-   "x0": -9.3,
-   "x1": 9.3,
+   "x0": -9.18,
+   "x1": 9.18,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "x_clipped": [
+    -9.3,
+    9.3
+   ]
   },
   {
    "name": "12 NO.2 SIDE CURTAIN",

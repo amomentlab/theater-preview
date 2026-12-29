@@ -27,7 +27,11 @@
   "proH": 6.36,
   "houseW": 31.5,
   "houseD": 17.2,
-  "ceilH": 10.3
+  "ceilH": 10.3,
+  "stageX": [
+   -10.5,
+   16.5
+  ]
  },
  "textures": {
   "무대마루": {
@@ -107,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 14.3,
  "hang_h": 13.88,
- "assumed_keys": [],
- "assumption_count": 6,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 8,
  "sources": [
   "small_theaterinfo_202610.pdf (Theatre Technical Information 2026.10, 19쪽)",
   "small_stage_lighting_drawing.pdf (2017.2.28 단면도·평면/조명회로도 1/100, ICG-S-A3)",
@@ -116,11 +122,14 @@
   "small_stage_lighting_drawing.dwg — 맥에서 열 도구 없음, 안 읽음"
  ],
  "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -10.5 ~ 16.5 (프로시니엄 12.9 + 하수 4.05 / 상수 10.05)",
+  "앞무대 무대 높이 부분 3.65m 까지(apron_raised_depth) · 3.65~3.85 은 객석 높이(피트 내린 상태)",
   "좌석 생성 481석 (spec seats_total=486)",
   "라인셋 25개 (배튼 높이 [가정] 8.44m)",
   "[가정] BOX BOOM (측면투광실 FRONT) 높이 없음 → 13.04m",
   "걸이 BOX BOOM (측면투광실 FRONT) 높이 13.04 → 10.1 (객석 천장 10.30m(spec house.ceiling_height)−0.2)",
   "조명기 24대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 173"
  ],
  "rig": [

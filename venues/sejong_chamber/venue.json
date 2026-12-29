@@ -110,7 +110,7 @@
  "assumed_keys": [
   "hang"
  ],
- "assumption_count": 11,
+ "assumption_count": 12,
  "sources": [
   "refs/hall_plan.pdf(체임버홀 극장평면)",
   "refs/stage_plan.pdf(무대평면)",
@@ -124,6 +124,19 @@
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 36"
  ],
  "rig": [],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.6,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
  "lights": [
   {
    "t": "ETC Source Four Zoom 25~50°",
@@ -145,18 +158,5 @@
    "c": 8,
    "k": "ers"
   }
- ],
- "wings": {
-  "pro": false,
-  "z0": 0.0,
-  "z1": -6.6,
-  "wall_z": 0.0,
-  "note": "",
-  "L": null,
-  "R": null,
-  "legs": null,
-  "leg_rigs": [],
-  "stock": "",
-  "stock_legs": ""
- }
+ ]
 }

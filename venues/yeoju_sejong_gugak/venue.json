@@ -107,8 +107,10 @@
  "fit_depth": null,
  "grid_h": 13.12,
  "hang_h": 12.44,
- "assumed_keys": [],
- "assumption_count": 51,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 53,
  "sources": [
   "sejong_gugak_techinfo_2610.pdf",
   "sejong_gugak_machinery_drawing.pdf",
@@ -122,6 +124,7 @@
   "[가정] NO.3 SUSPENSION LIGHT BATTEN 높이 없음 → 7.79m",
   "[가정] NO.4 SUSPENSION LIGHT BATTEN (UPPER LIGHT) 높이 없음 → 7.79m",
   "조명기 38대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 67"
  ],
  "rig": [
@@ -358,13 +361,13 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 3.845,
-   "src": "8.76 − 4.915 [계산]",
+   "w": 3.725,
+   "src": "8.64 − 4.915 [계산]",
    "assumed": false
   },
   "R": {
-   "w": 3.725,
-   "src": "8.64 − 4.915 [계산]",
+   "w": 3.845,
+   "src": "8.76 − 4.915 [계산]",
    "assumed": false
   },
   "legs": null,

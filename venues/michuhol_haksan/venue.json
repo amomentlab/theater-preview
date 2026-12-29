@@ -99,9 +99,9 @@
   "좁은 열 의자: chair 폭 ×0.94 (간격 0.462m → 좌판 0.442m)",
   "좁은 열 의자: chair 폭 ×0.88 (간격 0.435m → 좌판 0.414m)",
   "좌석 생성 114석 (spec seats_total=114)",
-  "라인셋 SET#1BATTEN 높이 8.6 → 5.73 (그리드 6.03m(spec stage.grid_height)−0.3)",
-  "라인셋 SET#2BATTEN 높이 8.6 → 5.73 (그리드 6.03m(spec stage.grid_height)−0.3)",
-  "라인셋 2개 (배튼 높이 [가정] 8.6m)",
+  "라인셋 SET#1BATTEN 높이 6.03 → 5.73 (그리드 6.03m(spec stage.grid_height)−0.3)",
+  "라인셋 SET#2BATTEN 높이 6.03 → 5.73 (그리드 6.03m(spec stage.grid_height)−0.3)",
+  "라인셋 2개 (배튼 높이 [가정] 6.03m)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 121"
  ],
@@ -176,7 +176,7 @@
    "assumed": true,
    "count": null,
    "load": null,
-   "clamped": 8.6,
+   "clamped": 6.026,
    "clamp_by": "그리드 6.03m(spec stage.grid_height)−0.3"
   },
   {
@@ -189,7 +189,7 @@
    "assumed": true,
    "count": null,
    "load": null,
-   "clamped": 8.6,
+   "clamped": 6.026,
    "clamp_by": "그리드 6.03m(spec stage.grid_height)−0.3"
   }
  ],

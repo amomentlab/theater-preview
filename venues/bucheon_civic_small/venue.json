@@ -124,15 +124,17 @@
  ],
  "build_log": [
   "좌석 생성 212석 (spec seats_total=214)",
-  "라인셋 2.DRAWCURTAIN 높이 5.8 → 4.8 (객석 천장 5.00m(spec house.ceiling_height)−0.2)",
-  "라인셋 7.SIDECURTAIN 높이 5.8 → 5.55 (그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3)",
-  "라인셋 3.NO.1ROLLSCREEN 높이 5.8 → 5.55 (그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3)",
-  "라인셋 7.SIDECURTAIN 높이 5.8 → 5.55 (그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3)",
-  "라인셋 4.NO.1SETBATTEN 높이 5.8 → 5.55 (그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3)",
-  "라인셋 7.SIDECURTAIN 높이 5.8 → 5.55 (그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3)",
-  "라인셋 5.NO.2SETBATTEN 높이 5.8 → 5.55 (그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3)",
-  "라인셋 6.NO.2ROLLSCREEN 높이 5.8 → 5.55 (그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3)",
-  "라인셋 9개 (배튼 높이 [가정] 5.8m)",
+  "라인셋 2.DRAWCURTAIN 높이 5.4 → 4.8 (객석 천장 5.00m(spec house.ceiling_height)−0.2)",
+  "라인셋 7.SIDECURTAIN x ±8.0 → -7.13~7.13 (무대 벽 안에서 끊음)",
+  "[가정] 레그 7.SIDECURTAIN 하수 무대 벽 밖 → x -7.13~-6.4 (개구부 끝~벽 안쪽 면, 폭 4.0 → 0.73)",
+  "[가정] 레그 7.SIDECURTAIN 상수 무대 벽 밖 → x 6.4~7.13 (개구부 끝~벽 안쪽 면, 폭 4.0 → 0.73)",
+  "라인셋 7.SIDECURTAIN x ±8.0 → -7.13~7.13 (무대 벽 안에서 끊음)",
+  "[가정] 레그 7.SIDECURTAIN 하수 무대 벽 밖 → x -7.13~-6.4 (개구부 끝~벽 안쪽 면, 폭 4.0 → 0.73)",
+  "[가정] 레그 7.SIDECURTAIN 상수 무대 벽 밖 → x 6.4~7.13 (개구부 끝~벽 안쪽 면, 폭 4.0 → 0.73)",
+  "라인셋 7.SIDECURTAIN x ±8.0 → -7.13~7.13 (무대 벽 안에서 끊음)",
+  "[가정] 레그 7.SIDECURTAIN 하수 무대 벽 밖 → x -7.13~-6.4 (개구부 끝~벽 안쪽 면, 폭 4.0 → 0.73)",
+  "[가정] 레그 7.SIDECURTAIN 상수 무대 벽 밖 → x 6.4~7.13 (개구부 끝~벽 안쪽 면, 폭 4.0 → 0.73)",
+  "라인셋 9개 (배튼 높이 [가정] 5.4m)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 74"
  ],
@@ -159,99 +161,97 @@
    "assumed": true,
    "count": null,
    "load": null,
-   "clamped": 5.8,
+   "clamped": 5.4,
    "clamp_by": "객석 천장 5.00m(spec house.ceiling_height)−0.2"
   },
   {
    "name": "7. SIDE CURTAIN (1)",
    "kind": "fly",
    "z": -1.03,
-   "y": 5.55,
-   "x0": -8.0,
-   "x1": 8.0,
+   "y": 5.4,
+   "x0": -7.13,
+   "x1": 7.13,
    "assumed": true,
    "count": null,
    "load": null,
-   "clamped": 5.8,
-   "clamp_by": "그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3"
+   "x_clipped": [
+    -8.0,
+    8.0
+   ]
   },
   {
    "name": "3. NO.1 ROLL SCREEN",
    "kind": "fly",
    "z": -1.3,
-   "y": 5.55,
+   "y": 5.4,
    "x0": -3.0,
    "x1": 3.0,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 5.8,
-   "clamp_by": "그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "7. SIDE CURTAIN (2)",
    "kind": "fly",
    "z": -2.7,
-   "y": 5.55,
-   "x0": -8.0,
-   "x1": 8.0,
+   "y": 5.4,
+   "x0": -7.13,
+   "x1": 7.13,
    "assumed": true,
    "count": null,
    "load": null,
-   "clamped": 5.8,
-   "clamp_by": "그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3"
+   "x_clipped": [
+    -8.0,
+    8.0
+   ]
   },
   {
    "name": "4. NO.1 SET BATTEN",
    "kind": "fly",
    "z": -3.98,
-   "y": 5.55,
+   "y": 5.4,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 5.8,
-   "clamp_by": "그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "7. SIDE CURTAIN (3)",
    "kind": "fly",
    "z": -4.8,
-   "y": 5.55,
-   "x0": -8.0,
-   "x1": 8.0,
+   "y": 5.4,
+   "x0": -7.13,
+   "x1": 7.13,
    "assumed": true,
    "count": null,
    "load": null,
-   "clamped": 5.8,
-   "clamp_by": "그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3"
+   "x_clipped": [
+    -8.0,
+    8.0
+   ]
   },
   {
    "name": "5. NO.2 SET BATTEN",
    "kind": "fly",
    "z": -5.67,
-   "y": 5.55,
+   "y": 5.4,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 5.8,
-   "clamp_by": "그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "6. NO.2 ROLL SCREEN",
    "kind": "fly",
    "z": -6.59,
-   "y": 5.55,
+   "y": 5.4,
    "x0": -4.5,
    "x1": 4.5,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 5.8,
-   "clamp_by": "그리드 무대+5.45=5.85m(spec stage.grid_height)−0.3"
+   "load": null
   }
  ],
  "wings": {

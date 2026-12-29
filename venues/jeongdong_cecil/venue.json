@@ -117,10 +117,7 @@
  ],
  "build_log": [
   "좌석 생성 231석 (spec seats_total=231)",
-  "라인셋 Batton1 높이 5.76 → 5.16 (그리드 무대+5.00=5.46m(spec stage.grid_height)−0.3)",
-  "라인셋 Batton2 높이 5.76 → 5.16 (그리드 무대+5.00=5.46m(spec stage.grid_height)−0.3)",
-  "라인셋 Batton3 높이 5.76 → 5.16 (그리드 무대+5.00=5.46m(spec stage.grid_height)−0.3)",
-  "라인셋 3개 (배튼 높이 [가정] 5.76m)",
+  "라인셋 3개 (배튼 높이 [가정] 5.06m)",
   "[가정] Side Tower 1 (하수·상수) 높이 없음 → 4.71m",
   "[가정] Side Tower 2 (하수·상수) 높이 없음 → 4.71m",
   "[가정] Side Tower 3 (하수·상수) 높이 없음 → 4.71m",

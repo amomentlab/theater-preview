@@ -108,7 +108,7 @@
  "grid_h": 28.6,
  "hang_h": 27.8,
  "assumed_keys": [],
- "assumption_count": 15,
+ "assumption_count": 19,
  "sources": [
   "Technical_data(25.2.7).pdf",
   "Lineset.pdf",
@@ -119,6 +119,7 @@
  ],
  "build_log": [
   "좌석 생성 1887석 (spec seats_total=1887)",
+  "객석 천장 단(ceiling_steps): 앞 16.8 · z 13.0 부터 21.0",
   "라인셋 65개 (배튼 높이 [가정] 13.8m)",
   "[가정] LB1 높이 없음 → 13.8m",
   "[가정] LB2 높이 없음 → 13.8m",

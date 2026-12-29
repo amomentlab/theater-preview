@@ -110,7 +110,7 @@
  "assumed_keys": [
   "hang"
  ],
- "assumption_count": 25,
+ "assumption_count": 26,
  "sources": [
   "남부_무대기계.xlsx",
   "남부_소공연장_좌석배치도.xlsx",
@@ -184,7 +184,7 @@
   {
    "name": "Draw Curtain",
    "kind": "fly",
-   "z": -0.3,
+   "z": -0.65,
    "y": 6.273,
    "x0": -6.9,
    "x1": 6.9,

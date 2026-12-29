@@ -390,6 +390,33 @@
    "load": null
   }
  ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.68,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 7.5,
+   "src": "refs/양천문화회관 대극장 기술정보.pdf(2025.8) p3 «실무대 하수→장비반입구 앞 7.5m»",
+   "assumed": false
+  },
+  "R": {
+   "w": 7.5,
+   "src": "refs/양천문화회관 대극장 기술정보.pdf(2025.8) p3 «실무대 상수→벽면 7.5m»",
+   "assumed": false
+  },
+  "legs": {
+   "w": 4.0,
+   "h": 8.5,
+   "pairs": 4,
+   "src": "refs/양천문화회관 대극장 기술정보.pdf(2025.8) p4 «다리막 4m(W)×8.5m(H) 4조»",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "메인커튼 16×8.5 · 머리막 16×3 4 · 흑·백 호리존트 16×8.5 · 샤막 흑·백 (p4)"
+ },
  "lights": [
   {
    "t": "Martin Mac Quantum Profile",
@@ -446,32 +473,5 @@
    "c": 2,
    "k": "haze"
   }
- ],
- "wings": {
-  "pro": true,
-  "z0": 0.0,
-  "z1": -8.68,
-  "wall_z": 0.0,
-  "note": "",
-  "L": {
-   "w": 7.5,
-   "src": "refs/양천문화회관 대극장 기술정보.pdf(2025.8) p3 «실무대 하수→장비반입구 앞 7.5m»",
-   "assumed": false
-  },
-  "R": {
-   "w": 7.5,
-   "src": "refs/양천문화회관 대극장 기술정보.pdf(2025.8) p3 «실무대 상수→벽면 7.5m»",
-   "assumed": false
-  },
-  "legs": {
-   "w": 4.0,
-   "h": 8.5,
-   "pairs": 4,
-   "src": "refs/양천문화회관 대극장 기술정보.pdf(2025.8) p4 «다리막 4m(W)×8.5m(H) 4조»",
-   "assumed": false
-  },
-  "leg_rigs": [],
-  "stock": "",
-  "stock_legs": "메인커튼 16×8.5 · 머리막 16×3 4 · 흑·백 호리존트 16×8.5 · 샤막 흑·백 (p4)"
- }
+ ]
 }

@@ -27,7 +27,11 @@
   "proH": 7.87,
   "houseW": 19.5,
   "houseD": 23.1,
-  "ceilH": 15.0
+  "ceilH": 15.0,
+  "stageX": [
+   -13.07,
+   14.7
+  ]
  },
  "textures": {
   "무대마루": {
@@ -107,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 20.67,
  "hang_h": 18.21,
- "assumed_keys": [],
- "assumption_count": 5,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 7,
  "sources": [
   "refs/2024_stage_info.pdf(극장기술정보 2024.01)",
   "refs/2024_stage_drawing.pdf(GAH-G/S-A2, A3 출력 ≈1/141)",
@@ -118,6 +124,7 @@
   "refs/stage_drawing.pdf(구판)"
  ],
  "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -13.07 ~ 14.7 (프로시니엄 14.038 + 하수 6.047 / 상수 7.685)",
   "좌석 생성 692석 (spec seats_total=692)",
   "라인셋 15개 (배튼 높이 [가정] 10.0m)",
   "[가정] Apron Light 높이 없음 → 6.0m",
@@ -128,6 +135,7 @@
   "[가정] #3 Light Batten 높이 없음 → 10.0m",
   "[가정] Upper CYC Light 높이 없음 → 10.0m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 221"
  ],
  "rig": [
@@ -405,6 +413,27 @@
    "load": 300
   }
  ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.91,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.047,
+   "src": "refs/2024_stage_info.pdf(극장기술정보 2024.01) p6 SR 벽 13066 − 7019",
+   "assumed": false
+  },
+  "R": {
+   "w": 7.685,
+   "src": "refs/2024_stage_info.pdf(극장기술정보 2024.01) p6 SL 벽 14704 − 7019",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "머리막 W15069×H2000 2 · W15000×H1500 2 · 끌막 W16510×H9500 1 · W20520×H9500 3 (p10), 다리막 없음"
+ },
  "lights": [
   {
    "t": "PC ADB C201 2kW",
@@ -476,26 +505,5 @@
    "c": 1,
    "k": "haze"
   }
- ],
- "wings": {
-  "pro": true,
-  "z0": 0.0,
-  "z1": -10.91,
-  "wall_z": 0.0,
-  "note": "",
-  "L": {
-   "w": 6.047,
-   "src": "refs/2024_stage_info.pdf(극장기술정보 2024.01) p6 SR 벽 13066 − 7019",
-   "assumed": false
-  },
-  "R": {
-   "w": 7.685,
-   "src": "refs/2024_stage_info.pdf(극장기술정보 2024.01) p6 SL 벽 14704 − 7019",
-   "assumed": false
-  },
-  "legs": null,
-  "leg_rigs": [],
-  "stock": "",
-  "stock_legs": "머리막 W15069×H2000 2 · W15000×H1500 2 · 끌막 W16510×H9500 1 · W20520×H9500 3 (p10), 다리막 없음"
- }
+ ]
 }

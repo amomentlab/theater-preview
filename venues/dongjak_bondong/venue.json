@@ -98,7 +98,6 @@
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
  ],
  "rig": [],
- "lights": [],
  "wings": {
   "pro": false,
   "z0": 0.0,
@@ -111,5 +110,6 @@
   "leg_rigs": [],
   "stock": "",
   "stock_legs": ""
- }
+ },
+ "lights": []
 }

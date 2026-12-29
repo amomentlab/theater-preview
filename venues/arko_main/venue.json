@@ -511,7 +511,7 @@
  "assumed_keys": [
   "stageW"
  ],
- "assumption_count": 81,
+ "assumption_count": 82,
  "sources": [],
  "build_log": [
   "[가정] 무대 폭 없음 → 23.25",

@@ -26,7 +26,7 @@
   "proW": 17.07,
   "proH": 10.47,
   "houseW": 30.0,
-  "houseD": 29.0,
+  "houseD": 29.1,
   "ceilH": 19.0
  },
  "textures": {
@@ -124,27 +124,6 @@
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
  ],
- "wings": {
-  "pro": true,
-  "z0": 0.0,
-  "z1": -14.19,
-  "wall_z": 0.0,
-  "note": "",
-  "L": {
-   "w": 10.159,
-   "src": "평면도(chungmu_grand_plan.pdf 1/200, 202511판, 렌더 26.9px/m) 10,159",
-   "assumed": false
-  },
-  "R": {
-   "w": 11.122,
-   "src": "평면도(chungmu_grand_plan.pdf 1/200, 202511판, 렌더 26.9px/m) 11,122 (+측무대 7,800, 5,454+7,833 깊이)",
-   "assumed": false
-  },
-  "legs": null,
-  "leg_rigs": [],
-  "stock": "",
-  "stock_legs": ""
- },
  "rig": [
   {
    "name": "조명 걸이 A",
@@ -647,5 +626,26 @@
    "load": null
   }
  ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -14.19,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 10.159,
+   "src": "평면도(chungmu_grand_plan.pdf 1/200, 202511판, 렌더 26.9px/m) 10,159",
+   "assumed": false
+  },
+  "R": {
+   "w": 11.122,
+   "src": "평면도(chungmu_grand_plan.pdf 1/200, 202511판, 렌더 26.9px/m) 11,122 (+측무대 7,800, 5,454+7,833 깊이)",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
  "lights": []
 }

@@ -27,7 +27,11 @@
   "proH": 7.09,
   "houseW": 20.0,
   "houseD": 16.97,
-  "ceilH": 12.0
+  "ceilH": 12.0,
+  "stageX": [
+   -9.16,
+   10.77
+  ]
  },
  "textures": {
   "무대마루": {
@@ -107,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 13.74,
  "hang_h": 12.82,
- "assumed_keys": [],
- "assumption_count": 20,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 22,
  "sources": [
   "dasan_techinfo_detail_2026.02.pdf (극장기술정보 2026.02, 20쪽)",
   "dasan_plan.pdf (Art hall stage floor plan, A3 1/100)",
@@ -116,6 +122,7 @@
   "dasan_sketchup.skp — 공식 SketchUp 모델, 맥에 열 도구 없음 → 안 읽음"
  ],
  "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -9.16 ~ 10.77 (프로시니엄 15.0 + 하수 1.66 / 상수 3.268)",
   "좌석 생성 492석 (spec seats_total=496)",
   "라인셋 24개 (배튼 높이 [가정] 9.11m)",
   "[가정] 조명봉 1 (#1 Light Batten) 높이 없음 → 9.11m",
@@ -127,6 +134,7 @@
   "[가정] 좌측면 조명사다리 3 (#3 Lighting Ladder-Left) 높이 없음 → 12.5m",
   "[가정] 우측면 조명사다리 4 (#4 Lighting Ladder-Right) 높이 없음 → 12.5m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 165"
  ],
  "rig": [
@@ -334,6 +342,17 @@
    "y": 9.108,
    "x0": -8.028,
    "x1": 8.028,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "11 장치봉 6 (#6 Set Batten)",
+   "kind": "fly",
+   "z": -4.161,
+   "y": 9.108,
+   "x0": -8.025,
+   "x1": 8.025,
    "assumed": true,
    "count": null,
    "load": 500

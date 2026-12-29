@@ -107,8 +107,10 @@
  "fit_depth": null,
  "grid_h": 17.18,
  "hang_h": 15.87,
- "assumed_keys": [],
- "assumption_count": 8,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 10,
  "sources": [
   "지영희홀_기술자료 및 부대장비.pdf",
   "지영희홀_무대_평면도.pdf",
@@ -121,6 +123,7 @@
   "좌석 생성 551석 (spec seats_total=557)",
   "라인셋 16개 (배튼 높이 [가정] 9.08m)",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 220"
  ],
  "rig": [

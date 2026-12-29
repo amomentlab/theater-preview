@@ -27,7 +27,11 @@
   "proH": 12.0,
   "houseW": 30.0,
   "houseD": 27.5,
-  "ceilH": 14.5
+  "ceilH": 14.5,
+  "stageX": [
+   -29.18,
+   16.38
+  ]
  },
  "textures": {
   "무대마루": {
@@ -110,7 +114,7 @@
  "assumed_keys": [
   "hang"
  ],
- "assumption_count": 13,
+ "assumption_count": 16,
  "sources": [
   "geomdan_equip_2022.pdf p1 상부설비일람표 (중심 위치 = 영점선에서 거리 mm)",
   "geomdan_plan_section.pdf p1 (KOCACA 평면 2018 — 250dpi 렌더, 회전무대 «D=12990» 665px = 51.2px/m)",
@@ -118,6 +122,8 @@
   "geomdan_equip_2022.pdf p2~p10"
  ],
  "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -29.18 ~ 16.38 (프로시니엄 15.76 + 하수 21.3 / 상수 8.5)",
+  "앞무대 무대 높이 부분 0.0m 까지(apron_raised_depth) · 0.0~0.72 은 객석 높이(피트 내린 상태)",
   "좌석 생성 911석 (spec seats_total=911)",
   "라인셋 39개 (배튼 높이 [가정] 14.05m)",
   "[가정] -1 앞무대조명 높이 없음 → 14.05m",
@@ -563,7 +569,7 @@
   "note": "",
   "L": {
    "w": 21.3,
-   "src": "geomdan_plan_section.pdf p1 (KOCACA 평면 2018 — 250dpi 렌더, 회전무대 «D=12990» 665px = 51.2px/m) 29.2 − 7.88 [계산] ⚠️ 도면 왼쪽=하수 가정",
+   "src": "geomdan_plan_section.pdf p1 (KOCACA 평면 2018 — 250dpi 렌더, 회전무대 «D=12990» 665px = 51.2px/m) 29.2 − 7.88 [계산] · 전국고치기2 2026-12-29: 평면 HNGD-G-A1 객석(피트·계단) 아래 → 왼쪽 큰 날개 = 하수 확인",
    "assumed": false
   },
   "R": {

@@ -107,8 +107,10 @@
  "fit_depth": 5.2,
  "grid_h": 9.4,
  "hang_h": 8.5,
- "assumed_keys": [],
- "assumption_count": 11,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 13,
  "sources": [
   "무대평면도.pdf (gdfac.or.kr/down/rent/소극장/)",
   "무대단면도.pdf (2쪽, 1쪽은 빈 쪽)",
@@ -119,6 +121,7 @@
   "좌석 생성 228석 (spec seats_total=228)",
   "라인셋 12개 (배튼 높이 [가정] 7.6m)",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
  ],
  "rig": [
@@ -345,7 +348,7 @@
   {
    "name": "SB9",
    "kind": "fly",
-   "z": -5.23,
+   "z": -5.17,
    "y": 7.6,
    "x0": -6.75,
    "x1": 6.75,
